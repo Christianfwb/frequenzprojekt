@@ -17,7 +17,7 @@ In dieser Sichtweise ist **Materie geronnene Frequenz**, die aus dem **Nullraum*
 Wie das geschehen könnte, darauf geht dieses Projekt ein. Es entwickelt wissenschaftliche Ansätze und soll die Zusammenhänge leichter verständlich machen. Dabei bleibt immer gekennzeichnet, was bekannte Physik ist und was eine eigene Annahme des Frequenzprojekts.
 
 — Christian Berrang
-*In Zusammenarbeit mit Claude (Anthropic)*
+
 
 ---
 
