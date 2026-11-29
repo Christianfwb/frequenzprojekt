@@ -34,7 +34,11 @@ Wir können nun untersuchen, was sich unter dieser Annahme beschreiben lässt. O
 
 Etwas kann wiederkehren, ohne dass wir schon wissen, ob es regelmäßig geschieht. Auch eine gezählte Anzahl von Wiederholungen sagt allein nicht, wie schnell sie aufeinanderfolgen.
 
-Wir könnten beispielsweise fünf Wiederholungen zählen. Damit haben wir eine Anzahl. Für eine Frequenz in Hertz brauchen wir zusätzlich eine gemessene Dauer in Sekunden. Erst mit diesem Bezug können wir angeben, wie viele Wiederholungen auf eine Sekunde entfallen.
+Ein Pendel schwingt hin und zurück. Du kannst zählen, wie oft es denselben Punkt in derselben Richtung passiert. Damit zählst du vollständige Schwingungen. Ob diese gleich lange dauern und wie viele Sekunden eine Schwingung braucht, weißt du allein durch das Zählen aber noch nicht. Dafür brauchst du einen Zeitvergleich.
+
+Das Pendel setzt Bewegung in Raum und Zeit bereits voraus. Es zeigt hier den Unterschied zwischen Wiederkehr, Zählen und Zeitmessen — es erklärt noch nicht, wie Zeit entsteht. (Zum Ausprobieren: [Pendel-Demo](../code/Pendelcode1.html).)
+
+Für eine Frequenz in Hertz brauchen wir zusätzlich zur Anzahl der Schwingungen eine gemessene Dauer in Sekunden. Erst mit diesem Bezug können wir angeben, wie viele Wiederholungen auf eine Sekunde entfallen.
 
 Hier liegt eine wichtige Grenze unseres bisherigen Aufbaus. Wenn wir die Zeit aus der Frequenz erklären wollen und mit Frequenz bereits Wiederholungen pro Sekunde meinen, haben wir die Zeit schon eingesetzt.
 
