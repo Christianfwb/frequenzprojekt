@@ -21,17 +21,78 @@ Wie das geschehen könnte, darauf geht dieses Projekt ein. Es entwickelt wissens
 
 ---
 
-## Aufbau dieses Repositoriums
+## Prolog
 
-| Ordner | Inhalt |
-|---|---|
-| [`kapitel/`](kapitel/) | Die neuen Kapitel des Frequenzprojekts, Schritt für Schritt |
-| [`code/`](code/) | Simulationen und maschinenlesbare Fassungen |
-| [`archiv/`](archiv/) | Die früheren Texte (Kapitel 00 bis 21, Metaprotokoll). Sie gehören zum Lernweg und bleiben erhalten, auch wo ich heute anders formulieren würde. |
+> „Eine neue wissenschaftliche Wahrheit pflegt sich nicht in der Weise durchzusetzen, daß ihre Gegner überzeugt werden […] sondern vielmehr dadurch, daß ihre Gegner allmählich aussterben und daß die heranwachsende Generation von vornherein mit der Wahrheit vertraut gemacht ist.“
+> — Max Planck, *Wissenschaftliche Selbstbiographie* (1948)
+
+Grundlagenfragen dürfen langsam sein. Dieses Projekt verlangt keinen Glauben und keine Zustimmung. Es stellt eine andere Leserichtung zur Prüfung. Die Gleichungen bleiben gleich. Die Leserichtung ändert sich. Was davon Physik ist, entscheidet am Ende nicht die Überzeugungskraft des Autors, sondern der Test.
+
+## Aufbau
+
+Das Frequenzprojekt ist das gemeinsame Dach. Philosophie, Ontologie, Mathematik, Physik, Vorhersagen, Experimente und Software werden getrennt dargestellt und unabhängig geprüft.
+
+Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II formalisiert die Begriffe und prüft die Verbindung zur messbaren Physik. Teil III enthält Software, Simulationen und Messdaten. Die früheren Texte (Kapitel 00 bis 21, Metaprotokoll) liegen in [`archiv/`](archiv/). Sie gehören zum Lernweg und bleiben erhalten, werden aber nicht mit dem aktuellen Stand vermischt.
 
 ## Kapitel
 
-*Die neuen Kapitel entstehen gerade. Sie werden hier verlinkt, sobald sie fertig sind.*
+*Die Kapitel entstehen gerade. Leere Dateien sind Platzhalter.*
+
+### Teil I – Das erste Frequenzgesetz: Der Aufstieg
+
+- [Die Frage nach der Wirklichkeit](teil-1-der-aufstieg/01-die-frage-nach-der-wirklichkeit.md)
+- [Die erste Unterscheidung](teil-1-der-aufstieg/02-die-erste-unterscheidung.md)
+- [Bewegung vor der Zeit](teil-1-der-aufstieg/03-bewegung-vor-der-zeit.md)
+- [Frequenz und Wiederkehr](teil-1-der-aufstieg/04-frequenz-und-wiederkehr.md)
+- [Das Teilchen als stabile Informationsidentität](teil-1-der-aufstieg/05-das-teilchen-als-stabile-informationsidentitaet.md)
+- [Resonanz und Beziehung](teil-1-der-aufstieg/06-resonanz-und-beziehung.md)
+- [Der Beobachter](teil-1-der-aufstieg/07-der-beobachter.md)
+- [Was Aufstieg bedeutet](teil-1-der-aufstieg/08-was-aufstieg-bedeutet.md)
+- [Die Rückkehr in die eigene Resonanz](teil-1-der-aufstieg/09-die-rueckkehr-in-die-eigene-resonanz.md)
+- [Die Grenze des ersten Buches](teil-1-der-aufstieg/10-die-grenze-des-ersten-buches.md)
+
+### Teil II – Frequenzprojekt für Fortgeschrittene
+
+- [Definition von Information und Unterscheidbarkeit](teil-2-fortgeschrittene/01-definition-von-information-und-unterscheidbarkeit.md)
+- [Phase ohne vorausgesetzte Zeit](teil-2-fortgeschrittene/02-phase-ohne-vorausgesetzte-zeit.md)
+- [Frequenz und gemessene Frequenz in Hertz](teil-2-fortgeschrittene/03-frequenz-und-gemessene-frequenz-in-hertz.md)
+- [Zustände, Relationen und Invarianten](teil-2-fortgeschrittene/04-zustaende-relationen-und-invarianten.md)
+- [Dynamische Identität eines Teilchens](teil-2-fortgeschrittene/05-dynamische-identitaet-eines-teilchens.md)
+- [Entstehung beobachtbarer Größen](teil-2-fortgeschrittene/06-entstehung-beobachtbarer-groessen.md)
+- [Masse, Ladung und Spin](teil-2-fortgeschrittene/07-masse-ladung-und-spin.md)
+- [Mehrteilchensysteme und Konfigurationsraum](teil-2-fortgeschrittene/08-mehrteilchensysteme-und-konfigurationsraum.md)
+- [Auswahlregeln und erlaubte Zustände](teil-2-fortgeschrittene/09-auswahlregeln-und-erlaubte-zustaende.md)
+- [Quantitative Vorhersagen](teil-2-fortgeschrittene/10-quantitative-vorhersagen.md)
+- [Toleranzbereiche und Widerlegungsbedingungen](teil-2-fortgeschrittene/11-toleranzbereiche-und-widerlegungsbedingungen.md)
+- [Vergleich mit der Standardphysik](teil-2-fortgeschrittene/12-vergleich-mit-der-standardphysik.md)
+- [Offene Probleme und Gegenargumente](teil-2-fortgeschrittene/13-offene-probleme-und-gegenargumente.md)
+
+### Teil III – Technik, Experimente und Reproduzierbarkeit
+
+- [Universal Time Solver](teil-3-technik/01-universal-time-solver.md)
+- [Simulationen und Notebooks](teil-3-technik/02-simulationen-und-notebooks.md)
+- [Reproduzierbare Tests und Mutation Testing](teil-3-technik/03-reproduzierbare-tests-und-mutation-testing.md)
+- [Messdaten und Versuchsprotokolle](teil-3-technik/04-messdaten-und-versuchsprotokolle.md)
+- [Maschinenlesbare Definitionen](teil-3-technik/05-maschinenlesbare-definitionen.md)
+- [Trennung von funktionierender Software und physikalischer Bestätigung](teil-3-technik/06-trennung-von-funktionierender-software-und-physikalischer-bestaetigung.md)
+
+Simulationen und maschinenlesbare Fassungen liegen in [`code/`](code/).
+
+## Kennzeichnung des Erkenntnisstatus
+
+Jede wesentliche Aussage trägt einen Status:
+
+| Kürzel | Bedeutung |
+|---|---|
+| **O** | ontologische Annahme |
+| **D** | Definition |
+| **M** | mathematisches Resultat |
+| **H** | physikalische Hypothese |
+| **P** | überprüfbare Vorhersage |
+| **E** | experimentelles Ergebnis |
+| **S** | Spekulation oder offene Frage |
+
+Öffentliche physikalische Aussagen benötigen Zahlenwert, Toleranzbereich und vorher festgelegte Widerlegungsbedingung.
 
 ## Teilprojekte
 
