@@ -40,7 +40,11 @@ Das Pendel setzt Bewegung in Raum und Zeit bereits voraus. Es zeigt hier den Unt
 
 Für eine Frequenz in Hertz brauchen wir zusätzlich zur Anzahl der Schwingungen eine gemessene Dauer in Sekunden. Erst mit diesem Bezug können wir angeben, wie viele Wiederholungen auf eine Sekunde entfallen.
 
-Hier liegt eine wichtige Grenze unseres bisherigen Aufbaus. Wenn wir die Zeit aus der Frequenz erklären wollen und mit Frequenz bereits Wiederholungen pro Sekunde meinen, haben wir die Zeit schon eingesetzt.
+Genau hier liegt die Schwierigkeit, die mich beschäftigt: Wenn wir Frequenz als „Wiederholungen pro Sekunde“ verwenden, steckt die Zeit bereits darin. Mit dieser Definition allein können wir deshalb nicht erklären, woher Zeit kommt. Wir würden das, was wir erklären wollen, schon voraussetzen.
+
+Auch wenn wir die Beziehung umstellen und aus einer bekannten Frequenz eine Dauer berechnen, haben wir damit noch keinen Ursprung der Zeit erklärt. Wir haben eine Beziehung zwischen Größen benutzt, deren Bedeutung bereits festgelegt ist.
+
+**Wiederkehr allein ist noch keine Frequenz in Hertz. Was wir erklären wollen, dürfen wir nicht unbemerkt schon in unserer Erklärung voraussetzen.**
 
 ## Was ich mit Frequenz an erster Stelle meine
 
@@ -48,7 +52,7 @@ Hier liegt eine wichtige Grenze unseres bisherigen Aufbaus. Wenn wir die Zeit au
 
 Wir müssen deshalb zwischen Wiederkehr als angenommener Struktur eines Geschehens und einer messbaren Frequenz unterscheiden. Der Zusammenhang zwischen beiden ist eine Aufgabe des Projekts. Wir können ihn nicht dadurch herstellen, dass wir beide mit demselben Wort bezeichnen.
 
-Die Frage lautet also genauer: Wie könnte aus tatsächlicher Wiederkehr ein verlässlicher Bezug für Dauer werden?
+**[S]** Meine Frage setzt deshalb bei der angenommenen Veränderung und Wiederkehr an: Könnte das, was wir als Dauer messen, aus den Beziehungen solcher Vorgänge verständlich werden? Dafür müssten wir erklären, wie die Vorgänge miteinander vergleichbar werden und unter welchen Bedingungen daraus ein verlässliches Zeitmaß entstehen kann. Ein Zeitmaß zu gewinnen und die Existenz von Zeit zu erklären, sind dabei unterschiedliche Aufgaben.
 
 ## Wiederholungen miteinander vergleichen
 
@@ -58,7 +62,11 @@ Aber auch hier müssen wir aufpassen. Das Wort „während“ setzt einen gemein
 
 Ein solcher Vergleich wäre ein möglicher Ansatz für ein Zeitmaß. Er würde für sich genommen weder erklären, warum die Vorgänge stattfinden, noch beweisen, dass jede Form von Zeit aus ihnen entsteht.
 
-**[S]** Offen bleibt, ob sich aus Beziehungen zwischen wiederkehrenden Vorgängen eine Beschreibung von Dauer entwickeln lässt, ohne dafür schon eine Zeitordnung vorauszusetzen, die selbst erklärt werden müsste. Ebenso offen bleibt, wie diese Beschreibung mit physikalischen Uhren und Messungen übereinstimmen würde.
+Hinter all dem steht die Frage, die mich im Frequenzprojekt beschäftigt: Warum bewegt sich ein Teilchen überhaupt? Was bedeutet seine Bewegung? Ich bin überzeugt, dass uns diese Fragen helfen können, den Zusammenhang zwischen Frequenz, Materie und Zeit zu verstehen.
+
+Dieses erste Buch führt zu diesen Fragen hin. Ich lasse ihre Beantwortung hier bewusst offen. Für den vorliegenden Aufbau gilt: Wiederkehr allein ist noch keine Frequenz in Hertz, und Frequenz allein erklärt nicht, warum etwas geschieht.
+
+**[S]** In diesem Buch bleibt damit offen, wodurch tatsächliche Veränderung zustande kommt und ob sich Dauer aus Beziehungen zwischen wiederkehrenden Vorgängen erklären lässt. Wie dieser Gedanke mit der Zeit zusammenhängt, die wir tatsächlich messen, gehört zur weiteren Arbeit des Frequenzprojekts.
 
 ## Was damit für die Materie offenbleibt
 
@@ -73,6 +81,7 @@ Dieses Kapitel setzt daher einen benannten Ausgangspunkt: tatsächliche Wiederke
 **Was müsste erhalten bleiben, damit wir in einem dynamischen Zusammenhang dasselbe Teilchen erkennen können?**
 
 Damit beschäftigt sich Kapitel 5, „Das Teilchen als stabile Identität“.
+
 
 ---
 
