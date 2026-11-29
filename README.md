@@ -44,7 +44,7 @@ Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II 
 - [Die erste Unterscheidung](teil-1-der-aufstieg/02-die-erste-unterscheidung.md)
 - [Bewegung vor der Zeit](teil-1-der-aufstieg/03-bewegung-vor-der-zeit.md)
 - [Frequenz und Wiederkehr](teil-1-der-aufstieg/04-frequenz-und-wiederkehr.md)
-- [Das Teilchen als stabile Informationsidentität](teil-1-der-aufstieg/05-das-teilchen-als-stabile-informationsidentitaet.md)
+- [Das Teilchen als stabile Identität](teil-1-der-aufstieg/05-das-teilchen-als-stabile-identitaet.md)
 - [Resonanz und Beziehung](teil-1-der-aufstieg/06-resonanz-und-beziehung.md)
 - [Der Beobachter](teil-1-der-aufstieg/07-der-beobachter.md)
 - [Was Aufstieg bedeutet](teil-1-der-aufstieg/08-was-aufstieg-bedeutet.md)

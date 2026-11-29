@@ -68,8 +68,8 @@ Dieses Kapitel setzt daher einen benannten Ausgangspunkt: tatsächliche Wiederke
 
 **Was müsste erhalten bleiben, damit wir in einem dynamischen Zusammenhang dasselbe Teilchen erkennen können?**
 
-Damit beschäftigt sich Kapitel 5, „Das Teilchen als stabile Informationsidentität“.
+Damit beschäftigt sich Kapitel 5, „Das Teilchen als stabile Identität“.
 
 ---
 
-[Weiter zu Kapitel 5: Das Teilchen als stabile Informationsidentität](05-das-teilchen-als-stabile-informationsidentitaet.md)
+[Weiter zu Kapitel 5: Das Teilchen als stabile Identität](05-das-teilchen-als-stabile-identitaet.md)
