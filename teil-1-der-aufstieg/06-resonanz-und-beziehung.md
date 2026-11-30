@@ -30,9 +30,9 @@ Die Schaukel und das Instrument gehören zur bekannten Welt von Bewegung, Raum u
 
 ## „Resonanz ist das Fehlen von Widerstand“
 
-**[O – Leitbild]** Mit diesem Satz meine ich den Nullraum in meiner Vorstellung. Dort ist alles eines. Frequenz schafft darin die Unterschiede, durch die bestimmte Formen hervortreten. Diese Formen bleiben mit ihrem gemeinsamen Ursprung verbunden.
+**[O – Leitbild]** Mit diesem Satz meine ich den Nullraum in meiner Vorstellung. Dort ist noch nichts voneinander getrennt. Im Bild aus Kapitel 2 ist er das Festgelegte, in dem noch nichts ausgeprägt ist. Frequenz schafft darin die Unterschiede, durch die bestimmte Formen hervortreten. Diese Formen bleiben mit ihrem gemeinsamen Ursprung verbunden.
 
-Wenn ich hier sage, dass nichts im Weg steht, meine ich diese ursprüngliche Einheit. Ich beschreibe damit keinen gemessenen elektrischen oder mechanischen Widerstand.
+Wenn ich hier sage, dass nichts im Weg steht, meine ich dieses Ungetrenntsein. Ich beschreibe damit keinen gemessenen elektrischen oder mechanischen Widerstand.
 
 Im Nullraum gibt es nach dieser Vorstellung kein Vorher und Nachher. „Alles zugleich“ ist mein Bild für diese Zeitlosigkeit, keine Gleichzeitigkeit, die wir mit einer Uhr messen könnten.
 

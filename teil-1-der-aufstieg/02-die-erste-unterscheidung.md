@@ -58,7 +58,7 @@ Ein einmal angeschlagener Ton verklingt. Wer dieselbe Saite aber immer wieder an
 
 **[O]** Das meine ich mit gezielter Wiederholung. Nicht, dass jemand zielt, sondern dass die Wiederholung immer dieselbe Bestimmung trifft. Durch Wiederholung erhält die verwirklichte Form in meiner Vorstellung ihren Bestand. Hier liegt der Grund, warum in meinem Ansatz die Frequenz an erster Stelle steht: Sie ist der Name für diese tragende Wiederholung.
 
-Wer aus der Technik kommt, kennt ein zweites Bild: In einem Rechner gibt es Speicher, dessen Inhalt festliegt, und Speicher, dessen Inhalt sich ständig ändert. Der Nullraum wäre in diesem Bild das Festgelegte, das alle Möglichkeiten enthält. Die verwirklichte Form wäre das Veränderliche, das sich darin gerade ausprägt. Das ist ein Vergleich, keine Funktionsweise.
+Wer aus der Technik kommt, kennt ein zweites Bild: In einem Rechner gibt es Speicher, dessen Inhalt festliegt, und Speicher, dessen Inhalt sich ständig ändert (in der Technik: ROM und RAM). Der Nullraum wäre in diesem Bild das Festgelegte, das alle Möglichkeiten enthält. Die verwirklichte Form wäre das Veränderliche, das sich darin gerade ausprägt. Das ist ein Vergleich, keine Funktionsweise.
 
 Ich behaupte damit nicht, die Physik habe Wellen und Frequenzen übersehen. Sie beschreibt sie seit über hundert Jahren mit großer Genauigkeit. Neu ist allein die Reihenfolge, in der ich lese: Nicht die Materie schwingt, sondern die Wiederholung bringt das hervor, was wir Materie nennen.
 
