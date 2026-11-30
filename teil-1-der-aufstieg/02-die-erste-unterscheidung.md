@@ -36,11 +36,33 @@ Was ist mit der Null gemeint? Versuchen wir, uns eine Beschreibung ohne jeden Un
 
 Schon die Sprache macht es uns schwer. Wenn wir von einem leeren Raum sprechen, haben wir bereits einen Raum angenommen. Wenn wir von Ruhe sprechen, denken wir leicht an etwas, das sich während einer gewissen Dauer nicht verändert. Beides würde hier mehr voraussetzen, als wir bisher beschrieben haben.
 
-**[O]** Mit Nullraum meine ich in diesem Ansatz den angenommenen Grenzfall ohne Unterschiede. Die Null bezeichnet hier keinen früheren Zeitpunkt, sondern den Ausgangspunkt unserer ontologischen Betrachtung.
+**[O]** Mit Nullraum meine ich in diesem Ansatz den angenommenen Grenzfall ohne bestimmte Unterschiede. Die Null bezeichnet hier keinen früheren Zeitpunkt, sondern den Ausgangspunkt unserer ontologischen Betrachtung.
 
 Der Name kann deshalb irreführen: Der Nullraum ist hier kein leerer Behälter. Auch das Wort „Zustand“ ist nur eine vorläufige Hilfe. Wir haben bisher weder einen physikalischen Zustand beschrieben noch behauptet, dass ein solcher Nullraum beobachtet wurde.
 
 In der Einleitung habe ich ihn mit der Frage nach unserem Ursprung verbunden. Hier wird genauer, was ich damit untersuchen möchte: Wie lässt sich überhaupt von etwas Bestimmtem sprechen, wenn wir Unterschiede nicht einfach als gegeben voraussetzen?
+
+## Was ich mir unter dem Nullraum vorstelle
+
+Menschen haben immer wieder versucht zu verstehen, was der sichtbaren Welt zugrunde liegt. Auf meiner Suche bin ich dabei Begriffen wie Äther, Hilbertraum und Quantenvakuum begegnet. Sie stammen aus unterschiedlichen Zusammenhängen und bedeuten nicht dasselbe: Der Lichtäther war ein angenommenes Medium, in dem sich Licht ausbreiten sollte. Der Hilbertraum ist ein mathematischer Raum, in dem die Zustände eines Quantensystems beschrieben werden. Das Quantenvakuum ist der Grundzustand von Quantenfeldern. Keiner dieser Begriffe ist ein anderer Name für den Nullraum. Für mich berühren sie aber dieselbe Frage, die mich zu ihm geführt hat: Was liegt dem zugrunde, was wir als Wirklichkeit erfahren?
+
+Ein Bild hilft mir, meine Vorstellung zu erklären. Stell dir ein Instrument vor, auf dem noch niemand spielt. Jeder Ton ist möglich. Keiner klingt.
+
+**[O]** So stelle ich mir den Nullraum vor: als zeitloses Potenzial, aus dem bestimmte Formen hervorgehen können. Er ist nicht leer. In ihm sind nach meiner Vorstellung Möglichkeiten enthalten, aber noch keine davon ist als materielle Form verwirklicht.
+
+Nun wird eine Saite angeschlagen. Ein Ton klingt. Von allen möglichen Tönen ist jetzt einer da.
+
+**[O]** Materielle Form verstehe ich als eine solche Bestimmung des Potenzials. In meinen Worten: als eine „Entscheidung“ des Nullraums, mit der aus dem Möglichen etwas Bestimmtes wird. Das Wort ist ein Bild. Es sagt nicht, dass jemand entscheidet. Es sagt, dass von vielen Möglichkeiten eine verwirklicht ist.
+
+Ein einmal angeschlagener Ton verklingt. Wer dieselbe Saite aber immer wieder anschlägt, hält den Ton. Die Wiederholung ist auf diesen Ton gerichtet, nicht auf irgendeinen.
+
+**[O]** Das meine ich mit gezielter Wiederholung. Nicht, dass jemand zielt, sondern dass die Wiederholung immer dieselbe Bestimmung trifft. Durch Wiederholung erhält die verwirklichte Form in meiner Vorstellung ihren Bestand. Hier liegt der Grund, warum in meinem Ansatz die Frequenz an erster Stelle steht: Sie ist der Name für diese tragende Wiederholung.
+
+Wer aus der Technik kommt, kennt ein zweites Bild: In einem Rechner gibt es Speicher, dessen Inhalt festliegt, und Speicher, dessen Inhalt sich ständig ändert. Der Nullraum wäre in diesem Bild das Festgelegte, das alle Möglichkeiten enthält. Die verwirklichte Form wäre das Veränderliche, das sich darin gerade ausprägt. Das ist ein Vergleich, keine Funktionsweise.
+
+Ich behaupte damit nicht, die Physik habe Wellen und Frequenzen übersehen. Sie beschreibt sie seit über hundert Jahren mit großer Genauigkeit. Neu ist allein die Reihenfolge, in der ich lese: Nicht die Materie schwingt, sondern die Wiederholung bringt das hervor, was wir Materie nennen.
+
+**[S]** Wie aus dem Potenzial eine erste Bestimmung wird und warum sich eine Bestimmung wiederholt, statt zu vergehen, ist damit nicht erklärt. Das Bild vom Instrument setzt einen voraus, der spielt. Genau das darf unsere Beschreibung nicht. Das ist die Frage, zu der dieses Buch hinführt.
 
 ## Was „erste“ bedeutet
 
