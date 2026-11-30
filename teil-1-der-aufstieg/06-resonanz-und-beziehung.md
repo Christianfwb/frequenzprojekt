@@ -36,7 +36,7 @@ Wenn ich hier sage, dass nichts im Weg steht, meine ich dieses Ungetrenntsein. I
 
 Im Nullraum gibt es nach dieser Vorstellung kein Vorher und Nachher. „Alles zugleich“ ist mein Bild für diese Zeitlosigkeit, keine Gleichzeitigkeit, die wir mit einer Uhr messen könnten.
 
-Die Saiten unseres Instruments gehören dagegen bereits zur materiellen Welt. Sie können sich gegenseitig anregen und verlieren dennoch Energie. Das Instrument veranschaulicht ihre Beziehung; es zeigt nicht die angenommene Zeitlosigkeit und Einheit des Nullraums. Auch bei den Saiten heißt Zusammenpassen nicht, dass nichts verloren geht. Es heißt, dass nichts im Weg steht.
+Die Saiten unseres Instruments gehören dagegen bereits zur materiellen Welt. Sie können sich gegenseitig anregen und verlieren dennoch Energie. Das Instrument veranschaulicht ihre Beziehung; es zeigt nicht die angenommene Zeitlosigkeit und Einheit des Nullraums. Bei den Saiten bedeutet Zusammenpassen, dass eine passende Anregung besonders deutlich beantwortet werden kann. Energie geht dabei trotzdem verloren.
 
 ## Was das mit der Form zu tun hat
 
