@@ -30,11 +30,13 @@ Die Schaukel und das Instrument gehören zur bekannten Welt von Bewegung, Raum u
 
 ## „Resonanz ist das Fehlen von Widerstand“
 
-**[O – Leitbild]** So möchte ich meinen Gedanken zunächst ausdrücken: Resonanz ist das Fehlen von Widerstand. Ich meine damit ein Zusammenpassen, durch das eine Anregung wirksam werden kann. Es ist ein Bild meiner Vorstellung, keine allgemeine Definition des physikalischen Widerstands.
+**[O – Leitbild]** Mit diesem Satz meine ich den Nullraum in meiner Vorstellung. Dort ist alles eines. Frequenz schafft darin die Unterschiede, durch die bestimmte Formen hervortreten. Diese Formen bleiben mit ihrem gemeinsamen Ursprung verbunden.
 
-Bleiben wir beim Instrument. Eine passend gestimmte Saite kann auf den Klang einer anderen deutlich antworten. Das ist das Zusammenpassen, das ich mit meinem Satz ausdrücken möchte.
+Wenn ich hier sage, dass nichts im Weg steht, meine ich diese ursprüngliche Einheit. Ich beschreibe damit keinen gemessenen elektrischen oder mechanischen Widerstand.
 
-Trotzdem gibt die Saite Energie an ihre Umgebung ab. Der Klang wird leiser und verklingt. Dass etwas gut zusammenpasst, bedeutet also nicht, dass alle Verluste verschwinden. „Fehlen von Widerstand“ ist hier mein Bild für dieses Zusammenpassen, keine Behauptung einer verlustfreien Schwingung. Es heißt nicht, dass nichts verloren geht. Es heißt, dass nichts im Weg steht.
+Im Nullraum gibt es nach dieser Vorstellung kein Vorher und Nachher. „Alles zugleich“ ist mein Bild für diese Zeitlosigkeit, keine Gleichzeitigkeit, die wir mit einer Uhr messen könnten.
+
+Die Saiten unseres Instruments gehören dagegen bereits zur materiellen Welt. Sie können sich gegenseitig anregen und verlieren dennoch Energie. Das Instrument veranschaulicht ihre Beziehung; es zeigt nicht die angenommene Zeitlosigkeit und Einheit des Nullraums. Auch bei den Saiten heißt Zusammenpassen nicht, dass nichts verloren geht. Es heißt, dass nichts im Weg steht.
 
 ## Was das mit der Form zu tun hat
 
