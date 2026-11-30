@@ -32,7 +32,7 @@ Für unsere Ausgangsfrage bedeutet das: Wenn etwas verschieden ist, muss es nach
 
 **[O]** In meiner Vorstellung gehören diese Unterscheidung und das, was wir in den folgenden Kapiteln als Zeit und Materie beschreiben, zusammen. An erster Stelle steht dabei die Frequenz. Was ich hier unter Frequenz verstehe, erläutere ich in Kapitel 4. Wie dieser Zusammenhang funktioniert und welche Rolle Raum und Energie darin spielen, ist die eigentliche Frage des Frequenzprojekts.
 
-Was ist mit der Null gemeint? Versuchen wir, uns eine Beschreibung ohne jeden Unterschied vorzustellen. Keine voneinander abgegrenzten Dinge, keine verschiedenen Orte, keine unterscheidbaren Zustände.
+Was ist mit der Null gemeint? Versuchen wir, uns eine Beschreibung ohne bereits verwirklichte materielle Formen vorzustellen. Keine voneinander abgegrenzten Dinge, keine verschiedenen Orte, keine unterscheidbaren Zustände.
 
 Schon die Sprache macht es uns schwer. Wenn wir von einem leeren Raum sprechen, haben wir bereits einen Raum angenommen. Wenn wir von Ruhe sprechen, denken wir leicht an etwas, das sich während einer gewissen Dauer nicht verändert. Beides würde hier mehr voraussetzen, als wir bisher beschrieben haben.
 
@@ -62,7 +62,7 @@ Wer aus der Technik kommt, kennt ein zweites Bild: In einem Rechner gibt es Spei
 
 Ich behaupte damit nicht, die Physik habe Wellen und Frequenzen übersehen. Sie beschreibt sie seit über hundert Jahren mit großer Genauigkeit. Neu ist allein die Reihenfolge, in der ich lese: Nicht die Materie schwingt, sondern die Wiederholung bringt das hervor, was wir Materie nennen.
 
-**[S]** Wie aus dem Potenzial eine erste Bestimmung wird und warum sich eine Bestimmung wiederholt, statt zu vergehen, ist damit nicht erklärt. Das Bild vom Instrument setzt einen voraus, der spielt. Genau das darf unsere Beschreibung nicht. Das ist die Frage, zu der dieses Buch hinführt.
+**[S]** Wie aus dem Potenzial eine erste Bestimmung wird und warum sich eine Bestimmung wiederholt, statt zu vergehen, ist damit nicht erklärt. Im Bild schlägt jemand die Saite an. Daraus folgt nicht, dass der Nullraum einen Spieler braucht. Wodurch eine erste Bestimmung zustande kommt, erklärt das Bild nicht. Das ist die Frage, zu der dieses Buch hinführt.
 
 ## Was „erste“ bedeutet
 

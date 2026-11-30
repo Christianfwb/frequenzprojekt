@@ -24,9 +24,9 @@ Das ist eine Aufgabe für unseren Ansatz: Er muss erklären, unter welchen Bedin
 
 Bleiben wir beim Instrument aus Kapitel 2. Eine Saite wird angeschlagen, ein Ton ist da. Wird sie immer wieder angeschlagen, bleibt der Ton. So weit sind wir gekommen: Form ist eine Bestimmung, die durch Wiederholung ihren Bestand erhält.
 
-Aber ein einzelner Ton, der gehalten wird, ist noch kein Teilchen. Hören wir genauer hin. Eine schwingende Saite bringt die Saiten neben ihr zum Mitschwingen, wenn sie zu ihr passen. Und die mitschwingenden Saiten wirken auf die erste zurück. Was dann klingt, ist nicht mehr ein Ton, sondern ein Zusammenklang, der sich selbst trägt. Hört einer auf zu spielen, klingt er noch eine Weile weiter.
+Aber ein einzelner Ton, der gehalten wird, ist noch kein Teilchen. Eine angeschlagene Saite kann andere, passend gestimmte und mit ihr gekoppelte Saiten zum Mitschwingen bringen. Die Saiten beeinflussen sich gegenseitig. Wir hören einen gemeinsamen Klang, der nach dem Anschlagen noch eine Weile anhält und schließlich verklingt.
 
-**[O]** So stelle ich mir die Entstehung von Form vor: Eine Bestimmung wiederholt sich, andere Bestimmungen schwingen mit, und das Ganze hält sich gegenseitig. Was wir als Teilchen erkennen, wäre in dieser Vorstellung ein solcher Zusammenklang, der sich selbst trägt. Das Bild sagt noch nicht, was im Teilchen die Saiten sind und was das Anschlagen. Es sagt nur, wonach wir suchen: nicht nach einem Ding, sondern nach einem Zusammenhang, der sich hält.
+**[O]** Hier setzt meine weiterführende Vorstellung an: Könnte eine solche gegenseitige Rückwirkung unter bestimmten Bedingungen eine beständige Form ermöglichen? Ein Teilchen wäre in meinem Ansatz ein dynamischer Zusammenhang, dessen bestimmende Beziehungen durch Rückkopplung erhalten bleiben. Das Instrument macht die gegenseitige Beeinflussung anschaulich. Wie daraus die angenommene Beständigkeit entstehen könnte, muss das Frequenzprojekt erklären.
 
 Die nächsten Abschnitte machen daraus Schritt für Schritt genauere Fragen: Was heißt es, dass sich etwas hält? Wie stabil ist stabil? Und wodurch?
 
@@ -44,7 +44,7 @@ Damit ist noch nicht behauptet, dass jeder solche Zusammenhang ein Teilchen ist.
 
 Sie sagt aber nur, *was* erhalten bleiben soll. Sie sagt nicht, *wodurch*. Dazu habe ich eine Vorstellung, die ich hier ebenfalls als Annahme kennzeichne.
 
-**[O – Rückkopplungsannahme]** Ich stelle mir vor, dass ein Zusammenhang seine Beständigkeit dadurch erhalten könnte, dass er auf seine eigene Veränderung zurückwirkt. Was sich verändert, wirkt auf das zurück, was die Veränderung trägt, und hält es dadurch in seiner Form. Im Bild des Instruments: Die mitschwingenden Saiten halten die erste, die sie angeregt hat. Die Rückkopplung ist das, was die gezielte Wiederholung aus Kapitel 2 an sich selbst bindet. Das ist eine Vorstellung davon, wodurch Beständigkeit zustande kommen könnte. Ein nachgewiesener Mechanismus ist es nicht. Wie eine solche Rückkopplung zu beschreiben wäre und ob sie die angenommene Beständigkeit tatsächlich erklären kann, muss das Projekt zeigen.
+**[O – Rückkopplungsannahme]** Ich stelle mir vor, dass ein Zusammenhang seine Beständigkeit dadurch erhalten könnte, dass er auf seine eigene Veränderung zurückwirkt. Was sich verändert, wirkt auf das zurück, was die Veränderung trägt, und hält es dadurch in seiner Form. Im Bild des Instruments ist das die gegenseitige Beeinflussung der Saiten. Beim realen Instrument verklingt sie. Die Annahme ist, dass es Bedingungen geben könnte, unter denen sie nicht verklingt. Das ist eine Vorstellung davon, wodurch Beständigkeit zustande kommen könnte. Ein nachgewiesener Mechanismus ist es nicht. Wie eine solche Rückkopplung zu beschreiben wäre und ob sie die angenommene Beständigkeit tatsächlich erklären kann, muss das Projekt zeigen.
 
 ## Wie stabil ist stabil?
 
