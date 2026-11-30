@@ -44,7 +44,7 @@ Damit ist noch nicht behauptet, dass jeder solche Zusammenhang ein Teilchen ist.
 
 Sie sagt aber nur, *was* erhalten bleiben soll. Sie sagt nicht, *wodurch*. Dazu habe ich eine Vorstellung, die ich hier ebenfalls als Annahme kennzeichne.
 
-**[O – Rückkopplungsannahme]** Ich stelle mir vor, dass ein Zusammenhang seine Beständigkeit dadurch erhalten könnte, dass er auf seine eigene Veränderung zurückwirkt. Was sich verändert, wirkt auf das zurück, was die Veränderung trägt, und hält es dadurch in seiner Form. Im Bild des Instruments ist das die gegenseitige Beeinflussung der Saiten. Beim realen Instrument verklingt sie. Die Annahme ist, dass es Bedingungen geben könnte, unter denen sie nicht verklingt. Das ist eine Vorstellung davon, wodurch Beständigkeit zustande kommen könnte. Ein nachgewiesener Mechanismus ist es nicht. Wie eine solche Rückkopplung zu beschreiben wäre und ob sie die angenommene Beständigkeit tatsächlich erklären kann, muss das Projekt zeigen.
+**[O – Rückkopplungsannahme]** Ich stelle mir vor, dass ein Zusammenhang seine Beständigkeit dadurch erhalten könnte, dass er auf seine eigene Veränderung zurückwirkt. Veränderungen innerhalb des Zusammenhangs wirken auf ihn zurück und könnten unter bestimmten Bedingungen dazu beitragen, seine bestimmenden Beziehungen zu erhalten. Das Instrument veranschaulicht die gegenseitige Beeinflussung; sein Klang verklingt. Ob und unter welchen Bedingungen Rückkopplung eine beständige Form ermöglichen kann, bleibt die Annahme, die wir untersuchen. Ein nachgewiesener Mechanismus ist es nicht.
 
 ## Wie stabil ist stabil?
 

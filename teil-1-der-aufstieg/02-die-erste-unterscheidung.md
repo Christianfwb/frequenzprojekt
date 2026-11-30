@@ -32,7 +32,7 @@ Für unsere Ausgangsfrage bedeutet das: Wenn etwas verschieden ist, muss es nach
 
 **[O]** In meiner Vorstellung gehören diese Unterscheidung und das, was wir in den folgenden Kapiteln als Zeit und Materie beschreiben, zusammen. An erster Stelle steht dabei die Frequenz. Was ich hier unter Frequenz verstehe, erläutere ich in Kapitel 4. Wie dieser Zusammenhang funktioniert und welche Rolle Raum und Energie darin spielen, ist die eigentliche Frage des Frequenzprojekts.
 
-Was ist mit der Null gemeint? Versuchen wir, uns eine Beschreibung ohne bereits verwirklichte materielle Formen vorzustellen. Keine voneinander abgegrenzten Dinge, keine verschiedenen Orte, keine unterscheidbaren Zustände.
+Was ist mit der Null gemeint? Versuchen wir, uns eine Beschreibung ohne bereits verwirklichte materielle Formen vorzustellen. Keine bereits ausgeprägten materiellen Dinge. Die möglichen Formen sind in dieser Vorstellung noch nicht verwirklicht.
 
 Schon die Sprache macht es uns schwer. Wenn wir von einem leeren Raum sprechen, haben wir bereits einen Raum angenommen. Wenn wir von Ruhe sprechen, denken wir leicht an etwas, das sich während einer gewissen Dauer nicht verändert. Beides würde hier mehr voraussetzen, als wir bisher beschrieben haben.
 
