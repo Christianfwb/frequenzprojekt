@@ -36,7 +36,7 @@ Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II 
 
 ## Kapitel
 
-*Die Kapitel entstehen gerade. Leere Dateien sind Platzhalter.*
+*Die Kapitel entstehen gerade. Teil I ist bis Kapitel 7 geschrieben; die übrigen Dateien sind Platzhalter.*
 
 ### Teil I – Das erste Frequenzgesetz: Der Aufstieg
 
@@ -76,7 +76,7 @@ Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II 
 - [Maschinenlesbare Definitionen](teil-3-technik/05-maschinenlesbare-definitionen.md)
 - [Trennung von funktionierender Software und physikalischer Bestätigung](teil-3-technik/06-trennung-von-funktionierender-software-und-physikalischer-bestaetigung.md)
 
-Simulationen und maschinenlesbare Fassungen liegen in [`code/`](code/).
+Simulationen und maschinenlesbare Fassungen liegen in [`code/`](code/). Zu Kapitel 4 gehört die [Pendel-Demo](code/pendel-frequenzgesetz.html): Wiederkehr zählen, mit und ohne Uhr, und zwei Pendel vergleichen.
 
 ## Kennzeichnung des Erkenntnisstatus
 
