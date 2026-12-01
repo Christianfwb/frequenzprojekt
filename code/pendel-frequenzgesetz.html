@@ -3,191 +3,349 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pendel – Wiederkehr, Zählen, Zeitmessen</title>
+<title>Pendel: Wiederkehr, Zählen, Vergleichen</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#0f1115; --panel:#181b22; --line:#2a2f3a; --txt:#e8e8e8; --dim:#9aa3b2; --acc:#f5c542; --on:#5ad28a; --off:#5c6372; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--txt); font:16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  header { padding:18px 22px 6px; }
-  header h1 { margin:0; font-size:1.25rem; font-weight:600; }
-  header p { margin:4px 0 0; color:var(--dim); font-size:.95rem; }
-  main { display:grid; grid-template-columns: minmax(280px, 1fr) minmax(300px, 1.1fr); gap:16px; padding:12px 22px 22px; }
-  @media (max-width: 760px) { main { grid-template-columns: 1fr; } }
-  .panel { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px; }
-  canvas { width:100%; height:auto; display:block; border-radius:8px; background:#0b0d11; }
-  .controls { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
-  button { background:#232835; color:var(--txt); border:1px solid var(--line); border-radius:8px; padding:8px 12px; cursor:pointer; font-size:.95rem; }
-  button:hover { border-color:var(--acc); }
-  button.primary { background:var(--acc); color:#111; border-color:var(--acc); font-weight:600; }
-  label.toggle { display:flex; align-items:center; gap:8px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; cursor:pointer; font-size:.95rem; }
-  .row { display:grid; grid-template-columns: 56px 1fr auto; gap:10px; align-items:baseline; padding:9px 0; border-bottom:1px solid var(--line); }
-  .row:last-child { border-bottom:none; }
-  .id { color:var(--acc); font-weight:700; font-family:ui-monospace, Menlo, Consolas, monospace; }
-  .formula { font-family:ui-monospace, Menlo, Consolas, monospace; font-size:1rem; }
-  .formula small { color:var(--dim); font-family:system-ui, sans-serif; display:block; font-size:.85rem; }
-  .val { font-family:ui-monospace, Menlo, Consolas, monospace; font-size:1.05rem; text-align:right; min-width:9ch; }
-  .val.off { color:var(--off); }
-  .val.on { color:var(--on); }
-  .note { color:var(--dim); font-size:.88rem; margin-top:10px; }
-  .big { font-size:2rem; font-weight:700; font-family:ui-monospace, Menlo, Consolas, monospace; }
-  .state { display:inline-block; padding:2px 8px; border-radius:6px; font-size:.8rem; border:1px solid var(--line); color:var(--dim); margin-left:6px; }
-  .state.a0 { color:var(--acc); border-color:var(--acc); }
-  details { margin-top:10px; color:var(--dim); font-size:.9rem; }
-  details summary { cursor:pointer; color:var(--txt); }
-  footer { color:var(--dim); font-size:.82rem; padding:0 22px 22px; }
-  a { color:var(--acc); }
+  :root{
+    --bg:#07090d; --bg2:#0d1117; --panel:#11161f; --line:#1f2733; --txt:#e9edf3; --dim:#8b95a7;
+    --gold:#ffcc4d; --mint:#4ee1a0; --rose:#ff6b8a; --sky:#5ab8ff; --off:#4a5262;
+    --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace; --sans:"Space Grotesk",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:radial-gradient(1200px 600px at 20% -10%,#15213a 0%,var(--bg) 55%);color:var(--txt);font:16px/1.55 var(--sans)}
+  header{padding:26px 26px 10px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  header h1{margin:0;font-size:1.6rem;font-weight:700;letter-spacing:.2px}
+  header h1 span{color:var(--gold)}
+  header p{margin:4px 0 0;color:var(--dim);max-width:62ch}
+  nav.tabs{display:flex;gap:8px;padding:0 26px 14px}
+  nav.tabs button{background:var(--panel);border:1px solid var(--line);color:var(--dim);padding:10px 16px;border-radius:999px;cursor:pointer;font:500 .95rem var(--sans)}
+  nav.tabs button.active{color:#111;background:var(--gold);border-color:var(--gold)}
+  main{padding:0 26px 26px}
+  .view{display:none}.view.active{display:block}
+  .grid{display:grid;grid-template-columns:minmax(300px,1.05fr) minmax(300px,1fr);gap:16px}
+  @media (max-width:820px){.grid{grid-template-columns:1fr}}
+  .panel{background:linear-gradient(180deg,#121926,#0e131b);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+  .panel h2{margin:0 0 10px;font-size:1rem;color:var(--dim);font-weight:500;text-transform:uppercase;letter-spacing:.12em}
+  canvas{width:100%;height:auto;display:block;border-radius:12px;background:#070a10}
+  .controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  button.btn{background:#1a2230;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:9px 14px;cursor:pointer;font:500 .95rem var(--sans)}
+  button.btn:hover{border-color:var(--gold)}
+  button.btn.primary{background:var(--gold);color:#111;border-color:var(--gold);font-weight:700}
+  label.toggle{display:flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer;background:#121a26}
+  .stat{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px dashed var(--line)}
+  .stat:last-child{border-bottom:none}
+  .stat .k{font-weight:500}.stat .k small{display:block;color:var(--dim);font-weight:400;font-size:.86rem}
+  .stat .v{font-family:var(--mono);font-size:1.25rem;text-align:right;min-width:9ch}
+  .v.on{color:var(--mint)} .v.off{color:var(--off)} .v.gold{color:var(--gold)} .v.big{font-size:2.2rem;font-weight:700}
+  .msg{margin-top:12px;padding:10px 12px;border-radius:10px;background:#0b1018;border:1px solid var(--line);color:var(--dim);font-size:.93rem}
+  .msg.warn{border-color:#5a4a1a;color:#ffd98a}
+  .slider{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:8px 0}
+  .slider label{color:var(--dim);font-size:.9rem;min-width:8ch}
+  .slider input[type=range]{width:100%}
+  .slider .v{font-family:var(--mono);min-width:7ch;text-align:right}
+  .A{color:var(--sky)} .B{color:var(--rose)}
+  details{margin-top:14px;background:#0b1018;border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:var(--dim)}
+  details summary{cursor:pointer;color:var(--txt);font-weight:500}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:.92rem}
+  td{padding:7px 6px;border-top:1px solid var(--line);vertical-align:top}
+  td.id{font-family:var(--mono);color:var(--gold);font-weight:700;width:3.5ch}
+  td.f{font-family:var(--mono);white-space:nowrap}
+  .tag{display:inline-block;font-size:.75rem;padding:1px 7px;border-radius:6px;border:1px solid var(--line);color:var(--dim);margin-left:6px}
+  footer{color:var(--dim);font-size:.82rem;padding:6px 26px 26px}
+  a{color:var(--gold)}
 </style>
 </head>
 <body>
 <header>
-  <h1>Pendel: Wiederkehr, Zählen, Zeitmessen</h1>
-  <p>Zu Kapitel 4 des Frequenzprojekts. Das Pendel zählt seine Wiederkehr. Eine Frequenz in Hertz entsteht erst, wenn eine Uhr dazukommt.</p>
+  <div>
+    <h1>Pendel: <span>Wiederkehr</span>, Zählen, Vergleichen</h1>
+    <p>Zu Kapitel 4 des Frequenzprojekts. Erst ein Pendel: Wiederkehr erkennen und zählen. Dann zwei: Schwingungen vergleichen, ohne Sekunden.</p>
+  </div>
 </header>
 
-<main>
-  <section class="panel">
-    <canvas id="c" width="520" height="420"></canvas>
-    <div class="controls">
-      <button class="primary" id="kick">Anstoßen</button>
-      <button id="stop">Anhalten</button>
-      <button id="reset">Zurück auf Null</button>
-      <label class="toggle"><input type="checkbox" id="clock" checked> Uhr an</label>
-      <label class="toggle"><input type="checkbox" id="spinor"> Umlauf zählt bei ΔΦ = 2 (Spinor)</label>
-    </div>
-    <div class="note" id="hint">Das Pendel ruht. ΔΦ = 0. Keine Wiederkehr, keine Zeit. Das ist A0.</div>
-  </section>
+<nav class="tabs">
+  <button class="active" data-view="v1">Schritt 1 · Ein Pendel</button>
+  <button data-view="v2">Schritt 2 · Zwei Pendel vergleichen</button>
+</nav>
 
-  <section class="panel">
-    <div class="row">
-      <span class="id">A0</span>
-      <span class="formula">N := {ΔΦ = 0}<small>Nullraum: kein Phasenunterschied, daher keine Zeit</small></span>
-      <span class="val" id="vA0">ruht</span>
+<main>
+<!-- ===================== SCHRITT 1 ===================== -->
+<section class="view active" id="v1">
+  <div class="grid">
+    <div class="panel">
+      <h2>Ein Pendel</h2>
+      <canvas id="c1" width="560" height="400"></canvas>
+      <div class="controls">
+        <button class="btn primary" id="kick1">Anstoßen</button>
+        <button class="btn" id="stop1">Anhalten</button>
+        <button class="btn" id="reset1">Zurücksetzen</button>
+        <label class="toggle"><input type="checkbox" id="clock1" checked> Uhr an</label>
+      </div>
+      <div class="msg" id="msg1">Das Pendel liefert gerade keine Wiederkehr zum Zählen.</div>
     </div>
-    <div class="row">
-      <span class="id">A2</span>
-      <span class="formula">ΔΦ<small>Zählung: jedes Mal, wenn das Pendel denselben Punkt in derselben Richtung passiert, ist ein Umlauf vollendet. Ohne Uhr.</small></span>
-      <span class="val on big" id="vPhi">0</span>
+
+    <div class="panel">
+      <h2>Was man sieht</h2>
+      <div class="stat">
+        <div class="k">Wiederkehr gezählt<small>Eine vollständige Schwingung liegt zwischen zwei Durchgängen durch denselben Punkt in derselben Richtung. Zählt immer, ohne Uhr.</small></div>
+        <div class="v big gold" id="n1">0</div>
+      </div>
+      <div class="stat">
+        <div class="k">Messung: Schwingungen<small>Gezählt seit Beginn dieser Messung. Zählung und Dauer betreffen denselben Abschnitt.</small></div>
+        <div class="v" id="mN">—</div>
+      </div>
+      <div class="stat">
+        <div class="k">Messung: Dauer<small>Von außen, mit einer Uhr. Läuft von Durchgang zu Durchgang, nicht zwischendurch.</small></div>
+        <div class="v" id="mT">—</div>
+      </div>
+      <div class="stat">
+        <div class="k">Frequenz<small>f = Schwingungen / Dauer. Erst wenn Zählung und Uhr zusammenkommen.</small></div>
+        <div class="v" id="mF">—</div>
+      </div>
+      <div class="msg" id="msgM">Uhr an: Die Messung beginnt beim nächsten Durchgang.</div>
+      <details>
+        <summary>Was die Demo zeigt und was nicht</summary>
+        <p>Schalte die Uhr aus. Der Zähler oben läuft weiter. Die Messung darunter stoppt, und ohne Dauer gibt es keine Frequenz in Hertz. Das Pendel allein liefert Wiederkehr. Die Hertz-Zahl entsteht erst aus Zählung <em>plus</em> Uhr. Schaltest du die Uhr wieder ein, beginnt eine neue Messung, damit Zählung und Dauer immer zusammengehören.</p>
+        <p>Das Pendel setzt Raum und Zeit schon voraus. Es zeigt den Unterschied zwischen Wiederkehr, Zählen und Zeitmessen. Es erklärt nicht, wie Zeit entsteht. <span class="tag">Kapitel 4 · S</span></p>
+        <p>Das simulierte Pendel ist leicht gedämpft; wie beim echten Pendel hängt die Periode etwas von der Amplitude ab. Deshalb ändert sich die gemessene Frequenz mit der Zeit ein wenig.</p>
+      </details>
     </div>
-    <div class="row">
-      <span class="id">—</span>
-      <span class="formula">T<small>Uhr: gemessene Dauer in Sekunden. Nicht aus dem Pendel, sondern von außen.</small></span>
-      <span class="val" id="vT">0.00 s</span>
+  </div>
+</section>
+
+<!-- ===================== SCHRITT 2 ===================== -->
+<section class="view" id="v2">
+  <div class="grid">
+    <div class="panel">
+      <h2>Zwei Pendel, unabhängig</h2>
+      <canvas id="c2" width="560" height="400"></canvas>
+      <div class="controls">
+        <button class="btn primary" id="start2">Start</button>
+        <button class="btn" id="pause2">Pause</button>
+        <button class="btn" id="reset2">Zurücksetzen</button>
+      </div>
+      <div class="slider"><label class="A">A · f</label><input type="range" id="fA" min="0.2" max="2.0" step="0.05" value="1.0"><span class="v" id="fAv">1.00</span></div>
+      <div class="slider"><label class="B">B · f</label><input type="range" id="fB" min="0.2" max="2.0" step="0.05" value="1.25"><span class="v" id="fBv">1.25</span></div>
+      <div class="slider"><label class="A">A · φ₀</label><input type="range" id="pA" min="0" max="1" step="0.01" value="0"><span class="v" id="pAv">0.00</span></div>
+      <div class="slider"><label class="B">B · φ₀</label><input type="range" id="pB" min="0" max="1" step="0.01" value="0"><span class="v" id="pBv">0.00</span></div>
+      <div class="msg">Die Pendel sind nicht verbunden. Sie beeinflussen sich nicht. f ist hier eine Einstellung in Umläufen pro Takteinheit, φ₀ die Startphase in Umläufen (1 = ein voller Umlauf).</div>
     </div>
-    <div class="row">
-      <span class="id">A3</span>
-      <span class="formula">T = ΔΦ / f<small>umgestellt: f = ΔΦ / T. Braucht Zählung <em>und</em> Uhr.</small></span>
-      <span class="val" id="vF">—</span>
+
+    <div class="panel">
+      <h2>Vergleich ohne Sekunden</h2>
+      <div class="stat">
+        <div class="k"><span class="A">Pendel A</span> · Schwingungen<small>vollständige Wiederkehr, gezählt</small></div>
+        <div class="v big" id="nA" style="color:var(--sky)">0</div>
+      </div>
+      <div class="stat">
+        <div class="k"><span class="B">Pendel B</span> · Schwingungen<small>vollständige Wiederkehr, gezählt</small></div>
+        <div class="v big" id="nB" style="color:var(--rose)">0</div>
+      </div>
+      <div class="stat">
+        <div class="k">Maßstab<small>Das eine Pendel als Uhr für das andere</small></div>
+        <div class="v on" id="ratio">—</div>
+      </div>
+      <div class="msg" id="msgR">Während Pendel A zehn vollständige Schwingungen durchläuft, durchläuft Pendel B …</div>
+      <div class="stat">
+        <div class="k">Relative Phase<small>wirkliche Schwingungsphase von B gegenüber A, in Umläufen und in Radiant</small></div>
+        <div class="v" id="dphi">—</div>
+      </div>
+      <div class="msg" id="msgPhi"></div>
+      <details>
+        <summary>Was die Demo zeigt und was nicht</summary>
+        <p>Hier gibt es keine Sekunden. Pendel A ist die Uhr für Pendel B und umgekehrt. „Während A zehn Schwingungen macht, macht B zwölfeinhalb“ ist ein Vergleich von Wiederkehr mit Wiederkehr. Das ist der Gedanke aus Kapitel 4, Abschnitt „Wiederholungen miteinander vergleichen“.</p>
+        <p>Die relative Phase vergleicht die wirklichen Schwingungsphasen, nicht die Auslenkungen. Zwei Pendel können gleich weit ausgelenkt sein und sich trotzdem in entgegengesetzte Richtung bewegen. Bei gleicher Frequenz entspricht eine feste Phasendifferenz einer festen Verschiebung: Δt = Δφ / (2π·f). Bei unterschiedlichen Frequenzen läuft die Phase ständig auseinander, dann ist sie keine feste Dauer.</p>
+        <p>Auch dieser Vergleich setzt einen Ablauf voraus. Er erklärt nicht den Ursprung der Zeit. <span class="tag">Kapitel 4 · S</span></p>
+      </details>
     </div>
-    <div class="row">
-      <span class="id">A1</span>
-      <span class="formula">f [Hz]<small>erscheint erst, wenn Zählung und Uhr zusammenkommen</small></span>
-      <span class="val" id="vHz">—</span>
-    </div>
-    <div class="row">
-      <span class="id">A4</span>
-      <span class="formula">E = h·f<small>dieselbe Zahl in Energie geschrieben</small></span>
-      <span class="val" id="vE">—</span>
-    </div>
-    <div class="row">
-      <span class="id">A5</span>
-      <span class="formula">m = h·f / c²<small>dieselbe Zahl in Masse geschrieben</small></span>
-      <span class="val" id="vM">—</span>
-    </div>
-    <div class="note">Eine Skala, drei Schreibweisen. Beim Pendel zeigen A4 und A5 nur die Umrechnung, keine Masse des Pendels. Die Masse-Frequenz-Beziehung gilt für Teilchen (Compton-Frequenz), nicht für ein Pendel aus Holz und Schnur.</div>
-    <details>
-      <summary>Was die Demo zeigt und was nicht</summary>
-      <p>Schalte die Uhr aus. ΔΦ zählt weiter. Aber f, E und m verschwinden. Das Pendel allein liefert Wiederkehr, keine Frequenz in Hertz. Die Hertz-Zahl entsteht aus Zählung <em>plus</em> Uhr.</p>
-      <p>Das Pendel setzt Raum und Zeit schon voraus. Es zeigt den Unterschied zwischen Wiederkehr, Zählen und Zeitmessen. Es erklärt nicht, wie Zeit entsteht. (Kapitel 4, Status: S)</p>
-      <p>Einheiten wie im <a href="https://github.com/Christianfwb/universal-time-solver">Universal Time Solver</a>: ΔΦ in Zyklen, nicht Radiant. Ein Umlauf ist ΔΦ = 1 (= 2π rad). In Radiant: T = Δφ / (2πf). Das Pendel ist leicht gedämpft; die Periode hängt in dieser Simulation von der Amplitude ab, wie beim echten Pendel.</p>
-    </details>
-  </section>
+  </div>
+</section>
+
+<!-- ===================== ANNAHMEN ===================== -->
+<div class="panel" style="margin-top:16px">
+  <details>
+    <summary>Annahmen des Frequenzprojekts (A0–A5) und wie die Demo dazu steht</summary>
+    <p>Die Demo zeigt Pendel. Die folgenden Axiome sind Annahmen und Lesarten des Projekts, keine Messergebnisse dieser Demo. Einheiten wie im <a href="https://github.com/Christianfwb/universal-time-solver">Universal Time Solver</a>: ΔΦ in Umläufen (Zyklen), ein Umlauf = 1 = 2π rad.</p>
+    <table>
+      <tr><td class="id">A0</td><td class="f">N := {ΔΦ = 0}</td><td>Nullraum: kein Phasenunterschied. <em>Die Demo zeigt das nicht.</em> Ein stehendes Pendel ist nur ein Pendel, das keine Wiederkehr liefert. <span class="tag">posited</span></td></tr>
+      <tr><td class="id">A1</td><td class="f">f [Hz]</td><td>Frequenz an erster Stelle. In Schritt 1 erscheint f erst mit Uhr; in Schritt 2 ist f eine Einstellung. <span class="tag">posited</span></td></tr>
+      <tr><td class="id">A2</td><td class="f">ΔΦ unterscheidet Zustände</td><td>Der Zähler in Schritt 1 ist ΔΦ in Umläufen. Die relative Phase in Schritt 2 ist ein ΔΦ zwischen zwei Pendeln. <span class="tag">qualitative</span></td></tr>
+      <tr><td class="id">A3</td><td class="f">T = ΔΦ / f</td><td>Umgestellt f = ΔΦ / T: das ist die Messung in Schritt 1. Die Umstellung erklärt keinen Ursprung der Zeit (Kapitel 4). <span class="tag">posited</span></td></tr>
+      <tr><td class="id">A4</td><td class="f">E = h·f</td><td>Rechnerische Vergleichsgröße: <span id="aE" style="font-family:var(--mono)">—</span>. Dieselbe Zahl f in Energieeinheiten. <em>Keine Energie des Pendels.</em> <span class="tag">established</span></td></tr>
+      <tr><td class="id">A5</td><td class="f">m = h·f / c²</td><td>Rechnerische Vergleichsgröße: <span id="aM" style="font-family:var(--mono)">—</span>. Dieselbe Zahl f in Masseeinheiten; gilt für Teilchen (Compton-Frequenz). <em>Keine Masse des Pendels.</em> <span class="tag">established</span></td></tr>
+    </table>
+    <p>Eine Skala, drei Schreibweisen. A4 und A5 bringen keine neue Zahl, nur andere Einheiten für f aus Schritt 1.</p>
+  </details>
+</div>
 </main>
-<footer>Frequenzprojekt · Christian Berrang · Axiome v9.0 (A0–A5) · Code: MIT</footer>
+<footer>Frequenzprojekt · Christian Berrang · Axiome v9.0 · Code: MIT</footer>
 
 <script>
 (() => {
-  const h = 6.62607015e-34, c = 299792458;
-  const cv = document.getElementById('c'), ctx = cv.getContext('2d');
-  const W = cv.width, H = cv.height;
-  const pivot = { x: W/2, y: 40 }, L = 300, g = 9.81, damp = 0.015;
-
-  let theta = 0, omega = 0, running = false;
-  let phi = 0, halfCrossings = 0, lastSign = 0;
-  let tClock = 0, last = null;
-  let clockOn = true, spinor = false;
-
+  const h = 6.62607015e-34, c = 299792458, TAU = Math.PI*2;
   const $ = id => document.getElementById(id);
-  const fmt = (x, d=2) => x.toFixed(d);
-  const sci = x => { if (!isFinite(x) || x === 0) return '—'; const e = Math.floor(Math.log10(Math.abs(x))); return (x/10**e).toFixed(3) + '·10^' + e; };
+  const sci = x => { if (!isFinite(x)||x===0) return '—'; const e=Math.floor(Math.log10(Math.abs(x))); return (x/10**e).toFixed(3)+'·10^'+e; };
 
-  function setState() {
-    const a0 = (phi === 0 && !running && Math.abs(theta) < 1e-6);
-    $('vA0').textContent = a0 ? 'ruht' : 'angestoßen';
-    $('vA0').className = 'val ' + (a0 ? 'on' : 'off');
-    $('vPhi').textContent = spinor ? (phi/2).toFixed(1) : phi;
-    $('vT').textContent = clockOn ? fmt(tClock) + ' s' : 'aus';
-    $('vT').className = 'val ' + (clockOn ? 'on' : 'off');
-    const cycles = spinor ? phi/2 : phi;
-    const haveF = clockOn && cycles > 0 && tClock > 0;
-    const f = haveF ? cycles / tClock : NaN;
-    for (const id of ['vF','vHz','vE','vM']) $(id).className = 'val ' + (haveF ? 'on' : 'off');
-    $('vF').textContent  = haveF ? `${cycles} / ${fmt(tClock)}` : '—';
-    $('vHz').textContent = haveF ? fmt(f, 3) + ' Hz' : '—';
-    $('vE').textContent  = haveF ? sci(h*f) + ' J' : '—';
-    $('vM').textContent  = haveF ? sci(h*f/(c*c)) + ' kg' : '—';
-    $('hint').textContent = a0
-      ? 'Das Pendel ruht. ΔΦ = 0. Keine Wiederkehr, keine Zeit. Das ist A0.'
-      : (!clockOn ? 'Uhr aus: Das Pendel zählt weiter, aber ohne Uhr gibt es keine Frequenz in Hertz.'
-                  : 'Zählung und Uhr laufen. Erst zusammen ergeben sie f, und daraus E und m.');
+  // ---------- tabs ----------
+  document.querySelectorAll('nav.tabs button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('nav.tabs button').forEach(x=>x.classList.remove('active'));
+    document.querySelectorAll('.view').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active'); $(b.dataset.view).classList.add('active');
+  });
+
+  // ---------- helpers ----------
+  function drawPendulum(ctx, W, px, py, L, theta, color, label) {
+    ctx.strokeStyle='#1f2733'; ctx.lineWidth=1; ctx.setLineDash([4,6]);
+    ctx.beginPath(); ctx.moveTo(px,py); ctx.lineTo(px,py+L+30); ctx.stroke(); ctx.setLineDash([]);
+    const bx=px+L*Math.sin(theta), by=py+L*Math.cos(theta);
+    ctx.strokeStyle='#6b7687'; ctx.lineWidth=2; ctx.beginPath(); ctx.moveTo(px,py); ctx.lineTo(bx,by); ctx.stroke();
+    const g=ctx.createRadialGradient(bx-5,by-5,2,bx,by,18); g.addColorStop(0,'#fff'); g.addColorStop(.25,color); g.addColorStop(1,'rgba(0,0,0,0)');
+    ctx.fillStyle=g; ctx.beginPath(); ctx.arc(bx,by,18,0,TAU); ctx.fill();
+    ctx.fillStyle=color; ctx.beginPath(); ctx.arc(bx,by,11,0,TAU); ctx.fill();
+    ctx.fillStyle='#8b95a7'; ctx.beginPath(); ctx.arc(px,py,4,0,TAU); ctx.fill();
+    if (label){ ctx.fillStyle=color; ctx.font='bold 15px "Space Grotesk",sans-serif'; ctx.fillText(label, px-6, py-12); }
   }
 
-  function step(dt) {
-    const alpha = -(g/ (L/100)) * Math.sin(theta) - damp*omega;
-    omega += alpha*dt; theta += omega*dt;
-    // count: passing the lowest point (theta crosses 0) in the positive direction = one full cycle
-    const s = Math.sign(theta) || lastSign;
-    if (lastSign !== 0 && s !== lastSign) {
-      halfCrossings++;
-      if (s > 0) phi++;           // same point, same direction => one complete swing
+  // ======================= SCHRITT 1 =======================
+  (() => {
+    const cv=$('c1'), ctx=cv.getContext('2d'), W=cv.width, H=cv.height;
+    const px=W/2, py=48, L=290, g=9.81, Lm=2.0, damp=0.012;
+    let theta=0, omega=0, running=false;
+    let simT=0;                 // simulated time (seconds), used only by the "Uhr"
+    let lastSign=0;
+    let nTotal=0, armed=false;  // general counter: counts cycles between passes (same point, same direction)
+    let clockOn=true;
+    let meas={active:false, n:0, t0:null, tLast:null}; // measurement: same segment for count and duration
+    let flashUntil=0;
+
+    function startMeasurementAtNextPass(){ meas={active:true, n:0, t0:null, tLast:null}; }
+    function stopMeasurement(){ meas.active=false; }
+
+    function onPass(){ // pendulum passes lowest point moving in positive direction
+      if (armed) nTotal++; else armed=true;
+      if (clockOn && meas.active){
+        if (meas.t0===null){ meas.t0=simT; meas.tLast=simT; }
+        else { meas.n++; meas.tLast=simT; }
+      }
+      flashUntil=simT+0.15;
     }
-    lastSign = s;
-    if (clockOn) tClock += dt;
-    if (Math.abs(omega) < 0.002 && Math.abs(theta) < 0.004) { running = false; theta = 0; omega = 0; }
-  }
 
-  function draw() {
-    ctx.clearRect(0,0,W,H);
-    ctx.strokeStyle = '#2a2f3a'; ctx.lineWidth = 1;
-    ctx.beginPath(); ctx.moveTo(pivot.x, pivot.y); ctx.lineTo(pivot.x, pivot.y+L+40); ctx.stroke();
-    const bx = pivot.x + L*Math.sin(theta), by = pivot.y + L*Math.cos(theta);
-    ctx.strokeStyle = '#9aa3b2'; ctx.lineWidth = 2;
-    ctx.beginPath(); ctx.moveTo(pivot.x, pivot.y); ctx.lineTo(bx, by); ctx.stroke();
-    ctx.fillStyle = '#f5c542'; ctx.beginPath(); ctx.arc(bx, by, 16, 0, Math.PI*2); ctx.fill();
-    ctx.fillStyle = '#9aa3b2'; ctx.beginPath(); ctx.arc(pivot.x, pivot.y, 5, 0, Math.PI*2); ctx.fill();
-    // marker: "derselbe Punkt" (lowest point), arrow = "dieselbe Richtung"
-    ctx.fillStyle = '#5ad28a'; ctx.font = '13px system-ui';
-    ctx.fillText('derselbe Punkt →  dieselbe Richtung', pivot.x - 110, pivot.y + L + 32);
-    ctx.fillStyle = '#e8e8e8'; ctx.font = 'bold 22px ui-monospace, Menlo, monospace';
-    ctx.fillText('ΔΦ = ' + (spinor ? (phi/2).toFixed(1) : phi), 20, 34);
-    ctx.font = '14px system-ui'; ctx.fillStyle = clockOn ? '#5ad28a' : '#5c6372';
-    ctx.fillText(clockOn ? 'Uhr: ' + fmt(tClock) + ' s' : 'Uhr: aus', 20, 56);
-  }
+    function step(dt){
+      const a=-(g/Lm)*Math.sin(theta)-damp*omega;
+      omega+=a*dt; theta+=omega*dt; simT+=dt;
+      const s=Math.sign(theta)||lastSign;
+      if (lastSign!==0 && s!==lastSign && s>0) onPass();
+      lastSign=s;
+      if (Math.abs(omega)<0.003 && Math.abs(theta)<0.004){ running=false; theta=0; omega=0; lastSign=0; armed=false; }
+    }
 
-  function loop(ts) {
-    if (last === null) last = ts;
-    let dt = Math.min((ts - last)/1000, 0.05); last = ts;
-    if (running) { const n = 4; for (let i=0;i<n;i++) step(dt/n); }
-    draw(); setState();
+    function ui(){
+      $('n1').textContent=nTotal;
+      const haveSeg = clockOn && meas.active && meas.t0!==null && meas.n>0;
+      const T = haveSeg ? (meas.tLast-meas.t0) : 0;
+      $('mN').textContent = (clockOn&&meas.active&&meas.t0!==null) ? meas.n : '—';
+      $('mT').textContent = haveSeg ? T.toFixed(2)+' s' : (clockOn&&meas.active&&meas.t0!==null ? '0.00 s' : '—');
+      $('mF').textContent = haveSeg ? (meas.n/T).toFixed(3)+' Hz' : '—';
+      for (const id of ['mN','mT','mF']) $(id).className='v '+(haveSeg?'on':'off');
+      $('msg1').textContent = running ? (armed ? 'Jeder Durchgang durch den tiefsten Punkt nach rechts: eine Wiederkehr.' : 'Erster Durchgang markiert den Anfang. Ab dem zweiten wird gezählt.') : 'Das Pendel liefert gerade keine Wiederkehr zum Zählen.';
+      $('msgM').textContent = !clockOn ? 'Uhr aus: Der Zähler oben läuft weiter. Ohne Dauer gibt es keine Frequenz in Hertz.'
+        : (meas.t0===null ? 'Uhr an: Die Messung beginnt beim nächsten Durchgang.' : 'Zählung und Dauer betreffen denselben Abschnitt: von Durchgang zu Durchgang.');
+      $('msgM').className='msg'+(!clockOn?' warn':'');
+      const f = haveSeg ? meas.n/T : NaN;
+      $('aE').textContent = haveSeg ? sci(h*f)+' J' : '— (erst mit Messung in Schritt 1)';
+      $('aM').textContent = haveSeg ? sci(h*f/(c*c))+' kg' : '— (erst mit Messung in Schritt 1)';
+    }
+
+    function draw(){
+      ctx.clearRect(0,0,W,H);
+      // marker for "derselbe Punkt, dieselbe Richtung"
+      const my=py+L+22;
+      ctx.strokeStyle= simT<flashUntil ? '#4ee1a0' : '#2a3442'; ctx.lineWidth=2;
+      ctx.beginPath(); ctx.moveTo(px,my-6); ctx.lineTo(px,my+6); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(px+8,my); ctx.lineTo(px+30,my); ctx.lineTo(px+24,my-5); ctx.moveTo(px+30,my); ctx.lineTo(px+24,my+5); ctx.stroke();
+      ctx.fillStyle='#4ee1a0'; ctx.font='13px "Space Grotesk",sans-serif'; ctx.fillText('derselbe Punkt, dieselbe Richtung', px+38, my+5);
+      drawPendulum(ctx,W,px,py,L,theta,'#ffcc4d','');
+      ctx.fillStyle='#e9edf3'; ctx.font='bold 26px "JetBrains Mono",monospace'; ctx.fillText('Wiederkehr: '+nTotal, 18, 36);
+      ctx.font='14px "JetBrains Mono",monospace'; ctx.fillStyle= clockOn ? '#4ee1a0' : '#4a5262';
+      ctx.fillText(clockOn ? 'Uhr: an' : 'Uhr: aus', 18, 58);
+    }
+
+    let last=null;
+    function loop(ts){ if(last===null) last=ts; let dt=Math.min((ts-last)/1000,0.05); last=ts;
+      if(running){ const n=4; for(let i=0;i<n;i++) step(dt/n); }
+      draw(); ui(); requestAnimationFrame(loop); }
+
+    $('kick1').onclick=()=>{ if(!running){ theta=0.55; omega=0; lastSign=1; armed=false; if(clockOn) startMeasurementAtNextPass(); } else { omega+=0.7*Math.sign(omega||1); } running=true; };
+    $('stop1').onclick=()=>{ running=false; };
+    $('reset1').onclick=()=>{ running=false; theta=0; omega=0; lastSign=0; armed=false; nTotal=0; simT=0; meas={active:false,n:0,t0:null,tLast:null}; if(clockOn) startMeasurementAtNextPass(); };
+    $('clock1').onchange=e=>{ clockOn=e.target.checked; if(clockOn) startMeasurementAtNextPass(); else stopMeasurement(); };
+    startMeasurementAtNextPass();
     requestAnimationFrame(loop);
-  }
+  })();
 
-  $('kick').onclick = () => { if (!running) { theta = 0.6; omega = 0; lastSign = 1; } else { omega += 0.8*Math.sign(omega||1); } running = true; };
-  $('stop').onclick  = () => { running = false; };
-  $('reset').onclick = () => { running = false; theta = 0; omega = 0; phi = 0; halfCrossings = 0; lastSign = 0; tClock = 0; };
-  $('clock').onchange = e => { clockOn = e.target.checked; };
-  $('spinor').onchange = e => { spinor = e.target.checked; };
+  // ======================= SCHRITT 2 =======================
+  (() => {
+    const cv=$('c2'), ctx=cv.getContext('2d'), W=cv.width, H=cv.height;
+    const L=250, py=48, amp=0.5;
+    let tau=0, running=false;                 // tau = abstract "Takt" units, no seconds claimed
+    let fA=1.0, fB=1.25, pA=0, pB=0;          // f in cycles per tau-unit, phase offsets in cycles
+    let nA=0, nB=0, prevA=0, prevB=0;
 
-  requestAnimationFrame(loop);
+    const phaseA=()=>fA*tau+pA, phaseB=()=>fB*tau+pB;  // in cycles
+    const thetaOf=ph=>amp*Math.cos(TAU*ph);
+
+    function sync(){ fA=+$('fA').value; fB=+$('fB').value; pA=+$('pA').value; pB=+$('pB').value;
+      $('fAv').textContent=fA.toFixed(2); $('fBv').textContent=fB.toFixed(2); $('pAv').textContent=pA.toFixed(2); $('pBv').textContent=pB.toFixed(2); }
+    ['fA','fB','pA','pB'].forEach(id=>$(id).oninput=sync); sync();
+
+    function step(dt){
+      tau+=dt;
+      // count completed cycles since start: floor of elapsed cycles (phase at start is the reference point)
+      const cA=Math.floor(fA*tau), cB=Math.floor(fB*tau);
+      nA=cA; nB=cB;
+    }
+
+    function ui(){
+      $('nA').textContent=nA; $('nB').textContent=nB;
+      const r = fA>0 ? fB/fA : NaN;
+      $('ratio').textContent = isFinite(r) ? 'B : A = '+r.toFixed(3) : '—';
+      $('msgR').textContent = 'Während Pendel A zehn vollständige Schwingungen durchläuft, durchläuft Pendel B '+(10*r).toFixed(2)+'. '+(nA>0?'(Gezählt bisher: A '+nA+', B '+nB+'.)':'');
+      let d = (phaseB()-phaseA()) % 1; if (d<0) d+=1;   // relative phase in cycles, true oscillation phase
+      $('dphi').textContent = d.toFixed(3)+' Uml. · '+(d*TAU).toFixed(2)+' rad';
+      $('dphi').className='v '+(running||tau>0?'on':'off');
+      if (Math.abs(fA-fB)<1e-9) {
+        $('msgPhi').textContent='Gleiche Frequenz: Die relative Phase bleibt fest. Sie entspricht einer festen Verschiebung Δt = Δφ/(2π·f) = '+(d/fA).toFixed(3)+' Takteinheiten.';
+        $('msgPhi').className='msg';
+      } else {
+        $('msgPhi').textContent='Unterschiedliche Frequenzen: Die relative Phase läuft ständig weiter. Sie ist hier keine feste Dauer, sondern ein wandernder Unterschied.';
+        $('msgPhi').className='msg warn';
+      }
+    }
+
+    function draw(){
+      ctx.clearRect(0,0,W,H);
+      const xA=W*0.3, xB=W*0.7;
+      drawPendulum(ctx,W,xA,py,L,thetaOf(phaseA()),'#5ab8ff','A');
+      drawPendulum(ctx,W,xB,py,L,thetaOf(phaseB()),'#ff6b8a','B');
+      // phase dials (true oscillation phase), no connecting line between pendulums
+      const dial=(x,y,ph,col)=>{ ctx.strokeStyle='#2a3442'; ctx.lineWidth=2; ctx.beginPath(); ctx.arc(x,y,22,0,TAU); ctx.stroke();
+        const a=TAU*(ph%1); ctx.strokeStyle=col; ctx.beginPath(); ctx.moveTo(x,y); ctx.lineTo(x+20*Math.cos(a-Math.PI/2), y+20*Math.sin(a-Math.PI/2)); ctx.stroke(); };
+      dial(xA, py+L+45, phaseA(), '#5ab8ff'); dial(xB, py+L+45, phaseB(), '#ff6b8a');
+      ctx.fillStyle='#8b95a7'; ctx.font='12px "Space Grotesk",sans-serif';
+      ctx.fillText('Phase A', xA-24, py+L+80); ctx.fillText('Phase B', xB-24, py+L+80);
+      ctx.fillStyle='#e9edf3'; ctx.font='bold 18px "JetBrains Mono",monospace';
+      ctx.fillStyle='#5ab8ff'; ctx.fillText('A: '+nA, 18, 34); ctx.fillStyle='#ff6b8a'; ctx.fillText('B: '+nB, 18, 58);
+    }
+
+    let last=null;
+    function loop(ts){ if(last===null) last=ts; let dt=Math.min((ts-last)/1000,0.05); last=ts;
+      if(running) step(dt); draw(); ui(); requestAnimationFrame(loop); }
+
+    $('start2').onclick=()=>{ running=true; };
+    $('pause2').onclick=()=>{ running=false; };
+    $('reset2').onclick=()=>{ running=false; tau=0; nA=nB=0; };
+    requestAnimationFrame(loop);
+  })();
 })();
 </script>
 </body>
