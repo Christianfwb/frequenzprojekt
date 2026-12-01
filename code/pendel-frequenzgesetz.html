@@ -287,32 +287,34 @@
   (() => {
     const cv=$('c2'), ctx=cv.getContext('2d'), W=cv.width, H=cv.height;
     const L=250, py=48, amp=0.5;
-    let tau=0, running=false;                 // tau = abstract "Takt" units, no seconds claimed
-    let fA=1.0, fB=1.25, pA=0, pB=0;          // f in cycles per tau-unit, phase offsets in cycles
-    let nA=0, nB=0, prevA=0, prevB=0;
+    let running=false;
+    let fA=1.0, fB=1.25, pA=0, pB=0;          // f in cycles per Takteinheit, start phases in cycles
+    let phA=0, phB=0;                          // accumulated true phases (cycles); a new f only changes what follows
+    let nA=0, nB=0;
 
-    const phaseA=()=>fA*tau+pA, phaseB=()=>fB*tau+pB;  // in cycles
+    const phaseA=()=>phA, phaseB=()=>phB;
     const thetaOf=ph=>amp*Math.cos(TAU*ph);
 
-    function sync(){ fA=+$('fA').value; fB=+$('fB').value; pA=+$('pA').value; pB=+$('pB').value;
-      $('fAv').textContent=fA.toFixed(2); $('fBv').textContent=fB.toFixed(2); $('pAv').textContent=pA.toFixed(2); $('pBv').textContent=pB.toFixed(2); }
-    ['fA','fB','pA','pB'].forEach(id=>$(id).oninput=sync); sync();
+    function resetComparison(){ running=false; phA=pA; phB=pB; nA=nB=0; }
+    function syncF(){ fA=+$('fA').value; fB=+$('fB').value; $('fAv').textContent=fA.toFixed(2); $('fBv').textContent=fB.toFixed(2); }
+    function syncP(){ pA=+$('pA').value; pB=+$('pB').value; $('pAv').textContent=pA.toFixed(2); $('pBv').textContent=pB.toFixed(2); resetComparison(); }
+    ['fA','fB'].forEach(id=>$(id).oninput=syncF); ['pA','pB'].forEach(id=>$(id).oninput=syncP);
+    syncF(); pA=+$('pA').value; pB=+$('pB').value; $('pAv').textContent=pA.toFixed(2); $('pBv').textContent=pB.toFixed(2); resetComparison();
 
     function step(dt){
-      tau+=dt;
-      // count completed cycles since start: floor of elapsed cycles (phase at start is the reference point)
-      const cA=Math.floor(fA*tau), cB=Math.floor(fB*tau);
-      nA=cA; nB=cB;
+      // phase advances with the frequency set *now*; the past is never recomputed
+      phA+=fA*dt; phB+=fB*dt;
+      nA=Math.floor(phA-pA); nB=Math.floor(phB-pB);   // completed cycles since the start phase
     }
 
     function ui(){
       $('nA').textContent=nA; $('nB').textContent=nB;
       const r = fA>0 ? fB/fA : NaN;
       $('ratio').textContent = isFinite(r) ? 'B : A = '+r.toFixed(3) : '—';
-      $('msgR').textContent = 'Während Pendel A zehn vollständige Schwingungen durchläuft, durchläuft Pendel B '+(10*r).toFixed(2)+'. '+(nA>0?'(Gezählt bisher: A '+nA+', B '+nB+'.)':'');
+      $('msgR').textContent = 'Bei den aktuell eingestellten Frequenzen: Während Pendel A zehn vollständige Schwingungen durchläuft, durchläuft Pendel B '+(10*r).toFixed(2)+'. '+(nA>0?'Gezählt bisher: A '+nA+', B '+nB+'. Nach einem Frequenzwechsel beschreibt das Verhältnis nicht die gesamte bisherige Zählung.':'');
       let d = (phaseB()-phaseA()) % 1; if (d<0) d+=1;   // relative phase in cycles, true oscillation phase
       $('dphi').textContent = d.toFixed(3)+' Uml. · '+(d*TAU).toFixed(2)+' rad';
-      $('dphi').className='v '+(running||tau>0?'on':'off');
+      $('dphi').className='v '+(running||nA>0||nB>0?'on':'off');
       if (Math.abs(fA-fB)<1e-9) {
         $('msgPhi').textContent='Gleiche Frequenz: Die relative Phase bleibt fest. Sie entspricht einer festen Verschiebung Δt = Δφ/(2π·f) = '+(d/fA).toFixed(3)+' Takteinheiten.';
         $('msgPhi').className='msg';
@@ -343,7 +345,7 @@
 
     $('start2').onclick=()=>{ running=true; };
     $('pause2').onclick=()=>{ running=false; };
-    $('reset2').onclick=()=>{ running=false; tau=0; nA=nB=0; };
+    $('reset2').onclick=()=>{ resetComparison(); };
     requestAnimationFrame(loop);
   })();
 })();

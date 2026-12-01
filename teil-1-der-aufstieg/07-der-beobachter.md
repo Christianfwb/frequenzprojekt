@@ -16,7 +16,7 @@ Das Gerät erfasst dabei längst nicht alles, was im Zimmer geschieht. Es sagt u
 
 Beobachtung hat also mit einer bestimmten Beziehung zu tun. Wir müssen sagen, welcher Unterschied zugänglich ist und woran seine Erfassung erkennbar wird.
 
-**[D]** Als Beobachter im einfachen Sinn bezeichne ich hier etwas, das einen bestimmten Unterschied registrieren kann. Registrieren heißt: Der Unterschied hinterlässt im Beobachter eine Spur, die man ablesen oder weiterverwenden kann. In diesem Sinn kann auch ein Messgerät ein Beobachter sein.
+**[D]** Als Beobachter im einfachen Sinn bezeichne ich hier etwas, das einen bestimmten Unterschied registrieren kann. Registrieren heißt: Der Unterschied hinterlässt im Beobachter eine Spur, die man ablesen oder weiterverwenden kann. Diese Spur muss nicht dauerhaft erhalten bleiben. In diesem Sinn kann auch ein Messgerät ein Beobachter sein.
 
 Das ist eine Begriffsentscheidung für dieses Projekt. Sie schreibt dem Gerät weder ein Erleben noch ein Verständnis seiner Anzeige zu.
 
