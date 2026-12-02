@@ -1,6 +1,6 @@
 # 8. Was Aufstieg bedeutet
 
-*Erkenntnisstatus in diesem Kapitel: D – Definition · O – ontologische Annahme · S – offene Fragen. „Aufstieg“ bezeichnet hier einen Weg des Verstehens.*
+*Erkenntnisstatus in diesem Kapitel: D – Definition · O – ontologische Annahme · S – offene Fragen. „Aufstieg“ bezeichnet hier einen Weg des Verstehens und einen persönlichen Anspruch an das eigene Handeln.*
 
 Stell dir vor, du hörst ein Musikstück, das du noch nicht kennst. Zunächst fallen dir einzelne Töne auf. Vielleicht bleibt eine Stelle hängen. Beim nächsten Hören erkennst du sie wieder. Du bemerkst, wie sie vorbereitet wird und was danach folgt.
 
@@ -17,6 +17,8 @@ Beim Instrument haben wir diesen Weg bereits ein Stück zurückgelegt. Zuerst sa
 Jede dieser Fragen zeigt uns etwas anderes am selben Instrument. Zusammen helfen sie uns, genauer zu beschreiben, was geschieht.
 
 **[D]** Mit Aufstieg meine ich hier eine Erweiterung des Verständnisses: Wir erkennen Beziehungen zwischen Dingen, die wir bisher einzeln betrachtet haben, und können genauer sagen, was diese Beziehungen erklären und was offenbleibt.
+
+Für mich gehört dazu auch die Frage, wie ich mit diesem Verständnis lebe und welche Verantwortung ich für mein Handeln übernehme.
 
 Das Wort bezeichnet keine Rangordnung zwischen Menschen. Wer eine bestimmte Beziehung versteht, steht deshalb nicht über jemandem, der sie noch nicht kennt. Und es bezeichnet keine messbare Erhöhung einer persönlichen Frequenz. Es ist ein Bild für einen Lernweg.
 
@@ -57,6 +59,18 @@ Aber zwischen „Hier könnte etwas zusammenhängen“ und „So funktioniert es
 Vielleicht hilft dabei eine Formel. Vielleicht zeigt ein Versuch, dass unsere Vermutung nicht trägt. Vielleicht stellt jemand eine Frage, auf die wir noch keine Antwort haben.
 
 **[S]** Die gemeinsame Betrachtung von Zeit, Materie und Frequenz gibt uns eine Richtung für die weitere Arbeit. In den folgenden Teilen gehen wir der Frage nach, wie sich daraus eine genaue physikalische Beschreibung entwickeln lässt und wie wir sie prüfen können.
+
+## Was das für mein Handeln bedeutet
+
+Wenn ich mich als Teil eines Zusammenhangs verstehe, frage ich auch nach meinem eigenen Beitrag. Was bewirken meine Worte? Was löse ich mit einer Entscheidung aus? Und höre ich noch zu, wenn die Antwort anders ausfällt, als ich erwartet habe?
+
+Für mich gehört das zum Aufstieg: bewusster mit dem umzugehen, was ich denke, sage und tue. Ich möchte verstehen, bevor ich urteile, und bereit sein, eine Entscheidung zu ändern, wenn ich ihre Folgen besser erkenne.
+
+Das ist eine Haltung, die ich mit meiner Vorstellung verbinde. Andere Menschen können aus anderen Überzeugungen zu derselben Verantwortung finden.
+
+Es beginnt für mich schon in einem Gespräch. Ich kann sofort auf ein Wort reagieren, das mir fremd ist. Ich kann aber auch nachfragen, was der andere damit meint. Vielleicht verstehe ich danach seinen Gedanken besser. Vielleicht bleibt der Widerspruch bestehen, aber ich weiß genauer, worüber wir sprechen.
+
+Ich muss dafür nicht alle Zusammenhänge kennen. Ich kann bei dem anfangen, was mir zugänglich ist, und darauf achten, was meine Antwort verändert.
 
 ## Den eigenen Blick mitverändern
 
