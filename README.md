@@ -12,7 +12,7 @@ Das Frequenzprojekt ist eine Ontologie, und für mich mehr als eine theoretische
 
 Der Unterschied zur üblichen Betrachtung: Wir gehen davon aus, dass **Frequenz an erster Stelle steht** und sich daraus alles Weitere ableitet.
 
-In dieser Sichtweise ist **Materie geronnene Frequenz**, die aus dem **Nullraum** hervorgeht. Mit diesem Begriff nähere ich mich einer Frage, die Menschen seit Langem beschäftigt: Wo beginnt unsere Existenz? Auf meiner Suche bin ich Begriffen wie Vakuum, Quantenfeldern und vielen anderen begegnet. Sie bedeuten fachlich Unterschiedliches. Für mich verbinden sie sich mit derselben Frage nach dem Ursprung dessen, was existiert.
+In dieser Sichtweise ist **Materie geronnene Frequenz**, und ihr Ursprung ist das, was ich **Nullraum** nenne. Mit diesem Begriff nähere ich mich einer Frage, die Menschen seit Langem beschäftigt: Wo beginnt unsere Existenz? Auf meiner Suche bin ich Begriffen wie Vakuum, Quantenfeldern und vielen anderen begegnet. Sie bedeuten fachlich Unterschiedliches. Für mich verbinden sie sich mit derselben Frage nach dem Ursprung dessen, was existiert.
 
 Wie das geschehen könnte, darauf geht dieses Projekt ein. Es entwickelt wissenschaftliche Ansätze und soll die Zusammenhänge leichter verständlich machen. Dabei bleibt immer gekennzeichnet, was bekannte Physik ist und was eine eigene Annahme des Frequenzprojekts.
 
@@ -36,7 +36,7 @@ Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II 
 
 ## Kapitel
 
-*Die Kapitel entstehen gerade. Teil I ist bis Kapitel 7 geschrieben; die übrigen Dateien sind Platzhalter.*
+*Die Kapitel entstehen gerade. Teil I ist bis Kapitel 9 geschrieben, Kapitel 10 folgt; die übrigen Dateien sind Platzhalter.*
 
 ### Teil I – Das erste Frequenzgesetz: Der Aufstieg
 
@@ -91,6 +91,7 @@ Jede wesentliche Aussage trägt einen Status:
 | **P** | überprüfbare Vorhersage |
 | **E** | experimentelles Ergebnis |
 | **S** | Spekulation oder offene Frage |
+| **B** | bekannte Physik, Lehrbuchstand |
 
 Öffentliche physikalische Aussagen benötigen Zahlenwert, Toleranzbereich und vorher festgelegte Widerlegungsbedingung.
 
