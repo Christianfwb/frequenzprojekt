@@ -44,7 +44,11 @@ In der Einleitung habe ich ihn mit der Frage nach unserem Ursprung verbunden. Hi
 
 ## Was ich mir unter dem Nullraum vorstelle
 
-**[B]** Menschen haben immer wieder versucht zu verstehen, was der sichtbaren Welt zugrunde liegt. Auf meiner Suche bin ich dabei Begriffen wie Äther, Hilbertraum und Quantenvakuum begegnet. Sie stammen aus unterschiedlichen Zusammenhängen und bedeuten nicht dasselbe: Der Lichtäther war ein angenommenes Medium, in dem sich Licht ausbreiten sollte. Der Hilbertraum ist ein mathematischer Raum, in dem die Zustände eines Quantensystems beschrieben werden. Das Quantenvakuum ist der Grundzustand von Quantenfeldern. Keiner dieser Begriffe ist ein anderer Name für den Nullraum. Für mich berühren sie aber dieselbe Frage, die mich zu ihm geführt hat: Was liegt dem zugrunde, was wir als Wirklichkeit erfahren?
+Menschen haben immer wieder versucht zu verstehen, was der sichtbaren Welt zugrunde liegt. Auf meiner Suche bin ich dabei Begriffen wie Äther, Hilbertraum und Quantenvakuum begegnet. Sie stammen aus unterschiedlichen Zusammenhängen und bedeuten nicht dasselbe.
+
+**[B]** Der Lichtäther war ein angenommenes Medium, in dem sich Licht ausbreiten sollte. Der Hilbertraum ist ein mathematischer Raum, in dem die Zustände eines Quantensystems beschrieben werden. Das Quantenvakuum ist der Grundzustand von Quantenfeldern.
+
+Keiner dieser Begriffe ist ein anderer Name für den Nullraum. Für mich berühren sie aber dieselbe Frage, die mich zu ihm geführt hat: Was liegt dem zugrunde, was wir als Wirklichkeit erfahren?
 
 Ein Bild hilft mir, meine Vorstellung zu erklären. Stell dir ein Instrument vor, auf dem noch niemand spielt. Viele Töne sind auf ihm möglich. Noch keiner klingt.
 
