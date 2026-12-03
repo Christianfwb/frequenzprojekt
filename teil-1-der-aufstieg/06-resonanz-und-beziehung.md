@@ -1,6 +1,6 @@
 # 6. Resonanz und Beziehung
 
-*Erkenntnisstatus in diesem Kapitel: D – Definition · O – ontologische Annahme · S – offene Fragen. Physikalische Erläuterungen sind durch Quellen belegt; das Instrument dient zusätzlich als Bild.*
+*Erkenntnisstatus in diesem Kapitel: D – Definition · O – ontologische Annahme · S – offene Fragen · B – bekannte Physik. Physikalische Erläuterungen sind durch Quellen belegt; das Instrument dient zusätzlich als Bild.*
 
 Eine Saite klingt. Eine andere beginnt mitzuschwingen, obwohl wir sie nicht angeschlagen haben.
 
@@ -10,11 +10,11 @@ Im letzten Kapitel haben wir dieses Bild verwendet, um gegenseitige Beeinflussun
 
 Die Saiten brauchen eine Verbindung, über die eine Schwingung übertragen werden kann, etwa über Steg und Instrumentenkörper. Diese Verbindung nennen wir Kopplung.
 
-Die erste Saite regt die zweite an: Sie überträgt Energie auf sie.
+**[B]** Die erste Saite regt die zweite an: Sie überträgt Energie auf sie.
 
-Eine gespannte Saite besitzt bestimmte Eigenschwingungen. Enthält die Anregung dazu passende Frequenzen, kann die Saite besonders deutlich antworten.
+**[B]** Eine gespannte Saite besitzt bestimmte Eigenschwingungen. Enthält die Anregung dazu passende Frequenzen, kann die Saite besonders deutlich antworten.
 
-Dabei treten Verluste auf. Ein Teil der Schwingungsenergie wird beispielsweise als Schall abgegeben oder in Wärme umgewandelt. Ohne weitere Anregung verklingt der Klang. Das nennen wir Dämpfung. Die Musikakustik der [University of New South Wales](https://phys.unsw.edu.au/jw/musFAQ.html) erläutert diese Vorgänge am Mitschwingen von Instrumentensaiten.
+**[B]** Dabei treten Verluste auf. Ein Teil der Schwingungsenergie wird beispielsweise als Schall abgegeben oder in Wärme umgewandelt. Ohne weitere Anregung verklingt der Klang. Das nennen wir Dämpfung. Die Musikakustik der [University of New South Wales](https://phys.unsw.edu.au/jw/musFAQ.html) erläutert diese Vorgänge am Mitschwingen von Instrumentensaiten.
 
 Dass zwei Saiten nebeneinanderliegen, genügt also nicht. Entscheidend sind ihre Kopplung, ihre Schwingungseigenschaften und die Anregung.
 
@@ -30,7 +30,7 @@ Die Schaukel und das Instrument gehören zur bekannten Welt von Bewegung, Raum u
 
 ## „Resonanz ist das Fehlen von Widerstand“
 
-**[O – Leitbild]** Mit diesem Satz meine ich den Nullraum in meiner Vorstellung. Dort ist noch nichts voneinander getrennt. Im Bild aus Kapitel 2 ist er das Festgelegte, in dem noch nichts ausgeprägt ist. Frequenz schafft darin die Unterschiede, durch die bestimmte Formen hervortreten. Diese Formen bleiben mit ihrem gemeinsamen Ursprung verbunden.
+**[O – Leitbild]** Mit diesem Satz meine ich den Nullraum in meiner Vorstellung. Dort ist noch nichts voneinander getrennt. Im Bild aus Kapitel 2 ist er das Festgelegte, in dem noch nichts ausgeprägt ist. Mit der ersten Unterscheidung beschreibe ich etwas Bestimmtes. Mit Frequenz verbinde ich die Vorstellung seiner tragenden Wiederkehr, im Sinn meiner Vorstellung aus Kapitel 4. Darin suche ich den Zusammenhang mit materieller Form. Diese Formen bleiben mit ihrem gemeinsamen Ursprung verbunden.
 
 Wenn ich hier sage, dass nichts im Weg steht, meine ich dieses Ungetrenntsein. Ich beschreibe damit keinen gemessenen elektrischen oder mechanischen Widerstand.
 

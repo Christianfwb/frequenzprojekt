@@ -42,7 +42,7 @@ In Kapitel 1 hieß es: Ein Unterschied wird für einen Beobachter zur Informatio
 
 **Der Schlüssel zum Verständnis von Information liegt im jeweiligen Bezugssystem.**
 
-Ich verwende das Wort hier nicht so wie die Physik, wo ein Bezugssystem ein Koordinatensystem bezeichnet. Ich meine damit das, womit ein Beobachter erfasst und einordnet: beim Gerät sein Messbereich, beim Menschen auch Wissen, Erfahrung und, wie der übernächste Abschnitt zeigt, seine körperliche Existenz.
+Ich verwende das Wort hier nicht so wie die Physik, wo ein Bezugssystem ein Koordinatensystem bezeichnet. Ich meine damit das, womit ein Beobachter erfasst und einordnet. Dass dazu mehr gehört als Wissen und Erfahrung, zeigt der Abschnitt „Wir gehören zu unserem Bezugssystem“.
 
 Dieselbe Anzeige kann für zwei Menschen Unterschiedliches bedeuten, weil sie anderes Wissen und andere Erfahrungen mitbringen. Der eine liest eine Zahl. Der andere erkennt darin eine Veränderung, nach der er schon lange gesucht hat.
 
@@ -58,7 +58,7 @@ Ein Unterschied, den dieses Gerät nicht erfasst, ist deshalb nicht schon ein Un
 
 Mit Wissen und Erfahrung ist noch nicht alles gemeint. Auch das Thermometer muss mit dem verbunden sein, was es misst. Und wir Menschen stehen der Welt nicht körperlos gegenüber.
 
-**[O]** In meiner Vorstellung sind Zeit, Materie und Frequenz untrennbar miteinander verbunden. Wir selbst gehören zu diesem Zusammenhang. Er bildet das Bezugssystem, innerhalb dessen wir Unterschiede erfassen und Veränderungen erleben. Mit Bezugssystem meine ich deshalb mehr als unser Wissen und unsere Erfahrungen: Auch unsere körperliche Existenz gehört dazu. Wir betrachten die Welt aus diesem Zusammenhang heraus. Wie er zustande kommt, ist eine der Fragen des Frequenzprojekts.
+**[O]** In meiner Vorstellung sind Zeit, Materie und Frequenz untrennbar miteinander verbunden. Wir selbst gehören zu diesem Zusammenhang. Er bildet den Gesamtzusammenhang, innerhalb dessen wir Unterschiede erfassen und Veränderungen erleben. Das Bezugssystem des Beobachters ist selbst in diesen Gesamtzusammenhang eingebettet. Mit Bezugssystem meine ich deshalb mehr als unser Wissen und unsere Erfahrungen: Auch unsere körperliche Existenz gehört dazu. Wir betrachten die Welt aus diesem Zusammenhang heraus. Wie er zustande kommt, ist eine der Fragen des Frequenzprojekts.
 
 ## Wo die Rückkopplung hinzukommt
 
@@ -72,7 +72,7 @@ Das Thermometer allein brauchte diesen Regelkreis nicht, um einen Wert anzuzeige
 
 Auch das macht die Heizung nicht zu einem bewussten Wesen. Wir können beschreiben, wie sie auf Unterschiede reagiert und zurückwirkt, ohne ihr ein Erleben zuzuschreiben.
 
-**[O]** Mich interessiert daran ein Zusammenhang mit der Rückkopplungsannahme aus Kapitel 5: Könnte eine beständige Form so mit ihrer Umgebung verbunden sein, dass erfasste Unterschiede auf ihre eigenen Veränderungen zurückwirken und zu ihrem Erhalt beitragen? Dann wäre das Erfassen Teil dessen, was mit diesem Zusammenhang geschieht.
+**[O]** Hier betrachte ich die Rückkopplungsannahme aus Kapitel 5 auch im Austausch mit der Umgebung: Könnte eine beständige Form so mit ihrer Umgebung verbunden sein, dass erfasste Unterschiede auf ihre eigenen Veränderungen zurückwirken und zu ihrem Erhalt beitragen? Dann wäre das Erfassen Teil dessen, was mit diesem Zusammenhang geschieht.
 
 Die Heizungsregelung zeigt einen überschaubaren Fall von Rückkopplung. Sie erklärt damit noch nicht den Aufbau eines Teilchens. Wir dürfen einem Teilchen auch nicht allein deshalb eine Beobachterrolle zusprechen, weil wir Rückkopplung für seine Beständigkeit vermuten. Dafür müssten wir zeigen, welchen Unterschied es in welchem Sinn registriert.
 

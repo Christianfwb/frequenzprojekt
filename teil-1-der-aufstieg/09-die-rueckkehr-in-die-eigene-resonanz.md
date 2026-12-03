@@ -20,7 +20,7 @@ Das Wort Resonanz wird damit so verwendet wie am Ende der Kapitel 6 und 7. Es is
 
 Den Ausgangspunkt bildet für mich der Nullraum. Ich stelle ihn mir als Potenzial vor: Möglichkeiten, von denen noch keine als materielle Form verwirklicht ist. Mit dem Bild von Null und Eins beschreibe ich die erste Unterscheidung, durch die etwas Bestimmtes fassbar wird.
 
-Die Wiederholung dieser Bestimmung steht im Mittelpunkt meines Gedankens. Darauf ziele ich, wenn ich sage, dass Frequenz an erster Stelle steht. In der Wiederkehr suche ich den Zusammenhang zwischen Veränderung und Bestand. Die Phase gehört für mich zur Beschreibung davon, wie Schwingungszustände zueinander stehen; die Zeit zur Ordnung und zum Vergleich des Geschehens.
+Die Wiederholung dieser Bestimmung steht im Mittelpunkt meines Gedankens. Darauf ziele ich, wenn ich sage, dass Frequenz an erster Stelle steht. In der Wiederkehr suche ich den Zusammenhang zwischen Veränderung und Bestand. Beim Pendel können wir unterscheiden, an welcher Stelle seiner Schwingung es sich befindet und in welche Richtung es sich bewegt. Diese Stelle im Schwingungsablauf beschreiben wir mit der Phase. Die Phase gehört für mich zur Beschreibung davon, wie Schwingungszustände zueinander stehen; die Zeit zur Ordnung und zum Vergleich des Geschehens.
 
 Materie ist eine Form, die innerhalb dieses Geschehens ihren Bestand erhält. Dafür verwende ich das Bild der geronnenen Frequenz. Mit der Rückkopplung verbinde ich die Vorstellung, dass Veränderungen auf ihren eigenen Zusammenhang zurückwirken und zu seinem Bestand beitragen.
 

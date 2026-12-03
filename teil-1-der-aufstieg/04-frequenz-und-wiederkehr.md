@@ -1,6 +1,6 @@
 # 4. Frequenz und Wiederkehr
 
-*Erkenntnisstatus in diesem Kapitel: O – vorgeschlagene ontologische Annahme · D – Definition · S – offene Fragen*
+*Erkenntnisstatus in diesem Kapitel: O – vorgeschlagene ontologische Annahme · D – Definition · S – offene Fragen · B – bekannte Physik*
 
 Was macht aus A → B → A eine echte Wiederkehr?
 
@@ -38,7 +38,7 @@ Ein Pendel schwingt hin und zurück. Du kannst zählen, wie oft es denselben Pun
 
 Das Pendel setzt Bewegung in Raum und Zeit bereits voraus. Es zeigt hier den Unterschied zwischen Wiederkehr, Zählen und Zeitmessen — es erklärt noch nicht, wie Zeit entsteht. (Zum Ausprobieren: [Pendel-Demo](../code/pendel-frequenzgesetz.html).)
 
-Für eine Frequenz in Hertz brauchen wir zusätzlich zur Anzahl der Schwingungen eine gemessene Dauer in Sekunden. Erst mit diesem Bezug können wir angeben, wie viele Wiederholungen auf eine Sekunde entfallen.
+**[B]** Für eine Frequenz in Hertz brauchen wir zusätzlich zur Anzahl der Schwingungen eine gemessene Dauer in Sekunden. Erst mit diesem Bezug können wir angeben, wie viele Wiederholungen auf eine Sekunde entfallen.
 
 Genau hier liegt die Schwierigkeit, die mich beschäftigt: Wenn wir Frequenz als „Wiederholungen pro Sekunde“ verwenden, steckt die Zeit bereits darin. Mit dieser Definition allein können wir deshalb nicht erklären, woher Zeit kommt. Wir würden das, was wir erklären wollen, schon voraussetzen.
 

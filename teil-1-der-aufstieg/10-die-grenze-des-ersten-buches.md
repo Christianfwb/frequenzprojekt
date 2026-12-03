@@ -94,7 +94,7 @@ Schon in Kapitel 2 haben wir Raum und Energie als Teile der gemeinsamen Frage an
 
 Die Antworten gehören in dieselbe Beschreibung wie Zeit und Materie.
 
-**[B]** Für ein Teilchen mit Ruhemasse $m$ lässt sich seiner Ruheenergie $E_0 = mc^2$ die Compton-Frequenz $f_C = mc^2/h$ zuordnen. Damit gilt $E_0 = h f_C$. Diese Beziehung verbindet Masse, Energie und Frequenz; sie legt allein keine Ursache fest. (Zahlenwerte: [CODATA, Compton-Wellenlänge des Elektrons](https://physics.nist.gov/cgi-bin/cuu/Value?ecomwl).) Welche Größe eine Gleichung unter welchen Voraussetzungen beschreibt, muss deutlich bleiben. Eine umgestellte Gleichung allein legt noch keine Ursache fest.
+**[B]** Für ein Teilchen mit Ruhemasse $m$ lässt sich seiner Ruheenergie $E_0 = mc^2$ die Compton-Frequenz $f_C = mc^2/h$ zuordnen. Damit gilt $E_0 = h f_C$. Diese Beziehung verbindet Masse, Energie und Frequenz; sie legt allein keine Ursache fest. (Zahlenwerte: [CODATA, Compton-Wellenlänge des Elektrons](https://physics.nist.gov/cgi-bin/cuu/Value?ecomwl).) Welche Größe eine Gleichung unter welchen Voraussetzungen beschreibt, muss deutlich bleiben.
 
 Beim Beobachter führt der Weg von der Registrierung zum Einordnen und zum bewussten Erleben. Unsere Definitionen helfen, diese Fragen getrennt zu bearbeiten. Die eigene Erfahrung gibt ihnen persönliche Bedeutung; ihre Erklärung braucht jeweils passende Begriffe und Untersuchungen.
 

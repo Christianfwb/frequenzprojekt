@@ -22,7 +22,7 @@ Das ist eine Aufgabe für unseren Ansatz: Er muss erklären, unter welchen Bedin
 
 ## Wie Form entsteht
 
-Bleiben wir beim Instrument aus Kapitel 2. Eine Saite wird angeschlagen, ein Ton ist da. Wird sie immer wieder angeschlagen, bleibt der Ton. So weit sind wir gekommen: Form ist eine Bestimmung, die durch Wiederholung ihren Bestand erhält.
+Bleiben wir beim Instrument aus Kapitel 2. Eine Saite wird angeschlagen, ein Ton ist da. Wird sie immer wieder angeschlagen, bleibt der Ton. Daran knüpft meine Vorstellung an: Form ist eine Bestimmung, deren Bestand ich durch Wiederholung verstehen möchte.
 
 Aber ein einzelner Ton, der gehalten wird, ist noch kein Teilchen. Eine angeschlagene Saite kann andere, passend gestimmte und mit ihr gekoppelte Saiten zum Mitschwingen bringen. Die Saiten beeinflussen sich gegenseitig. Wir hören einen gemeinsamen Klang, der nach dem Anschlagen noch eine Weile anhält und schließlich verklingt.
 

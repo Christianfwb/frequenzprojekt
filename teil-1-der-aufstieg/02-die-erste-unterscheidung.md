@@ -1,6 +1,6 @@
 # 2. Die erste Unterscheidung
 
-*Erkenntnisstatus in diesem Kapitel: O – ontologische Annahme · D – Definition · S – offene Fragen*
+*Erkenntnisstatus in diesem Kapitel: O – ontologische Annahme · D – Definition · S – offene Fragen · B – bekannte Physik*
 
 Am Ende des ersten Kapitels stand die Frage: Was muss gegeben sein, damit sich überhaupt etwas von etwas anderem unterscheiden lässt?
 
@@ -44,11 +44,11 @@ In der Einleitung habe ich ihn mit der Frage nach unserem Ursprung verbunden. Hi
 
 ## Was ich mir unter dem Nullraum vorstelle
 
-Menschen haben immer wieder versucht zu verstehen, was der sichtbaren Welt zugrunde liegt. Auf meiner Suche bin ich dabei Begriffen wie Äther, Hilbertraum und Quantenvakuum begegnet. Sie stammen aus unterschiedlichen Zusammenhängen und bedeuten nicht dasselbe: Der Lichtäther war ein angenommenes Medium, in dem sich Licht ausbreiten sollte. Der Hilbertraum ist ein mathematischer Raum, in dem die Zustände eines Quantensystems beschrieben werden. Das Quantenvakuum ist der Grundzustand von Quantenfeldern. Keiner dieser Begriffe ist ein anderer Name für den Nullraum. Für mich berühren sie aber dieselbe Frage, die mich zu ihm geführt hat: Was liegt dem zugrunde, was wir als Wirklichkeit erfahren?
+**[B]** Menschen haben immer wieder versucht zu verstehen, was der sichtbaren Welt zugrunde liegt. Auf meiner Suche bin ich dabei Begriffen wie Äther, Hilbertraum und Quantenvakuum begegnet. Sie stammen aus unterschiedlichen Zusammenhängen und bedeuten nicht dasselbe: Der Lichtäther war ein angenommenes Medium, in dem sich Licht ausbreiten sollte. Der Hilbertraum ist ein mathematischer Raum, in dem die Zustände eines Quantensystems beschrieben werden. Das Quantenvakuum ist der Grundzustand von Quantenfeldern. Keiner dieser Begriffe ist ein anderer Name für den Nullraum. Für mich berühren sie aber dieselbe Frage, die mich zu ihm geführt hat: Was liegt dem zugrunde, was wir als Wirklichkeit erfahren?
 
-Ein Bild hilft mir, meine Vorstellung zu erklären. Stell dir ein Instrument vor, auf dem noch niemand spielt. Jeder Ton ist möglich. Keiner klingt.
+Ein Bild hilft mir, meine Vorstellung zu erklären. Stell dir ein Instrument vor, auf dem noch niemand spielt. Viele Töne sind auf ihm möglich. Noch keiner klingt.
 
-**[O]** So stelle ich mir den Nullraum vor: als zeitloses Potenzial, aus dem bestimmte Formen hervorgehen können. Er ist nicht leer. In ihm sind nach meiner Vorstellung Möglichkeiten enthalten, aber noch keine davon ist als materielle Form verwirklicht.
+**[O]** So stelle ich mir den Nullraum vor: als zeitloses Potenzial, aus dem bestimmte Formen hervorgehen können. Er ist nicht leer. In ihm sind nach meiner Vorstellung Möglichkeiten enthalten, aber noch keine davon ist als materielle Form verwirklicht. Welche Unterschiede wir schon voraussetzen, wenn wir von Möglichkeiten sprechen, bleibt dabei eine Frage. In Kapitel 10 kommen wir darauf zurück.
 
 Nun wird eine Saite angeschlagen. Ein Ton klingt. Von allen möglichen Tönen ist jetzt einer da.
 
@@ -56,11 +56,11 @@ Nun wird eine Saite angeschlagen. Ein Ton klingt. Von allen möglichen Tönen is
 
 Ein einmal angeschlagener Ton verklingt. Wer dieselbe Saite aber immer wieder anschlägt, hält den Ton. Die Wiederholung ist auf diesen Ton gerichtet, nicht auf irgendeinen.
 
-**[O]** Das meine ich mit gezielter Wiederholung. Nicht, dass jemand zielt, sondern dass die Wiederholung immer dieselbe Bestimmung trifft. Durch Wiederholung erhält die verwirklichte Form in meiner Vorstellung ihren Bestand. Hier liegt der Grund, warum in meinem Ansatz die Frequenz an erster Stelle steht: Sie ist der Name für diese tragende Wiederholung.
+**[O]** Das meine ich mit gezielter Wiederholung. Nicht, dass jemand zielt, sondern dass die Wiederholung immer dieselbe Bestimmung trifft. In dieser Wiederholung suche ich einen Beitrag zum Bestand der verwirklichten Form. Wie sie mit Rückkopplung zusammenhängt, greift Kapitel 5 auf. Hier liegt der Grund, warum in meinem Ansatz die Frequenz an erster Stelle steht: Sie ist der Name für diese tragende Wiederholung.
 
 Wer aus der Technik kommt, kennt ein zweites Bild: In einem Rechner gibt es Speicher, dessen Inhalt festliegt, und Speicher, dessen Inhalt sich ständig ändert (in der Technik: ROM und RAM). Der Nullraum wäre in diesem Bild das Festgelegte, das alle Möglichkeiten enthält. Die verwirklichte Form wäre das Veränderliche, das sich darin gerade ausprägt. Das ist ein Vergleich, keine Funktionsweise.
 
-Ich behaupte damit nicht, die Physik habe Wellen und Frequenzen übersehen. Sie beschreibt sie seit über hundert Jahren mit großer Genauigkeit. Neu ist allein die Reihenfolge, in der ich lese: Nicht die Materie schwingt, sondern die Wiederholung bringt das hervor, was wir Materie nennen.
+**[O]** Ich behaupte damit nicht, die Physik habe Wellen und Frequenzen übersehen. Sie beschreibt sie seit über hundert Jahren mit großer Genauigkeit. Neu ist allein die Reihenfolge, in der ich lese: Nicht die Materie schwingt, sondern die Wiederholung bringt das hervor, was wir Materie nennen.
 
 **[S]** Wie aus dem Potenzial eine erste Bestimmung wird und warum sich eine Bestimmung wiederholt, statt zu vergehen, ist damit nicht erklärt. Im Bild schlägt jemand die Saite an. Daraus folgt nicht, dass der Nullraum einen Spieler braucht. Wodurch eine erste Bestimmung zustande kommt, erklärt das Bild nicht. Das ist die Frage, zu der dieses Buch hinführt.
 
