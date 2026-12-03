@@ -36,7 +36,7 @@ Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II 
 
 ## Kapitel
 
-*Die Kapitel entstehen gerade. Teil I ist bis Kapitel 9 geschrieben, Kapitel 10 folgt; die übrigen Dateien sind Platzhalter.*
+*Die Kapitel entstehen gerade. Teil I ist vollständig. Teil II und III sind Platzhalter.*
 
 ### Teil I – Das erste Frequenzgesetz: Der Aufstieg
 
