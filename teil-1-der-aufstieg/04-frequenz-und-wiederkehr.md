@@ -4,15 +4,13 @@
 
 Was macht aus A → B → A eine echte Wiederkehr?
 
-Wir können die Zeichen aufschreiben. Wir können den Pfeil zurück zu A zeichnen. Aber dadurch geschieht noch nichts. Das war die offene Frage aus dem letzten Kapitel. Sie bleibt auch dann bestehen, wenn wir die Zeichnung einen Kreis nennen.
+Wir können die Zeichen aufschreiben. Wir können den Pfeil zurück zu A zeichnen. Aber dadurch geschieht noch nichts. Das war die offene Frage aus dem letzten Kapitel.
 
-Wenn wir hier weiterkommen wollen, müssen wir sagen, was wir zusätzlich annehmen. Frequenz allein löst es nicht.
+Wenn wir hier weiterkommen wollen, müssen wir sagen, was wir zusätzlich annehmen.
 
 ## Was heißt „wieder“?
 
-Wenn etwas wiederkehrt, müssen wir erkennen können, was wiederkehrt. Dabei muss nicht alles gleich sein. Zwei Töne können dieselbe Tonhöhe haben und sich trotzdem in ihrer Lautstärke unterscheiden. Was wir als gleich behandeln, hängt davon ab, welches Merkmal wir betrachten.
-
-Das Beispiel stammt aus unserer alltäglichen, zeitlichen Erfahrung. Für unseren Aufbau nehmen wir daraus zunächst nur die Frage mit: Woran machen wir die Übereinstimmung fest?
+Wenn etwas wiederkehrt, müssen wir erkennen können, was wiederkehrt. Dabei muss nicht alles gleich sein. Zwei Töne können dieselbe Tonhöhe haben und sich trotzdem in ihrer Lautstärke unterscheiden. Was wir als gleich behandeln, hängt davon ab, welches Merkmal wir betrachten. Woran machen wir die Übereinstimmung fest?
 
 **[D]** Von Wiederkehr spreche ich hier, wenn in einem tatsächlichen Veränderungszusammenhang ein Zustand oder ein bestimmtes Merkmal erneut verwirklicht ist. Wir müssen dabei angeben, welches Merkmal übereinstimmt und wodurch wir verschiedene Vorkommnisse unterscheiden.
 
@@ -24,11 +22,7 @@ Das Wort „erneut“ enthält bereits eine Ordnung. Wir können auf eine Angabe
 
 **[O – Annahme tatsächlicher Wiederkehr]** Als Ausgangspunkt für die weitere Untersuchung nehmen wir an, dass es tatsächliche Veränderungszusammenhänge gibt, in denen bestimmte Merkmale wiederkehren. Diese Wiederkehr wird nicht durch unsere Beschreibung erzeugt und setzt nach diesem Ansatz keinen bewussten Beobachter voraus.
 
-Damit sagen wir ausdrücklich, was in den Pfeilen bisher nicht enthalten war: Die Beziehungen sollen ein wirkliches Geschehen beschreiben. Dieses Geschehen leiten wir hier weder aus dem Nullraum noch aus der ersten Unterscheidung ab. Wir nehmen es als zusätzliche Grundlage an.
-
-Auch die Wiederkehr selbst ist damit vorausgesetzt. Eine Erklärung dafür, warum ein Zusammenhang besteht, warum er sich verändert und weshalb bestimmte Merkmale wiederkehren, haben wir dadurch noch nicht gewonnen. Der Name der Annahme soll diese Lücke sichtbar machen.
-
-Wir können nun untersuchen, was sich unter dieser Annahme beschreiben lässt. Ob sie als Grundlage ausreicht, muss sich dabei erst zeigen.
+Wir nehmen dieses Geschehen als zusätzliche Grundlage an; aus dem Nullraum oder der ersten Unterscheidung haben wir es bisher nicht abgeleitet. Auch die Wiederkehr selbst ist damit vorausgesetzt. Der Name der Annahme soll diese Lücke sichtbar machen. Was sie uns gibt: Ab hier dürfen wir sagen, dass ein Pendel wirklich schwingt und nicht nur auf dem Papier. Nun untersuchen wir, was sich damit beschreiben lässt.
 
 ## Wiederkehr ist noch kein gleichmäßiger Takt
 
@@ -40,19 +34,13 @@ Das Pendel setzt Bewegung in Raum und Zeit bereits voraus. Es zeigt hier den Unt
 
 **[B]** Für eine Frequenz in Hertz brauchen wir zusätzlich zur Anzahl der Schwingungen eine gemessene Dauer in Sekunden. Erst mit diesem Bezug können wir angeben, wie viele Wiederholungen auf eine Sekunde entfallen.
 
-Genau hier liegt die Schwierigkeit, die mich beschäftigt: Wenn wir Frequenz als „Wiederholungen pro Sekunde“ verwenden, steckt die Zeit bereits darin. Mit dieser Definition allein können wir deshalb nicht erklären, woher Zeit kommt. Wir würden das, was wir erklären wollen, schon voraussetzen.
-
-Auch wenn wir die Beziehung umstellen und aus einer bekannten Frequenz eine Dauer berechnen, haben wir damit noch keinen Ursprung der Zeit erklärt. Wir haben eine Beziehung zwischen Größen benutzt, deren Bedeutung bereits festgelegt ist.
-
-**Wiederkehr allein ist noch keine Frequenz in Hertz. Was wir erklären wollen, dürfen wir nicht unbemerkt schon in unserer Erklärung voraussetzen.**
+Genau hier liegt die Schwierigkeit, die mich beschäftigt: Wenn wir Frequenz als „Wiederholungen pro Sekunde“ verwenden, steckt die Zeit bereits darin. Mit dieser Definition allein können wir deshalb nicht erklären, woher Zeit kommt. Auch wenn wir die Beziehung umstellen und aus einer bekannten Frequenz eine Dauer berechnen, bleibt es dabei: Wir benutzen Größen, deren Bedeutung schon feststeht.
 
 ## Was ich mit Frequenz an erster Stelle meine
 
-**[O]** Mit dem Vorrang der Frequenz verbinde ich die Vorstellung, dass wiederkehrende dynamische Zusammenhänge für das Verständnis von Zeit und Materie grundlegend sein könnten. „Frequenz“ ist an dieser Stelle der Leitbegriff dieser Vorstellung. Eine von Zeit unabhängige physikalische Größe ist damit noch nicht definiert.
+**[O]** Mit dem Vorrang der Frequenz verbinde ich die Vorstellung, dass wiederkehrende dynamische Zusammenhänge für das Verständnis von Zeit und Materie grundlegend sein könnten. „Frequenz“ ist an dieser Stelle der Leitbegriff dieser Vorstellung, nicht die messbare Größe in Hertz. Der Zusammenhang zwischen beiden ist eine Aufgabe des Projekts.
 
-Wir müssen deshalb zwischen Wiederkehr als angenommener Struktur eines Geschehens und einer messbaren Frequenz unterscheiden. Der Zusammenhang zwischen beiden ist eine Aufgabe des Projekts. Wir können ihn nicht dadurch herstellen, dass wir beide mit demselben Wort bezeichnen.
-
-**[S]** Meine Frage setzt deshalb bei der angenommenen Veränderung und Wiederkehr an: Könnte das, was wir als Dauer messen, aus den Beziehungen solcher Vorgänge verständlich werden? Dafür müssten wir erklären, wie die Vorgänge miteinander vergleichbar werden und unter welchen Bedingungen daraus ein verlässliches Zeitmaß entstehen kann. Ein Zeitmaß zu gewinnen und die Existenz von Zeit zu erklären, sind dabei unterschiedliche Aufgaben.
+Meine nächste Frage lautet deshalb: Könnte das, was wir als Dauer messen, aus den Beziehungen wiederkehrender Vorgänge verständlich werden? Dafür müssten wir erklären, wie solche Vorgänge miteinander vergleichbar werden und unter welchen Bedingungen daraus ein verlässliches Zeitmaß entsteht.
 
 ## Wiederholungen miteinander vergleichen
 
@@ -60,28 +48,23 @@ Unter unserer Annahme können wir versuchen, zwei wiederkehrende Vorgänge mitei
 
 Aber auch hier müssen wir aufpassen. Das Wort „während“ setzt einen gemeinsamen Vergleichszusammenhang voraus. Wir müssten angeben, wie die Zählungen einander zugeordnet werden. Außerdem müssen wir prüfen, ob das Verhältnis beständig bleibt und unter welchen Bedingungen es sich verändert.
 
-Ein solcher Vergleich wäre ein möglicher Ansatz für ein Zeitmaß. Er würde für sich genommen weder erklären, warum die Vorgänge stattfinden, noch beweisen, dass jede Form von Zeit aus ihnen entsteht.
-
-Hinter all dem steht die Frage, die mich im Frequenzprojekt beschäftigt: Warum bewegt sich ein Teilchen überhaupt? Was bedeutet seine Bewegung? Ich bin überzeugt, dass uns diese Fragen helfen können, den Zusammenhang zwischen Frequenz, Materie und Zeit zu verstehen.
-
-Dieses erste Buch führt zu diesen Fragen hin. Ich lasse ihre Beantwortung hier bewusst offen. Für den vorliegenden Aufbau gilt: Wiederkehr allein ist noch keine Frequenz in Hertz, und Frequenz allein erklärt nicht, warum etwas geschieht.
-
-**[S]** In diesem Buch bleibt damit offen, wodurch tatsächliche Veränderung zustande kommt und ob sich Dauer aus Beziehungen zwischen wiederkehrenden Vorgängen erklären lässt. Wie dieser Gedanke mit der Zeit zusammenhängt, die wir tatsächlich messen, gehört zur weiteren Arbeit des Frequenzprojekts.
+Hinter all dem steht die Frage, die mich im Frequenzprojekt beschäftigt: Warum bewegt sich ein Teilchen überhaupt? Was bedeutet seine Bewegung? Ich bin überzeugt, dass uns diese Fragen helfen können, den Zusammenhang zwischen Frequenz, Materie und Zeit zu verstehen. Dieses erste Buch führt zu diesen Fragen hin. Ich lasse ihre Beantwortung hier bewusst offen.
 
 ## Was damit für die Materie offenbleibt
 
 Wir sind mit diesen Fragen bei dem Bild der geronnenen Frequenz angekommen. Wenn wir Materie als beständigen dynamischen Zusammenhang verstehen möchten, müssen wir erklären, was darin erhalten bleibt.
 
-Wiederkehr allein reicht dafür nicht aus. Dass ein Merkmal erneut vorkommt, macht daraus noch kein Teilchen. Es erklärt auch noch nicht dessen Masse, Ladung oder andere Eigenschaften.
+Wiederkehr allein reicht dafür nicht aus. Dass ein Merkmal erneut vorkommt, macht daraus noch kein Teilchen.
 
-**[S]** Welche zusätzlichen Bedingungen aus einem wiederkehrenden Zusammenhang eine stabile, physikalisch erkennbare Identität machen könnten, ist die nächste Frage. Dabei müssen wir auch klären, was „stabil“ bedeutet und gegenüber welchen Veränderungen diese Identität erhalten bleibt.
+**[S]** Wie aus den Beziehungen wiederkehrender Vorgänge ein verlässliches Zeitmaß wird, gehört zur weiteren Arbeit. Davon unterscheiden wir die Frage, warum überhaupt etwas geschieht. Ein Vergleich von Wiederholungen beantwortet sie für sich genommen nicht. Auch Masse, Ladung und die anderen Eigenschaften eines Teilchens sind damit noch nicht erklärt.
 
-Dieses Kapitel setzt daher einen benannten Ausgangspunkt: tatsächliche Wiederkehr als zusätzliche Annahme. Es zeigt zugleich, welche Erklärung noch fehlt. Warum überhaupt etwas geschieht, lässt sich nicht aus dem Wort Frequenz ablesen.
+Dieses Kapitel setzt einen benannten Ausgangspunkt: tatsächliche Wiederkehr als zusätzliche Annahme. Und es zeigt die Schwierigkeit, die dabei nicht verschwindet:
+
+**Wenn man Zeit erklären will, darf man sie nicht schon in der Definition der Größe verstecken, aus der man sie ableiten möchte.**
 
 **Was müsste erhalten bleiben, damit wir in einem dynamischen Zusammenhang dasselbe Teilchen erkennen können?**
 
 Damit beschäftigt sich Kapitel 5, „Das Teilchen als stabile Identität“.
-
 
 ---
 
