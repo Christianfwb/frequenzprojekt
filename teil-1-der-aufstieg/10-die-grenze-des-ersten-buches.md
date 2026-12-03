@@ -68,7 +68,7 @@ Wenn wir aus solchen Zusammenhängen Zeit verständlich machen wollen, müssen w
 
 **[S]** Die Aufgabe lautet: Welche Beziehungen lassen sich ohne ein vorgegebenes Zeitmaß beschreiben, welche Ordnung setzen sie dennoch voraus, und wie lässt sich daran eine messbare Dauer anschließen? So können wir prüfen, ob wir ein Zeitmaß aus Beziehungen gewinnen oder Zeit lediglich unter einem anderen Namen wieder einsetzen.
 
-Ein kleines Beispiel hilft, diese Aufgabe greifbar zu machen. Stellen wir uns vor, zwischen zwei gemeinsam festgelegten Vergleichsereignissen zählen wir bei A drei vollständige Wiederholungen und bei B zwei. Dann haben wir ein Verhältnis von drei zu zwei beschrieben. Für diese Angabe brauchen wir noch keine Sekunden. Die [Pendel-Demo](../code/pendel-frequenzgesetz.html) zu Kapitel 4 zeigt genau diesen Vergleich: zwei Zähler, kein Zeitmaß.
+Ein kleines Beispiel hilft, diese Aufgabe greifbar zu machen. Stellen wir uns vor, zwischen zwei gemeinsam festgelegten Vergleichsereignissen zählen wir bei A drei vollständige Wiederholungen und bei B zwei. Dann haben wir ein Verhältnis von drei zu zwei beschrieben. Für diese Angabe brauchen wir noch keine Sekunden. Die [Pendel-Demo](../code/pendel-frequenzgesetz.html) zu Kapitel 4 veranschaulicht diesen Vergleich mit zwei Schwingern, deren Wiederholungen ohne Sekundenangabe verglichen werden.
 
 Wir müssen aber erklären, wie wir die gemeinsamen Grenzen des Vergleichs festlegen und die Vorkommnisse einander zuordnen. Anschließend können wir untersuchen, ob dasselbe Verhältnis bei weiteren Vergleichen erhalten bleibt. Erst dann wird aus einer einzelnen Zählung ein möglicher verlässlicher Maßstab.
 
@@ -94,7 +94,7 @@ Schon in Kapitel 2 haben wir Raum und Energie als Teile der gemeinsamen Frage an
 
 Die Antworten gehören in dieselbe Beschreibung wie Zeit und Materie.
 
-**[B]** Die bekannte Beziehung E = h·f = m·c², die de Broglie als innere Uhr des Teilchens gelesen hat, zeigt eine solche Verbindung zwischen Frequenz, Masse und Energie. Welche Größe sie unter welchen Voraussetzungen beschreibt, muss deutlich bleiben. Eine umgestellte Gleichung allein legt noch keine Ursache fest.
+**[B]** Für ein Teilchen mit Ruhemasse $m$ lässt sich seiner Ruheenergie $E_0 = mc^2$ die Compton-Frequenz $f_C = mc^2/h$ zuordnen. Damit gilt $E_0 = h f_C$. Diese Beziehung verbindet Masse, Energie und Frequenz; sie legt allein keine Ursache fest. (Zahlenwerte: [CODATA, Compton-Wellenlänge des Elektrons](https://physics.nist.gov/cgi-bin/cuu/Value?ecomwl).) Welche Größe eine Gleichung unter welchen Voraussetzungen beschreibt, muss deutlich bleiben. Eine umgestellte Gleichung allein legt noch keine Ursache fest.
 
 Beim Beobachter führt der Weg von der Registrierung zum Einordnen und zum bewussten Erleben. Unsere Definitionen helfen, diese Fragen getrennt zu bearbeiten. Die eigene Erfahrung gibt ihnen persönliche Bedeutung; ihre Erklärung braucht jeweils passende Begriffe und Untersuchungen.
 
