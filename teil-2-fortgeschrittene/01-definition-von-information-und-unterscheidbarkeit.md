@@ -14,6 +14,8 @@ Nehmen wir schließlich das ganze Instrument aus dem Bild. Worauf beziehen wir u
 
 Hier nehmen wir die Frage vom Ende des ersten Buches auf: Wenn wir dem Nullraum Möglichkeiten zuschreiben, woher kommt deren Unterscheidbarkeit?
 
+Dahinter steht die Frage, die mich durch dieses Projekt begleitet: Wie hängt das, was möglich ist, mit dem zusammen, was als Materie wirklich da ist? Beim Instrument sind die Saiten schon vorhanden, bevor ein Ton klingt. Doch was setzen wir voraus, wenn wir verstehen wollen, wie überhaupt eine materielle Form zustande kommt und Bestand hat? Deshalb beginnen wir bei den Unterschieden. Von dort aus möchte ich ihren Zusammenhang mit Wiederkehr und Beständigkeit untersuchen.
+
 Um daran weiterarbeiten zu können, möchte ich genauer sagen, was wir unter einem Unterschied verstehen, wie er zugänglich wird und wann wir von Information für einen Beobachter sprechen. Die Saiten helfen uns dabei. Sie gehören bereits zu einer Welt mit Raum und Zeit; an ihnen klären wir die Begriffe, mit denen wir nach deren Grundlagen fragen.
 
 ## In welcher Hinsicht verschieden?
