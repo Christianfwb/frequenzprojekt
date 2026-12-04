@@ -44,7 +44,7 @@ Auch die Rückkehr zu A braucht eine Unterscheidung. Die Phase kann wieder diese
 
 Wir können unsere vier Stellen auf einem Kreis markieren. A liegt am Anfang, B ein Viertel der gezeichneten Runde weiter, C bei der Hälfte und D bei drei Vierteln.
 
-**[D]** Für dieses vereinfachte Schema vergeben wir die Phasenwerte A = 0, B = ¼, C = ½ und D = ¾, jeweils in Einheiten einer vollständigen Runde. Nach einer Runde beginnt dieselbe Phasenbezeichnung erneut bei 0. So zählen auch die [Pendel-Demo](../code/pendel-frequenzgesetz.html) und der [Universal Time Solver](https://github.com/Christianfwb/universal-time-solver): Phase in Runden, eine vollständige Runde ist 1.
+**[D]** Für dieses vereinfachte Schema vergeben wir die Phasenwerte A = 0, B = ¼, C = ½ und D = ¾, jeweils in Einheiten einer vollständigen Runde. Nach einer Runde beginnt dieselbe Phasenbezeichnung erneut bei 0. Wir geben die Phase hier in Runden an; eine vollständige Runde entspricht 1.
 
 Diese Zahlen sind eine Festlegung für unser Schema. Sie sind kein mathematisches Ergebnis über die Natur. Wir haben vier Markierungen gleichmäßig auf einer Zeichnung verteilt. Damit haben wir weder gemessen, wie lange das Pendel zwischen ihnen braucht, noch festgelegt, wie alle Zwischenstellen zu Zahlen werden sollen.
 
