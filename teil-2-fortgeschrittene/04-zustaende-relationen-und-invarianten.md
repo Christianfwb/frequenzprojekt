@@ -78,7 +78,9 @@ Auch eine erhaltene Beziehung zwischen den Mittelwerten ganzer Messabschnitte le
 
 Jetzt können wir zur Frage nach Beständigkeit zurückkehren.
 
-**[O]** Wenn ich Materie als „geronnene Frequenz“ beschreibe, suche ich nach Beziehungen, die innerhalb eines veränderlichen Geschehens Bestand haben können. Die einzelnen Zustände dürften sich dabei verändern. Was die Form kennzeichnet, müsste sich genauer als erhaltene Merkmale oder Beziehungen angeben lassen.
+**[O]** Wenn ich nach materieller Beständigkeit frage, suche ich nach Beziehungen, die innerhalb eines veränderlichen Geschehens Bestand haben können. Die einzelnen Zustände dürften sich dabei verändern. Was die Form kennzeichnet, müsste sich genauer als erhaltene Merkmale oder Beziehungen angeben lassen.
+
+Mit dem Bild der „geronnenen Frequenz“ verbinde ich in Teil I die Vorstellung, wie materielle Form aus dem angenommenen Nullraum verwirklicht sein könnte. Hier untersuchen wir zunächst, wodurch eine solche Form Bestand haben könnte.
 
 Das Verhältnis drei zu zwei zeigt uns, wie wir eine solche Frage präzise stellen können. Es ist hier kein Modell eines Teilchens. Für ein Teilchen müssten wir erst bestimmen, welche Beziehungen seine Eigenschaften beschreiben und unter welchen Veränderungen sie erhalten bleiben.
 
