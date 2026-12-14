@@ -62,7 +62,7 @@ Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II 
 - [Masse, Ladung und Spin](teil-2-fortgeschrittene/07-masse-ladung-und-spin.md)
 - [Mehrteilchensysteme und Konfigurationsraum](teil-2-fortgeschrittene/08-mehrteilchensysteme-und-konfigurationsraum.md)
 - [Auswahlregeln und erlaubte Zustände](teil-2-fortgeschrittene/09-auswahlregeln-und-erlaubte-zustaende.md)
-- [Quantitative Vorhersagen](teil-2-fortgeschrittene/10-quantitative-vorhersagen.md)
+- [Von der Zahl zur Vorhersage](teil-2-fortgeschrittene/10-von-der-zahl-zur-vorhersage.md)
 - [Toleranzbereiche und Widerlegungsbedingungen](teil-2-fortgeschrittene/11-toleranzbereiche-und-widerlegungsbedingungen.md)
 - [Vergleich mit der Standardphysik](teil-2-fortgeschrittene/12-vergleich-mit-der-standardphysik.md)
 - [Offene Probleme und Gegenargumente](teil-2-fortgeschrittene/13-offene-probleme-und-gegenargumente.md)

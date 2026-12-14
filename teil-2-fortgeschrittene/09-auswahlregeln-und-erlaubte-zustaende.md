@@ -54,4 +54,4 @@ Damit kommen wir zu Kapitel 10. Welche Zahl würde unser Modell vor einer Messun
 
 ---
 
-[Weiter zu Kapitel 10: Quantitative Vorhersagen](10-quantitative-vorhersagen.md)
+[Weiter zu Kapitel 10: Von der Zahl zur Vorhersage](10-von-der-zahl-zur-vorhersage.md)
