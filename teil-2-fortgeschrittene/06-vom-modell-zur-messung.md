@@ -34,7 +34,7 @@ Schauen wir, was hier was ist:
 - **Zusätzlich gemessen** wurde eine Zeitspanne von fünf Sekunden.
 - **Berechnet** wurde die mittlere Frequenz von 2 Hz.
 
-Die 2 Hz hat das Gerät also nie angezeigt. Wir haben sie aus zwei Dingen zusammengesetzt, die es angezeigt hat.
+Die 2 Hz wurden nicht direkt angezeigt. Wir haben sie aus der Impulszählung und der gemessenen Zeitspanne berechnet.
 
 ## Was dabei vorausgesetzt wird
 
