@@ -62,6 +62,8 @@ Das Kapitel beantwortet nicht, wie Größen in der Natur entstehen. Es zeigt nur
 
 **[S]** Ob sich solche Zusammenhänge unabhängig beschreiben lassen und ob daraus die Eigenschaften verständlich werden, die wir messen, ist eine offene Frage. Die bloße Umrechnung einer bekannten Masse beantwortet sie nicht.
 
+Wenn Teilchen derselben Art eine innere Wiederkehr hätten, welche Spur könnte uns dann zeigen, dass zwei Messungen dasselbe einzelne Teilchen betreffen?
+
 Im nächsten Kapitel wenden wir den Dreischritt zum ersten Mal auf ein Teilchen an.
 
 ---
