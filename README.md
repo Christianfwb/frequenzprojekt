@@ -58,7 +58,7 @@ Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II 
 - [Frequenz und gemessene Frequenz in Hertz](teil-2-fortgeschrittene/03-frequenz-und-gemessene-frequenz-in-hertz.md)
 - [Zustände, Relationen und Invarianten](teil-2-fortgeschrittene/04-zustaende-relationen-und-invarianten.md)
 - [Dynamische Identität eines Teilchens](teil-2-fortgeschrittene/05-dynamische-identitaet-eines-teilchens.md)
-- [Entstehung beobachtbarer Größen](teil-2-fortgeschrittene/06-entstehung-beobachtbarer-groessen.md)
+- [Vom Modell zur Messung](teil-2-fortgeschrittene/06-vom-modell-zur-messung.md)
 - [Masse, Ladung und Spin](teil-2-fortgeschrittene/07-masse-ladung-und-spin.md)
 - [Mehrteilchensysteme und Konfigurationsraum](teil-2-fortgeschrittene/08-mehrteilchensysteme-und-konfigurationsraum.md)
 - [Auswahlregeln und erlaubte Zustände](teil-2-fortgeschrittene/09-auswahlregeln-und-erlaubte-zustaende.md)

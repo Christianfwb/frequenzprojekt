@@ -87,7 +87,7 @@ Wir haben dafür jetzt eine erste Arbeitsform: Zustände benennen, eine Regel an
 
 **Wie wird aus einer Größe in unserem Modell etwas, das ein Beobachter tatsächlich messen kann?**
 
-Damit beginnt das nächste Kapitel: „Entstehung beobachtbarer Größen“.
+Damit beginnt das nächste Kapitel: „Vom Modell zur Messung“.
 
 
 ## Zum Nachrechnen
@@ -147,4 +147,4 @@ Wir können damit genau sagen, was unser Modell leistet: Es enthält eine gesetz
 
 ---
 
-[Weiter zu Kapitel 6: Entstehung beobachtbarer Größen](06-entstehung-beobachtbarer-groessen.md)
+[Weiter zu Kapitel 6: Vom Modell zur Messung](06-vom-modell-zur-messung.md)
