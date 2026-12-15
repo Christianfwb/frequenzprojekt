@@ -1,6 +1,6 @@
 # 10. Von der Zahl zur Vorhersage
 
-*Erkenntnisstatus in diesem Kapitel: B – bekannte Physik · M – mathematisches Resultat unter angegebenen Voraussetzungen · S – offene Fragen*
+*Erkenntnisstatus in diesem Kapitel: B – bekannte Physik · M – mathematisches Resultat unter angegebenen Voraussetzungen · O – ontologische Annahme · S – offene Fragen*
 
 Ich nehme die bekannte Masse des Elektrons, rechne sie in eine Frequenz um und aus dieser Frequenz wieder zurück in eine Masse. Wenn die Rechnung stimmt, bekomme ich die Masse zurück, mit der ich angefangen habe.
 
@@ -13,6 +13,10 @@ Das klingt selbstverständlich. Aber genau an dieser Stelle kann eine Tabelle mi
 **[M]** Wenn ich aus der Masse $m$ die Compton-Frequenz $f = mc^2/h$ berechne und anschließend $m = hf/c^2$ einsetze, bekomme ich denselben Wert zurück. In Worten: Die Formel ordnet einer Masse einen Frequenzwert zu. Wenn ich mit derselben Formel zurückrechne, bekomme ich den Ausgangswert wieder. Die Umkehrung zeigt nicht, welche Größe die andere physikalisch hervorbringt. Sie zeigt, dass beide Rechnungen zueinander passen. ([Rechenprüfung im Pauli-Notebook](https://github.com/Christianfwb/Pauli-Solution-Frequency-Law/blob/main/frequency_law_v9_combined.ipynb))
 
 In einer älteren Fassung habe ich kleine Abweichungen als möglichen Hinweis auf die umgekehrte Erklärungsrichtung gelesen. Heute würde ich diesen Schluss nicht mehr ziehen. Solange nicht nachvollziehbar ist, wie die Frequenzwerte unabhängig zustande kamen, können die Abweichungen nicht zeigen, welche Größe in der Erklärung zuerst kommt. Und wenn ich einen Wert ausdrücklich nur für einen Vergleich ansetze, wie die 2 meV im Neutrino-Beispiel, ist er weder eine Messung noch eine Vorhersage. ([Ältere Rechenfassung](https://github.com/Christianfwb/frequenzprojekt/blob/main/code/Kapitel-22-Frequenzgesetz-Maschinenlesbar.ipynb) · [Einordnung in der Pauli-Solution](https://github.com/Christianfwb/Pauli-Solution-Frequency-Law))
+
+**[O]** Dieselbe Fassung enthält einen Vergleich, den ich behalten möchte. Ich habe das Frequenzgesetz dort mit einem Compiler verglichen: Es sollte eine Ebene tiefer liegen als die Physik, die wir messen. Hier brauche ich den Vergleich enger. Auf der einen Seite stehen Frequenzmuster, Phasenbeziehungen und Resonanzbedingungen. Auf der anderen Seite stehen die Größen, die uns in einer Messung zugänglich werden.
+
+Aus der Elektronenmasse berechnen wir die Compton-Frequenz. Das gibt uns einen Frequenzwert. Welche Phasenbeziehungen zur Struktur des Elektrons gehören könnten, lässt dieser Wert offen. Wenn verschiedene Strukturen denselben Messwert ergeben, brauchen wir eine weitere Beobachtung, um sie auseinanderzuhalten. Darin sehe ich die Richtung, die der Vergleich meint: Ich gehe von einer angenommenen Struktur aus und frage, welche messbaren Folgen sie hat. Diese Richtung ist eine Annahme. Die Massentabelle zeigt sie nicht, sie bleibt in diesem Kapitel eine Rechenprüfung. ([Frühere Fassung auf Zenodo](https://zenodo.org/records/17874830) · [GitHub-Archiv](https://github.com/Christianfwb/frequenzprojekt/blob/main/archiv/README-alt.md) · [Schichtenmodell im Universal Time Solver](https://github.com/Christianfwb/universal-time-solver/blob/main/ONTOLOGY.md))
 
 ## Was eine neue Erklärung mindestens können muss
 
