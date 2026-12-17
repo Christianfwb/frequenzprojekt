@@ -2,7 +2,7 @@
 
 *Erkenntnisstatus in diesem Kapitel: B – bekannte Physik · M – mathematisches Resultat unter angegebenen Voraussetzungen · O – ontologische Annahme · S – offene Fragen*
 
-In der Teilchenphysik ist die Masse eine der Größen, mit denen wir Teilchen einordnen und nach weiteren Zuständen suchen. **[B]** Woher die Massen kommen, sagt die Standardphysik nicht. Sie setzt sie als gemessene Werte ein.
+In der Teilchenphysik ist die Masse eine der Größen, mit denen wir Teilchen einordnen und nach weiteren Zuständen suchen. **[B]** Für Elementarteilchen wie das Elektron hängt der Massenwert im Standardmodell von einer Kopplung ab, deren Wert experimentell bestimmt wird. Massen zusammengesetzter Teilchen wie des Protons lassen sich dagegen mit Gitter-QCD aus wenigen Eingaben berechnen. ([PDG-Übersicht zum Higgs-Boson und den Fermionmassen](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-higgs-boson.pdf) · [Dürr u. a., Berechnung leichter Hadronmassen, Science 2008](https://doi.org/10.1126/science.1163233))
 
 Ich möchte eine andere Möglichkeit erkunden. Können wir von den Beziehungen zwischen Frequenzen und Phasen ausgehen und daraus etwas über mögliche Teilchenzustände erfahren, das uns die Massenliste allein nicht verrät?
 
