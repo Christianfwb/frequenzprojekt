@@ -34,6 +34,8 @@ Auch die damalige Lückensuche hat die beiden Kandidatenwerte 16,2 und 530 MeV/$
 
 **[S]** Meine Ausgangsfrage bleibt, ob Beziehungen zwischen Frequenzen und Phasen erklären können, wodurch eine materielle Form Bestand hat und wie ein Zeitbezug aus wiederkehrenden Vorgängen hervorgeht. Ich möchte einen Fall finden, in dem ich aus dieser Frage eine konkrete Erwartung für eine Messung ableiten kann. Dann kann ich vorab sagen, welches Ergebnis mich dazu bringen würde, meine Erklärung zu ändern.
 
+Die Herleitung meiner Kandidatenwerte halte ich geschlossen. Für eine unabhängige Prüfung muss ich vorab offenlegen, welches Messsignal ich erwarte, in welchem Bereich es liegen soll und welches Ergebnis gegen meine Aussage sprechen würde.
+
 Bis dahin kannst du als Leser an jeder Stelle fragen, worauf meine Aussage beruht. Ist es ein Messwert? Eine Folge aus einer Rechnung? Eine Annahme über das, was hinter der Messung liegt? Du kannst den Gedankengang mitgehen und an einer dieser Stellen zu einem anderen Urteil kommen. Wenn wir benennen können, an welcher Stelle wir uns unterscheiden, wissen wir auch, was wir als Nächstes prüfen müssten.
 
 ---
