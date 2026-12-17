@@ -24,12 +24,6 @@ In Kapitel 12 haben wir $N$ eingeführt. Die Größe gibt an, wie groß die Lebe
 
 **Die drei Prüfsteine liefern bisher dieselben Ergebnisse.** Die Rückkehr des Spinors nach $4\pi$, der Faktor zwei bei der Zitterbewegung und die Antisymmetrie identischer Fermionen sind bereits Teil der bekannten Beschreibung. Unser Gedanke ist, dass eine gemeinsame Phasengeometrie diese Ergebnisse verbinden könnte. Dafür fehlt noch eine Herleitung, die die Verbindung zeigt, und eine Messvorhersage, an der sich die Beschreibungen unterscheiden lassen. ([Kapitel 12](12-vergleich-mit-der-standardphysik.md))
 
-## Einen Versuch habe ich abgelegt
-
-In einer frühen Fassung habe ich mit der Particle Prediction Engine nach Zahlenmustern in den Massen gesucht. Dazu gehörten Quersummen. An einem kleinen Beispiel sieht man das Problem. Zwölf schreibt sich im Zehnersystem als 12, mit der Quersumme drei. Im Zweiersystem schreibt sich dieselbe Zahl als 1100, mit der Quersumme zwei. Die Zahl ist dieselbe. Das vermeintliche Muster ändert sich mit der Schreibweise.
-
-Auch die damalige Lückensuche hat die beiden Kandidatenwerte 16,2 und 530 MeV/$c^2$ bei der Nachprüfung nicht ergeben. Der Versuch gehört deshalb für mich zur Geschichte des Projekts. Er hat mir gezeigt, dass ich bei einem auffälligen Muster früh fragen muss, was davon bestehen bleibt, wenn ich die Einheiten, die Schreibweise oder die Auswahl ändere.
-
 ## Was ich als Nächstes wissen möchte
 
 **[S]** Meine Ausgangsfrage bleibt, ob Beziehungen zwischen Frequenzen und Phasen erklären können, wodurch eine materielle Form Bestand hat und wie ein Zeitbezug aus wiederkehrenden Vorgängen hervorgeht. Ich möchte einen Fall finden, in dem ich aus dieser Frage eine konkrete Erwartung für eine Messung ableiten kann. Dann kann ich vorab sagen, welches Ergebnis mich dazu bringen würde, meine Erklärung zu ändern.
