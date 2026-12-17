@@ -18,6 +18,8 @@ In einer älteren Fassung habe ich kleine Abweichungen als möglichen Hinweis au
 
 Aus der Elektronenmasse berechnen wir die Compton-Frequenz. Das gibt uns einen Frequenzwert. Welche Phasenbeziehungen zur Struktur des Elektrons gehören könnten, lässt dieser Wert offen. Wenn verschiedene Strukturen denselben Messwert ergeben, brauchen wir eine weitere Beobachtung, um sie auseinanderzuhalten. Darin sehe ich die Richtung, die der Vergleich meint: Ich gehe von einer angenommenen Struktur aus und frage, welche messbaren Folgen sie hat. Diese Richtung ist eine Annahme. Die Massentabelle zeigt sie nicht, sie bleibt in diesem Kapitel eine Rechenprüfung. ([Frühere Fassung auf Zenodo](https://zenodo.org/records/17874830) · [GitHub-Archiv](https://github.com/Christianfwb/frequenzprojekt/blob/main/archiv/README-alt.md) · [Schichtenmodell im Universal Time Solver](https://github.com/Christianfwb/universal-time-solver/blob/main/ONTOLOGY.md))
 
+Ich möchte den Leser zu der Frage führen, die mich zu diesem Projekt gebracht hat. Wenn wir von Frequenz und Phase ausgehen, was lässt sich dann über dieselben Beobachtungen sagen? Wer die Schritte mitgeht, kann selbst beurteilen, was diese Sicht erklärt, wo Fragen offenbleiben und welche Beobachtung zwischen den Erklärungen entscheiden könnte.
+
 ## Was eine neue Erklärung mindestens können muss
 
 In den letzten Kapiteln haben wir drei bekannte Ergebnisse betrachtet. Der Spinor kehrt nach $4\pi$ zu seinem ursprünglichen Vektor zurück. Die Dirac-Rechnung liefert bei Impuls null für den Zitterterm den Faktor zwei gegenüber der Compton-Frequenz. Und die doppelte Besetzung desselben vollständigen Einteilchenzustands fällt bei zwei Elektronen aus der antisymmetrischen Beschreibung heraus.
