@@ -8,6 +8,14 @@ Ich möchte eine andere Möglichkeit erkunden. Können wir von den Beziehungen z
 
 Die Linie aus Kapitel 11 zeigt, dass beim Umrechnen der Massen in Hertz dieselbe Reihenfolge erhalten bleibt. Dort beginnt meine Frage also noch nicht. Sie beginnt, wo wir die Beziehungen zwischen den Frequenzen betrachten. Um zu sehen, ob diese Sicht etwas leistet, muss ich sie neben die bekannte Beschreibung stellen: Was sagt die Standardphysik an derselben Stelle, und wo würde unsere Sicht eine andere Antwort geben?
 
+## Wo meine Erklärung ansetzt
+
+**[O]** Was liegt der Bewegung zugrunde? Aristoteles gab darauf seine Antwort mit dem unbewegten Beweger. Ich greife seine Frage auf und setze an einer anderen Stelle an. Für mich steht die Frequenz am Anfang. Mit Nullraum bezeichne ich die Ebene, aus der die Beziehungen zwischen Wiederkehr und Phase hervorgehen. In meiner Ontologie ist Materie eine Folge dieser Ordnung. Was wir an Materie messen, gibt uns einen Zugang zu ihr. ([Aristoteles' Naturphilosophie, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/aristotle-natphil/))
+
+**[O]** Dadurch verschiebt sich für mich auch die Frage nach dem Ursprung der Materie. Ich frage, unter welchen Bedingungen der Übergang vom Nullraum zu Materie möglich wäre. In dieser Sicht braucht die Entstehung von Materie als Erklärung kein einziges Anfangsereignis. Meine Vermutung ist, dass Schwarze Löcher Orte eines solchen Übergangs sein könnten.
+
+**[S]** Die Mathematik, mit der ich diese Möglichkeit untersuche, ist aus dem Frequenzgesetz entstanden. Sie müsste zeigen, unter welchen Bedingungen der Übergang stattfindet und welche beobachtbare Folge er hätte. Wenn daraus eine Alternative zur Urknallkosmologie werden soll, müsste sie auch erklären, was wir heute beobachten, etwa die kosmische Expansion und die Hintergrundstrahlung. ([NASA zur Entwicklung des Universums](https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/))
+
 ## Was sich beim Umrechnen ändert
 
 Die Grafik aus Kapitel 11 hat zwei Skalen. Auf der einen lesen wir die Masse ab, auf der anderen die daraus berechnete Compton-Frequenz. Du kannst zwischen beiden Skalen wechseln und siehst dieselbe Reihenfolge. Der Abstand als Verhältnis bleibt ebenfalls gleich. Wenn die Masse des einen Teilchens doppelt so groß ist wie die des anderen, ist auch seine Compton-Frequenz doppelt so groß.
