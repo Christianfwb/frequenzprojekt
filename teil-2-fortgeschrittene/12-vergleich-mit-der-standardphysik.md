@@ -1,8 +1,6 @@
 # 12. Vergleich mit der Standardphysik
 
-*Erkenntnisstatus in diesem Kapitel: B – bekannte Physik · O – ontologische Annahme · S – offene Fragen*
-
-> **Status:** Einstieg steht, der übrige Text folgt.
+*Erkenntnisstatus in diesem Kapitel: B – bekannte Physik · M – mathematisches Resultat unter angegebenen Voraussetzungen · O – ontologische Annahme · S – offene Fragen*
 
 In der Teilchenphysik ist die Masse eine der Größen, mit denen wir Teilchen einordnen und nach weiteren Zuständen suchen. **[B]** Woher die Massen kommen, sagt die Standardphysik nicht. Sie setzt sie als gemessene Werte ein.
 
@@ -10,7 +8,37 @@ Ich möchte eine andere Möglichkeit erkunden. Können wir von den Beziehungen z
 
 Die Linie aus Kapitel 11 zeigt, dass beim Umrechnen der Massen in Hertz dieselbe Reihenfolge erhalten bleibt. Dort beginnt meine Frage also noch nicht. Sie beginnt, wo wir die Beziehungen zwischen den Frequenzen betrachten. Um zu sehen, ob diese Sicht etwas leistet, muss ich sie neben die bekannte Beschreibung stellen: Was sagt die Standardphysik an derselben Stelle, und wo würde unsere Sicht eine andere Antwort geben?
 
-*Text folgt.*
+## Was sich beim Umrechnen ändert
+
+Die Grafik aus Kapitel 11 hat zwei Skalen. Auf der einen lesen wir die Masse ab, auf der anderen die daraus berechnete Compton-Frequenz. Du kannst zwischen beiden Skalen wechseln und siehst dieselbe Reihenfolge. Der Abstand als Verhältnis bleibt ebenfalls gleich. Wenn die Masse des einen Teilchens doppelt so groß ist wie die des anderen, ist auch seine Compton-Frequenz doppelt so groß.
+
+**[M]** Das folgt daraus, dass wir beide Massen mit demselben Faktor $c^2/h$ multiplizieren. Wer einen Unterschied zwischen zwei Beschreibungen prüfen will, braucht deshalb eine Frage, deren Antwort sich durch bloßes Umrechnen nicht ändert. Ein dimensionsloses Verhältnis eignet sich dafür. Zwei Personen können mit unterschiedlichen Einheiten rechnen und erhalten denselben Zahlenwert. ([Zur Vertiefung: Duff über Naturkonstanten und dimensionslose Größen](https://arxiv.org/abs/1412.2040))
+
+## Zwei Zeitskalen im selben Verhältnis
+
+Nehmen wir einen zusätzlichen Wert dazu, die mittlere Lebensdauer $\tau$. Aus der Masse berechnen wir die Compton-Frequenz $f_\mathrm{C}$. Ihr Kehrwert ist die Compton-Periode $T_\mathrm{C}$. Jetzt können wir fragen, wie groß die Lebensdauerskala im Verhältnis zu dieser Periode ist.
+
+**[M]**
+
+$$N = \frac{\tau}{T_\mathrm{C}} = f_\mathrm{C}\,\tau$$
+
+In Worten: $N$ sagt, wie viele Compton-Perioden in eine Lebensdauer passen. Beim neutralen Pion ergibt sich mit seiner tabellierten Masse und mittleren Lebensdauer ungefähr $N = 2{,}75 \cdot 10^6$. Dieser Wert vergleicht zwei Skalen. Um ihn als Anzahl tatsächlich abgelaufener innerer Zyklen zu lesen, müssten wir zusätzlich zeigen, welcher physikalische Vorgang diese Zyklen trägt und welche Spur sie hinterlassen. ([Particle Data Group, Mesonentabelle: neutrales Pion](https://ccwww.kek.jp/pdg/2026/tables/rpp2026-sum-mesons.pdf))
+
+Wenn wir auf beiden Seiten dieselbe Masse und dieselbe Lebensdauer einsetzen, erhalten wir dasselbe $N$. Der Vergleich würde dort beginnen, wo unser Modell selbst einen Wert für $N$ oder einen Zusammenhang zwischen mehreren solchen Werten liefert. Dann könnten wir fragen, ob die bekannte Physik unter denselben Bedingungen dieselbe Antwort gibt.
+
+## Drei Prüfsteine aus den vorherigen Kapiteln
+
+**[B]** Bei der Spinordrehung kehrt der Zustandsvektor eines Spin-½-Teilchens erst nach $4\pi$ unverändert zurück. In der freien Dirac-Theorie ergibt der Energieabstand zwischen positiven und negativen Energieanteilen bei Impuls null für den Zitterterm die Frequenz $2 f_\mathrm{C}$. Und die Antisymmetrie beim Austausch zweier identischer Fermionen führt dazu, dass die doppelte Besetzung desselben vollständigen Einteilchenzustands wegfällt. Die Herleitungen dazu haben wir in [Kapitel 7](07-masse-ladung-und-spin.md) und [Kapitel 9](09-auswahlregeln-und-erlaubte-zustaende.md) betrachtet.
+
+**[O]** Im Frequenzprojekt interessiert mich, ob eine gemeinsame Phasengeometrie diese drei Ergebnisse verständlich machen könnte. Eine solche Herleitung müsste zeigen, welche Rolle die Geometrie bei einer Drehung spielt, wie sie die Zitterfrequenz bestimmt und warum beim Austausch zweier Teilchen das Minuszeichen auftritt. ([Pauli-Projekt: die vorgeschlagene Verbindung](https://github.com/Christianfwb/Pauli-Solution-Frequency-Law/blob/main/Zitterbewegung.md))
+
+**[S]** Für keines der drei Beispiele liegt bisher eine zusätzliche Messvorhersage aus unserer Phasengeometrie vor. Für die hier betrachteten Ergebnisse erwarten wir dieselben Werte wie in der bekannten Beschreibung. Die Messungen können daher an diesen drei Stellen noch nicht zwischen den Erklärungen entscheiden. Myrvold beschreibt eine ähnliche Lage in der Quantenmechanik: Verschiedene Deutungen können dieselben Messwahrscheinlichkeiten liefern und dennoch unterschiedliche Vorstellungen davon geben, was im Experiment geschieht. ([Myrvold, Stanford Encyclopedia of Philosophy: Vergleich der Zugänge zum Messproblem](https://plato.stanford.edu/entries/qt-issues/#CompApprMeasProb))
+
+## Was du als Leser jetzt prüfen kannst
+
+Vielleicht hilft dir die Frage nach der gemeinsamen Phasengeometrie, einen Zusammenhang zwischen den drei Beispielen zu sehen. Vielleicht findest du die bisherigen Erklärungen überzeugender. Für die weitere Arbeit möchte ich in beiden Fällen dieselbe Frage stellen. Welche Beobachtung würden wir aus unserer Sicht erwarten, und an welcher Stelle würde die bekannte Physik etwas anderes erwarten?
+
+Im nächsten Kapitel legen wir die offenen Fragen nebeneinander. Dort kehren wir auch zur Grafik über das Verhältnis von Lebensdauer und Compton-Periode zurück und fragen, welche der sichtbaren Gruppen bestehen bleiben, wenn wir die Auswahl der Teilchen erweitern.
 
 ---
 
