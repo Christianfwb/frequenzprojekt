@@ -46,11 +46,11 @@ Diese Annahmen haben unterschiedliche Aufgaben. Manche benennen den Ausgangspunk
 
 Das Instrument, auf dem noch kein Ton klingt, bleibt mein Hauptbild für das Potenzial. Es hilft, zwischen möglichen Formen und ihrer Verwirklichung zu unterscheiden.
 
-Dabei zeigt sich eine Frage, die wir genauer fassen müssen. In Kapitel 2 sprechen wir sowohl von „ohne bestimmte Unterschiede“ als auch von Möglichkeiten, die noch nicht materiell verwirklicht sind. Diese beiden Beschreibungen sind nicht gleichbedeutend.
+Dabei zeigte sich eine Frage, die wir genauer fassen mussten. In einer früheren Fassung sprach Kapitel 2 sowohl von „ohne bestimmte Unterschiede“ als auch von Möglichkeiten, die noch nicht materiell verwirklicht sind. Diese beiden Beschreibungen sind nicht gleichbedeutend. Wenn wir mehrere Möglichkeiten beschreiben, unterscheiden wir sie bereits in unserer Beschreibung. Ein mögliches A und ein mögliches B sind begrifflich nicht dasselbe. Dass keines von beiden materiell verwirklicht ist, hebt diese Unterscheidung nicht auf.
 
-Wenn wir mehrere Möglichkeiten beschreiben, unterscheiden wir sie bereits in unserer Beschreibung. Ein mögliches A und ein mögliches B sind begrifflich nicht dasselbe. Dass keines von beiden materiell verwirklicht ist, hebt diese Unterscheidung nicht auf.
+**[O]** Diese Frage haben wir inzwischen entschieden, und Kapitel 2 sagt es jetzt so: Der Nullraum enthält Unterschiede. Verwirklicht als materielle Form ist keiner. Die Eins bezeichnet einen Unterschied, der als Form in Erscheinung tritt und Bestand hat, und erst eine solche Form hat Widerstand.
 
-**[S]** Wir müssen deshalb klären, welche Ordnung wir mit dem Potenzial schon annehmen. Gehören die unterscheidbaren Möglichkeiten zum angenommenen Nullraum selbst, oder entstehen sie erst durch unsere Art, über ihn zu sprechen? Davon hängt ab, was die „erste Unterscheidung“ noch erklären soll.
+**[S]** Damit verschiebt sich die offene Frage, sie verschwindet nicht. Zu klären bleibt, weshalb ein Unterschied als Form in Erscheinung tritt, warum diese Form Bestand hat und was ihr Widerstand mit der Frequenz zu tun hat, die wir ihr zuschreiben. Davon hängt ab, was die erste Unterscheidung leisten kann.
 
 ROM und RAM sowie das „Fehlen von Widerstand“ sind ergänzende Vergleiche. Sie machen einzelne Seiten meiner Vorstellung zugänglich. Aus ihnen folgen weder eine Speichertechnik der Natur noch ein physikalischer Widerstandswert des Nullraums.
 

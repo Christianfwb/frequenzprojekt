@@ -28,7 +28,7 @@ Für unsere Ausgangsfrage bedeutet das: Wenn etwas verschieden ist, muss es nach
 
 ## Was ich hier Nullraum nenne
 
-**[O]** Mit dem Übergang von Null zu Eins meine ich die erste Unterscheidung. Die Null steht dabei für den angenommenen Nullraum ohne bestimmte Unterschiede, die Eins für etwas Unterscheidbares. „Übergang“ ist hier kein Vorgang in einer Zeit, die es schon gäbe. Es ist der Schritt von „nichts ist bestimmt“ zu „etwas ist bestimmt“, und wie dieser Schritt zu verstehen ist, wird erst im weiteren Verlauf ausgearbeitet.
+**[O]** Mit dem Übergang von Null zu Eins meine ich die erste Unterscheidung. Die Null steht dabei für den angenommenen Nullraum, die Eins für einen Unterschied, der als materielle Form in Erscheinung tritt. „Übergang“ ist hier kein Vorgang in einer Zeit, die es schon gäbe. Es ist der Schritt von „nichts ist als Form verwirklicht“ zu „etwas ist als Form verwirklicht“, und wie dieser Schritt zu verstehen ist, wird erst im weiteren Verlauf ausgearbeitet.
 
 **[O]** In meiner Vorstellung gehören diese Unterscheidung und das, was wir in den folgenden Kapiteln als Zeit und Materie beschreiben, zusammen. An erster Stelle steht dabei die Frequenz. Was ich hier unter Frequenz verstehe, erläutere ich in Kapitel 4. Wie dieser Zusammenhang funktioniert und welche Rolle Raum und Energie darin spielen, ist die eigentliche Frage des Frequenzprojekts.
 
@@ -36,7 +36,7 @@ Was ist mit der Null gemeint? Versuchen wir, uns eine Beschreibung ohne bereits 
 
 Schon die Sprache macht es uns schwer. Wenn wir von einem leeren Raum sprechen, haben wir bereits einen Raum angenommen. Wenn wir von Ruhe sprechen, denken wir leicht an etwas, das sich während einer gewissen Dauer nicht verändert. Beides würde hier mehr voraussetzen, als wir bisher beschrieben haben.
 
-**[O]** Mit Nullraum meine ich in diesem Ansatz den angenommenen Grenzfall ohne bestimmte Unterschiede. Die Null bezeichnet hier keinen früheren Zeitpunkt, sondern den Ausgangspunkt unserer ontologischen Betrachtung.
+**[O]** Mit Nullraum meine ich in diesem Ansatz den angenommenen Grenzfall ohne verwirklichte materielle Form. Die Null bezeichnet hier keinen früheren Zeitpunkt, sondern den Ausgangspunkt unserer ontologischen Betrachtung.
 
 Der Name kann deshalb irreführen: Der Nullraum ist hier kein leerer Behälter. Auch das Wort „Zustand“ ist nur eine vorläufige Hilfe. Wir haben bisher weder einen physikalischen Zustand beschrieben noch behauptet, dass ein solcher Nullraum beobachtet wurde.
 
@@ -52,7 +52,15 @@ Keiner dieser Begriffe ist ein anderer Name für den Nullraum. Für mich berühr
 
 Ein Bild hilft mir, meine Vorstellung zu erklären. Stell dir ein Instrument vor, auf dem noch niemand spielt. Viele Töne sind auf ihm möglich. Noch keiner klingt.
 
-**[O]** So stelle ich mir den Nullraum vor: als zeitloses Potenzial, aus dem bestimmte Formen hervorgehen können. Er ist nicht leer. In ihm sind nach meiner Vorstellung Möglichkeiten enthalten, aber noch keine davon ist als materielle Form verwirklicht. Welche Unterschiede wir schon voraussetzen, wenn wir von Möglichkeiten sprechen, bleibt dabei eine Frage. In Kapitel 10 kommen wir darauf zurück.
+**[O]** So stelle ich mir den Nullraum vor: als zeitloses Potenzial, aus dem bestimmte Formen hervorgehen können. Er ist nicht leer. In ihm sind nach meiner Vorstellung Möglichkeiten enthalten, aber noch keine davon ist als materielle Form verwirklicht. Welche Unterschiede wir schon voraussetzen, wenn wir von Möglichkeiten sprechen, war in einer früheren Fassung dieses Kapitels offen geblieben. Heute beantworte ich die Frage so:
+
+**[O]** Im Nullraum gibt es meiner Vorstellung nach Unterschiede. Was wir über sie erfahren können, erschließt sich uns an der Materie und an den Wirkungen, die wir an ihr erfassen. Mit Null bezeichne ich den Nullraum. Mit Eins bezeichne ich einen Unterschied, der als materielle Form in Erscheinung tritt. Sobald diese Form Bestand hat, können wir untersuchen, wie sie auf eine Einwirkung reagiert. Dort setzt meine Frage nach dem Widerstand an.
+
+**[O]** Was zur Form wird, hat Widerstand. Es wehrt sich gegen Veränderung, und dieses Sich-Wehren kommt nicht zur Form hinzu, es ist die Form selbst, von außen betrachtet. Wo nichts getrennt ist, gibt es nichts, das sich wehren könnte. Deshalb hat der Nullraum keinen Widerstand. In Kapitel 6 komme ich darauf zurück, wenn ich Resonanz als das Fehlen von Widerstand beschreibe.
+
+**[B]** In der Physik heißt dieser Widerstand Trägheit, und ihr Maß ist die Masse. Einstein hat 1905 gezeigt, dass die Trägheit eines Körpers von seinem Energieinhalt abhängt, und Energie und Frequenz sind über $E = hf$ dieselbe Größe in zwei Einheiten. Licht hat Frequenz und Energie, aber keine Ruhemasse: Für sich allein wehrt es sich gegen nichts. Erst in einer Form gebunden trägt es zur Trägheit bei. Und was wir über Licht wissen, wissen wir aus Spuren in Materie, aus dem Detektor, der Uhr, dem Maßstab. Das Photon selbst erfassen wir nie, nur seine Wirkung. ([Einstein 1905, Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?](https://doi.org/10.1002/andp.19053231314))
+
+**[O]** So ergeben sich für mich drei Stufen. Der Nullraum: Unterschiede, aber weder Bindung noch Widerstand. Das Licht: Frequenz ohne Widerstand, der Bezug, an dem jede Form gemessen wird. Die Form: gebundene Frequenz, die Bestand hat und sich wehrt. Die Frequenz einer Form ist in dieser Sicht nicht ein Maß für ihren Widerstand, sondern dieser Widerstand selbst, soweit er sich erfassen lässt. Wie Frequenz sich zur Form bindet und warum die Bindung Bestand hat, erkläre ich damit nicht. Diese Frage trägt Teil II.
 
 Nun wird eine Saite angeschlagen. Ein Ton klingt. Von allen möglichen Tönen ist jetzt einer da.
 
@@ -76,7 +84,7 @@ Wir setzen also keine Geschichte voraus, in der zunächst der Nullraum existiert
 
 **[O]** Mein Ansatz ist, die Unterscheidung an den Anfang der Beschreibung bestimmter Wirklichkeit zu stellen. Wo etwas als etwas Bestimmtes beschrieben wird, muss es sich auch von etwas anderem unterscheiden lassen. Darin sehe ich einen Ausgangspunkt für die weiteren Überlegungen des Projekts.
 
-Damit ist aber eine Schwierigkeit offen ausgesprochen: Aus der Annahme eines Nullraums ohne bestimmte Unterschiede folgt noch keine Erklärung dafür, weshalb es Unterschiede gibt. Wenn ich einfach einen Impuls, eine Störung oder eine Regel hinzufüge, habe ich eine zusätzliche Annahme eingeführt. Ich muss dann auch erklären, was ich damit meine.
+Damit ist aber eine Schwierigkeit offen ausgesprochen: Aus der Annahme eines Nullraums, der Unterschiede enthält, folgt noch keine Erklärung dafür, weshalb ein Unterschied als materielle Form in Erscheinung tritt und Bestand hat. Wenn ich einfach einen Impuls, eine Störung oder eine Regel hinzufüge, habe ich eine zusätzliche Annahme eingeführt. Ich muss dann auch erklären, was ich damit meine.
 
 **[S]** Ob der Nullraum als mehr als ein gedanklicher Grenzfall sinnvoll beschrieben werden kann und wie er mit einer unterscheidbaren Wirklichkeit zusammenhängt, bleibt eine offene Frage. Das gilt ebenso für den angekündigten Zusammenhang mit Zeit, Materie und Frequenz. Dieses Kapitel liefert dafür keinen Mechanismus.
 
