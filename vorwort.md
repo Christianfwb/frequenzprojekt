@@ -1,34 +1,20 @@
 # Vorwort
 
-Wenn Sie einen Stein in die Hand nehmen, scheint die Sache einfach. Da ist etwas Festes, das Gewicht hat und seine Form behält. Doch schon bei der Frage, was Sie da in der Hand halten, sind zwei Ausgangspunkte möglich. Sie können beim Stein als Gegenstand beginnen und fragen, woraus er besteht. Sie können auch bei dem Geschehen beginnen, das ihm seine Form und seinen Bestand gibt. Der Stein ist derselbe. Je nachdem, wo Sie anfangen, entsteht eine andere Frage.
+Nehmen Sie einmal einen Stein in die Hand. Sie spüren sein Gewicht, vielleicht auch, dass er kälter ist als Ihre Hand. Jemand, der sich mit Gesteinen auskennt, sieht darin vielleicht schon die Geschichte seiner Entstehung. Mich bringt derselbe Stein auf eine andere Frage: Wie kommt es überhaupt, dass etwas eine Form annimmt und sie behält?
 
-Dieses Buch beginnt an der zweiten Stelle. Bevor es das tut, möchte ich Ihnen in Ruhe sagen, worauf Sie sich einlassen. Ich kenne jeden Gedanken darin seit Jahren. Sie lesen ihn vielleicht zum ersten Mal.
+An solchen Fragen merkt man, dass wir beim selben Stück Wirklichkeit an verschiedenen Stellen anfangen können. Genau darum geht es in der Ontologie. Das Wort klingt schwieriger, als die Frage dahinter ist. Was gibt es, und was davon halten wir für so grundlegend, dass wir von dort aus alles Weitere verstehen wollen? Jemand beginnt bei Atomen oder Feldern, jemand anderes bei Gott oder bei Information. Oft haben wir darauf schon eine Antwort, lange bevor wir uns die Frage ausdrücklich stellen.
 
-## Was Ontologie heißt
+Woher kommt diese Antwort? Vieles lernen wir von Menschen, denen wir vertrauen. In der Familie bekommen wir mit, was als selbstverständlich gilt. Religion kann uns eine Vorstellung davon geben, woher wir kommen und was unserem Leben Halt gibt. Die Wissenschaft lehrt uns, Beobachtungen zu prüfen. Die Politik prägt mit, welche Erfahrungen öffentlich Gehör finden. Und schon die Sprache, in der wir denken, lenkt unseren Blick. Sobald wir etwas „ein Ding“ nennen, fällt es uns leichter, uns einen Gegenstand vorzustellen als das Geschehen, das ihm seine Form gibt.
 
-Damit sind wir bei der Ontologie. Sie fragt, was es gibt und was wir für grundlegend halten. Oft haben wir darauf schon eine Antwort, lange bevor wir uns die Frage ausdrücklich stellen. Wenn ich einen Gegenstand als gegeben annehme, frage ich, welche Eigenschaften er hat. Wenn ich bei den Vorgängen beginne, frage ich, wie aus ihnen überhaupt etwas Beständiges werden kann. Was ich an den Anfang setze, prägt also auch, was mir selbstverständlich erscheint und was für mich noch einer Erklärung bedarf.
+Das alles gehört zu unserem Bild der Wirklichkeit. Manche Überzeugung ist uns lieb geworden, weil sie uns über Jahre begleitet hat. Andere kam erst hinzu, als wir etwas erlebt haben, das sich mit unserem bisherigen Bild schwer vereinbaren ließ. Auch ich bringe meine Erfahrungen und meine Vorannahmen mit. Deshalb möchte ich Ihnen sagen, wo ich anfange, damit Sie selbst beurteilen können, wohin dieser Weg führt.
 
-Jede Beschreibung der Welt setzt etwas voraus, das sie nicht mehr erklärt. Für den einen sind das Atome. Für den anderen Felder. Für den dritten Gott. Für den vierten Information. Ontologie ist die Entscheidung, womit man anfängt. Und sie ist meistens schon gefallen, bevor wir sie bemerken.
+Im Frequenzprojekt setze ich bei der Frequenz an. Damit verbinde ich zunächst etwas Einfaches: Etwas kehrt wieder. Meine Frage ist, ob sich in dieser Wiederkehr eine Ordnung bilden kann, die so beständig wird, dass sie uns als Materie begegnet. Dafür habe ich das Bild der geronnenen Frequenz gewählt. Wenn Sie jetzt noch einmal an den Stein denken, ist das die Frage, die ich ihm stellen möchte: Was muss sich in ihm erhalten, damit er für uns ein beständiger Stein ist?
 
-## Woher unsere Vorstellungen kommen
+Das Frequenzprojekt ist keine neue Physik und keine Religion. Die Gleichungen bleiben die bekannten, und es verlangt keinen Glauben. Was sich ändert, ist die Richtung, in der ich lese: nicht „Materie hat eine Frequenz“, sondern „Frequenz wird zu Materie“. Ob diese Richtung mehr ist als ein Bild, entscheidet nicht meine Überzeugung, sondern der Test.
 
-Schon die Sprache hilft uns, die Welt einzuteilen. Was einen Namen bekommt, lässt sich leichter als etwas Eigenständiges denken. Familie und persönliche Erfahrung prägen, worauf wir achten. Kirchen und Religionen vermitteln Vorstellungen vom Ursprung und von unserem Platz in der Welt. Politik beeinflusst, welche Fragen öffentlich Gewicht bekommen. Die Wissenschaft lehrt uns, Beobachtungen zu prüfen und Erklärungen an ihnen zu messen. All das geht in unser Bild der Wirklichkeit ein. Gerade die Annahmen, mit denen wir aufgewachsen sind, fallen uns dabei oft am wenigsten auf.
+Von dort aus kommen wir zu den anderen Fragen dieses Buches. Was ist Information, und welche Rolle spielt sie in unserer Welt? Wie hängen Materie und Zeit zusammen? Und woraus bestehen wir selbst? Im ersten Teil nehme ich mir Zeit für diese Fragen. Im zweiten zeige ich die Rechnungen und gehe der Frage nach, was sich messen und prüfen lässt. Im dritten finden Sie die Programme und Beispiele zum Nachvollziehen. Wo ich eine Annahme mache, sage ich es. Wo sie eine Aussage über die messbare Welt ergibt, muss sie sich an der Beobachtung bewähren.
 
-In jeder dieser Stimmen steckt vielleicht ein Körnchen Wahrheit. Keine hat das Recht, für Sie zu entscheiden. Eine Sicht auf die Wirklichkeit, die man übernimmt, ohne sie geprüft zu haben, ist keine Sicht, sondern eine Gewohnheit. Dieses Buch will Ihnen keine neue Gewohnheit geben. Es will Ihnen zeigen, wo die Entscheidung liegt.
-
-## Wo das Frequenzprojekt ansetzt
-
-Auch das Frequenzprojekt beginnt mit einer Annahme. Ich setze die Frequenz an den Anfang. Mit diesem Wort verbinde ich zunächst die Idee der Wiederkehr. Mich interessiert, ob Beziehungen zwischen wiederkehrenden Vorgängen so beständig werden können, dass wir sie als materielle Form kennenlernen. Das meine ich mit dem Bild der geronnenen Frequenz. Von dort aus stelle ich die Fragen dieses Buches. Was ist Information? Was gibt Materie Bestand? Und woraus bestehen wir selbst?
-
-Das Frequenzprojekt ist keine neue Physik. Die Gleichungen, die Sie hier finden, sind die bekannten. Kein Messwert wird angezweifelt, kein Experiment umgedeutet. Was sich ändert, ist die Leserichtung. Ob diese Richtung mehr ist als ein Bild, entscheidet am Ende nicht meine Überzeugung, sondern der Test. Wo das Buch etwas behauptet, steht dabei, ob es bekannte Physik ist, eine Rechnung, eine Annahme oder eine offene Frage.
-
-Es ist auch keine Religion. Es verlangt keinen Glauben und keine Zustimmung. Es bietet Ihnen eine Sicht an, die bisher wenig berücksichtigt wurde, und die Gründe dafür sind verschieden. Manche sind historisch, manche liegen in der Sprache, manche darin, dass diese Sicht nicht aus einer Universität kommt.
-
-## Wie dieses Buch aufgebaut ist
-
-Teil I führt Sie in einfachen Worten an die Sicht heran, ohne Formeln. Teil II prüft, was davon sich mit der messbaren Physik verbinden lässt, und sagt, wo das noch nicht gelingt. Teil III enthält die Werkzeuge: Programme, Rechnungen, Daten.
-
-Ich möchte Ihnen zeigen, wie weit ich mit diesem Ausgangspunkt komme. Sie werden sehen, welche Annahmen ich mache, was sich daraus ableiten lässt und an welchen Stellen eine Messung weiterhelfen könnte. Wie Sie diese Sicht beurteilen, entscheiden Sie selbst. Dazu gehört auch die Freiheit, meine Ausgangsfrage anders zu beantworten. Wenn Sie am Ende sagen: Ich sehe es nicht so, aber ich weiß jetzt genauer, warum, dann hat dieses Buch getan, was es soll.
+Wie Sie am Ende darüber denken, entscheiden Sie selbst. Vielleicht finden Sie hier einen Gedanken wieder, der Sie schon lange beschäftigt. Vielleicht legen Sie das Buch aus der Hand und sagen: „Ich sehe es nicht so, aber ich weiß jetzt genauer, warum.“ Auch dann hat sich unser Gespräch gelohnt.
 
 — Christian Berrang
 
