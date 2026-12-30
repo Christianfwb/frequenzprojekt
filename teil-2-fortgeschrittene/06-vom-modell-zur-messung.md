@@ -16,6 +16,8 @@ In Kapitel 5 haben wir eine Größe gefunden, die unter unserer Drehregel gleich
 
 Zwischen der zweiten und der dritten Ebene sitzt die Frage dieses Kapitels. Die Spur sagt nicht von selbst, was sie hervorgerufen hat.
 
+In Teil I, Kapitel 2 haben wir einen Unterschied von seiner Erfassung unterschieden. Hier kommt die Frage hinzu, woran wir erkennen, welchen Unterschied eine registrierte Spur tatsächlich zeigt.
+
 ## Ein Beispiel mit dem Rad
 
 Wir nehmen das Fahrrad aus Kapitel 5. Am Rad sitzt das Ventil, am Rahmen ein Sensor. Jedes Mal, wenn das Ventil am Sensor vorbeikommt, gibt der Sensor einen Impuls.

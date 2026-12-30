@@ -25,7 +25,7 @@ Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II 
 
 - [Vorwort](vorwort.md)
 
-*Teil I und Teil II sind geschrieben (Kapitel 13 von Teil II wird überarbeitet). Teil III ist in Arbeit.*
+*Teil I und Teil II sind geschrieben. Teil III ist in Arbeit.*
 
 ### Teil I – Das erste Frequenzgesetz: Der Aufstieg
 
