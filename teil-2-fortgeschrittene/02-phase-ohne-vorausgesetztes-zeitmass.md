@@ -1,4 +1,4 @@
-# 2. Phase ohne vorausgesetzte Zeit
+# 2. Phase ohne vorausgesetztes Zeitmaß
 
 *Erkenntnisstatus in diesem Kapitel: D – Definition · O – ontologische Annahme · S – offene Fragen*
 
@@ -68,7 +68,7 @@ So wird aus „die beiden sind versetzt“ eine genauere Aussage: Wir wissen, we
 
 ## Was der Titel meint
 
-„Phase ohne vorausgesetzte Zeit“ heißt auf dieser Stufe: Wir können eine zyklische Ordnung und eine Einteilung beschreiben, ohne ihr schon eine Dauer in Sekunden zuzuweisen.
+„Phase ohne vorausgesetztes Zeitmaß“ heißt auf dieser Stufe: Wir können eine zyklische Ordnung und eine Einteilung beschreiben, ohne ihr schon eine Dauer in Sekunden zuzuweisen.
 
 Eine Ordnung haben wir dabei ausdrücklich eingesetzt. Bei einer wirklichen Wiederkehr kommt das angenommene Geschehen hinzu. Beides verschwindet nicht dadurch, dass in unserer Beschreibung keine Uhr vorkommt.
 

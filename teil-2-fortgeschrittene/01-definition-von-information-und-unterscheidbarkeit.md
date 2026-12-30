@@ -100,4 +100,4 @@ Im nächsten Kapitel gehen wir von den einzelnen Unterschieden zu ihrer Beziehun
 
 ---
 
-[Weiter zu Kapitel 2: Phase ohne vorausgesetzte Zeit](02-phase-ohne-vorausgesetzte-zeit.md)
+[Weiter zu Kapitel 2: Phase ohne vorausgesetztes Zeitmaß](02-phase-ohne-vorausgesetztes-zeitmass.md)
