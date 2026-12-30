@@ -36,6 +36,8 @@ Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II 
 
 ## Kapitel
 
+- [Vorwort](vorwort.md)
+
 *Die Kapitel entstehen gerade. Teil I ist vollständig. Teil II ist begonnen; die übrigen Dateien sind Platzhalter.*
 
 ### Teil I – Das erste Frequenzgesetz: Der Aufstieg
