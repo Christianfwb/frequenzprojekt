@@ -42,6 +42,7 @@ Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II 
 
 ### Teil II – Frequenzprojekt für Fortgeschrittene
 
+- [Einführung zum zweiten Buch](teil-2-fortgeschrittene/00-einfuehrung.md)
 - [Definition von Information und Unterscheidbarkeit](teil-2-fortgeschrittene/01-definition-von-information-und-unterscheidbarkeit.md)
 - [Phase ohne vorausgesetztes Zeitmaß](teil-2-fortgeschrittene/02-phase-ohne-vorausgesetztes-zeitmass.md)
 - [Frequenz und gemessene Frequenz in Hertz](teil-2-fortgeschrittene/03-frequenz-und-gemessene-frequenz-in-hertz.md)

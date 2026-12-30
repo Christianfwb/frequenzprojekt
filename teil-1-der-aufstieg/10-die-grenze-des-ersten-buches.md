@@ -118,4 +118,4 @@ Damit endet das erste Buch. Im nächsten Teil beginnen wir mit dem Unterschied s
 
 ---
 
-*Ende des ersten Buches.* [Weiter zu Teil II, Kapitel 1: Definition von Information und Unterscheidbarkeit](../teil-2-fortgeschrittene/01-definition-von-information-und-unterscheidbarkeit.md)
+*Ende des ersten Buches.* [Weiter zur Einführung zum zweiten Buch](../teil-2-fortgeschrittene/00-einfuehrung.md)
