@@ -2,7 +2,7 @@
 
 *Erkenntnisstatus in diesem Kapitel: M – mathematisches Resultat unter angegebenen Voraussetzungen · O – ontologische Annahme · S – offene Fragen*
 
-In einer frühen Auswertung schrieb ich, zwischen $10^5$ und $10^{11}$ sei in unserer Auswahl nichts. Dabei stand das neutrale Pion in meiner eigenen Tabelle, mitten in diesem Bereich.
+In einer frühen Auswertung haben wir geschrieben, zwischen $10^5$ und $10^{11}$ liege in unserer Auswahl kein Teilchen. Dabei stand das neutrale Pion mitten in diesem Bereich, in unserer eigenen Tabelle.
 
 **[M]** Teilt man seine mittlere Lebensdauer durch seine Compton-Periode, erhält man ungefähr 2,75 Millionen. Die Zahl vergleicht zwei Skalen. Um sie als Zählung innerer Umläufe zu lesen, müssten wir zeigen, welcher Vorgang diese Umläufe trägt und wie er sich erfassen lässt. ([Particle Data Group, neutrales Pion](https://ccwww.kek.jp/pdg/2026/tables/rpp2026-sum-mesons.pdf))
 
@@ -10,7 +10,7 @@ In einer frühen Auswertung schrieb ich, zwischen $10^5$ und $10^{11}$ sei in un
 
 *Abb. 13.1 – Lebensdauer im Verhältnis zur Compton-Periode, $N = f_\mathrm{C}\,\tau$, für eine Auswahl von Teilchen. Farben kennzeichnen die Einordnung der Zerfälle. Beim Higgs wurde die Standardmodell-Breite verwendet. Der Eintrag für $f_0(500)$ ist eine Abschätzung aus Polparametern.* ([PDG, Higgs-Breite](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-higgs-boson.pdf) · [PDG, Resonanzen und Polparameter](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-resonances.pdf))
 
-In Teil I habe ich einen Unterschied von seiner Erfassung unterschieden. Hier musste ich das an meiner eigenen Arbeit lernen. Der Wert war eingetragen. Ich hatte übersehen, dass er meiner Aussage widersprach. Schau dir die Grafik noch einmal an. Welche Gruppen würdest du dort erkennen? Und welche davon bleiben bestehen, wenn du weitere Teilchen hinzunimmst?
+In Teil I habe ich einen Unterschied von seiner Erfassung unterschieden. Hier mussten wir das an unserer eigenen Arbeit lernen. Der Wert war eingetragen. Wir hatten übersehen, dass er unserer Aussage widersprach. Schau dir Abbildung 13.1 an. Welche Gruppen würdest du dort erkennen? Und welche davon bleiben bestehen, wenn du weitere Teilchen hinzunimmst?
 
 ## Was uns eine Zahl zu schließen erlaubt
 
