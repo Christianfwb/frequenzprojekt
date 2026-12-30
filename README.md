@@ -1,23 +1,10 @@
-# Willkommen im Frequenzprojekt
+# Frequenzprojekt
 
-Wir messen Zeit mit Schwingungen. Wir sehen Farben, weil Licht schwingt. Wir hören, weil Luft schwingt. Auch im Inneren eines warmen Körpers bewegen sich die Teilchen. An vielen Stellen begegnen uns Schwingungen.
+Das Frequenzprojekt ist eine ontologische Sicht auf die Wirklichkeit: Frequenz steht an erster Stelle, Materie ist in dieser Sicht geronnene Frequenz. Es ist keine neue Physik und keine Religion. Die Gleichungen bleiben die bekannten, was sich ändert, ist die Leserichtung. Was davon trägt, entscheidet der Test.
 
-Nur die Materie scheint anders. Sie fühlt sich fest an, schwer, ruhig. Als wäre sie das Einzige, das einfach da ist.
-
-Was wäre, wenn das nicht stimmt? Wenn auch das Feste nur eine Schwingung ist, die so stabil geworden ist, dass wir sie anfassen können?
-
-Mein Name ist Christian Berrang. Dieses Projekt ist aus dem Wissen entstanden, das ich in den vergangenen zwei Jahren gesammelt habe, aus den Fragen der Menschen und den Missverständnissen, die beim Verständnis der Physik bestehen.
-
-Das Frequenzprojekt ist eine Ontologie, und für mich mehr als eine theoretische Idee: eine neue Sichtweise auf unser Universum und alles, was sich darin befindet. Dabei wird keine neue Physik vorausgesetzt. Es ist die Physik, die wir seit Jahren verwenden. Es geht um die Frage, warum sie überhaupt funktioniert.
-
-Der Unterschied zur üblichen Betrachtung: Wir gehen davon aus, dass **Frequenz an erster Stelle steht** und sich daraus alles Weitere ableitet.
-
-In dieser Sichtweise ist **Materie geronnene Frequenz**, und ihr Ursprung ist das, was ich **Nullraum** nenne. Mit diesem Begriff nähere ich mich einer Frage, die Menschen seit Langem beschäftigt: Wo beginnt unsere Existenz? Auf meiner Suche bin ich Begriffen wie Vakuum, Quantenfeldern und vielen anderen begegnet. Sie bedeuten fachlich Unterschiedliches. Für mich verbinden sie sich mit derselben Frage nach dem Ursprung dessen, was existiert.
-
-Wie das geschehen könnte, darauf geht dieses Projekt ein. Es entwickelt wissenschaftliche Ansätze und soll die Zusammenhänge leichter verständlich machen. Dabei bleibt immer gekennzeichnet, was bekannte Physik ist und was eine eigene Annahme des Frequenzprojekts.
+Dieses Repository ist das Buch dazu, in drei Teilen, mit Archiv und Code. Der Einstieg ist das [Vorwort](vorwort.md).
 
 — Christian Berrang
-
 
 ---
 
@@ -38,7 +25,7 @@ Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II 
 
 - [Vorwort](vorwort.md)
 
-*Die Kapitel entstehen gerade. Teil I ist vollständig. Teil II ist begonnen; die übrigen Dateien sind Platzhalter.*
+*Teil I und Teil II sind geschrieben (Kapitel 13 von Teil II wird überarbeitet). Teil III ist in Arbeit.*
 
 ### Teil I – Das erste Frequenzgesetz: Der Aufstieg
 
