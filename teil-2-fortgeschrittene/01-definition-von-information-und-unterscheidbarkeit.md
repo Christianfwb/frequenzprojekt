@@ -86,7 +86,7 @@ Bei den fünf Saiten haben wir die unterscheidbaren Möglichkeiten schon vor uns
 
 Nun können wir genauer fragen, was diese Vorstellung voraussetzt. Wenn ich von mehreren Möglichkeiten spreche, muss ich sagen können, worin sie sich unterscheiden. Wenn ich ihnen Regeln zuschreibe, muss ich angeben, welche Möglichkeiten diese Regeln zulassen und welche sie ausschließen.
 
-**[S]** Gehören solche Unterschiede und Regeln zum angenommenen Nullraum selbst, oder gehören sie zunächst nur zu unserer Beschreibung? Davon hängt ab, ob die „erste Unterscheidung“ den Ursprung von Unterscheidbarkeit meint oder die materielle Verwirklichung einer bereits unterscheidbaren Möglichkeit. Diese Frage bleibt zu klären.
+**[O]** Für die Unterschiede hat Teil I, Kapitel 2 inzwischen eine Annahme getroffen: Sie gehören zum Nullraum selbst, verwirklicht als materielle Form ist keiner. **[S]** Offen bleibt, ob dasselbe für Regeln gilt, und genauer: Welche Regeln setzen wir für die Verwirklichung einer Form an, und was folgt daraus? Davon hängt ab, ob die „erste Unterscheidung“ den Ursprung von Unterscheidbarkeit meint oder die materielle Verwirklichung einer bereits unterscheidbaren Möglichkeit. Diese Frage bleibt zu klären.
 
 Das Instrument hilft uns, die Frage zu stellen. Es beantwortet sie nicht. Auch wenn wir es aus unserem Bild entfernen, haben wir damit keinen Nullraum gezeigt.
 

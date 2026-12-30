@@ -48,7 +48,7 @@ Das Instrument, auf dem noch kein Ton klingt, bleibt mein Hauptbild für das Pot
 
 Dabei zeigte sich eine Frage, die wir genauer fassen mussten. In einer früheren Fassung sprach Kapitel 2 sowohl von „ohne bestimmte Unterschiede“ als auch von Möglichkeiten, die noch nicht materiell verwirklicht sind. Diese beiden Beschreibungen sind nicht gleichbedeutend. Wenn wir mehrere Möglichkeiten beschreiben, unterscheiden wir sie bereits in unserer Beschreibung. Ein mögliches A und ein mögliches B sind begrifflich nicht dasselbe. Dass keines von beiden materiell verwirklicht ist, hebt diese Unterscheidung nicht auf.
 
-**[O]** Diese Frage haben wir inzwischen entschieden, und Kapitel 2 sagt es jetzt so: Der Nullraum enthält Unterschiede. Verwirklicht als materielle Form ist keiner. Die Eins bezeichnet einen Unterschied, der als Form in Erscheinung tritt und Bestand hat, und erst eine solche Form hat Widerstand.
+**[O]** Diese Frage beantworten wir inzwischen mit einer Annahme des Projekts, und Kapitel 2 sagt es jetzt so: Der Nullraum enthält Unterschiede. Verwirklicht als materielle Form ist keiner. Die Eins bezeichnet einen Unterschied, der als Form in Erscheinung tritt und Bestand hat, und erst eine solche Form hat Widerstand.
 
 **[S]** Damit verschiebt sich die offene Frage, sie verschwindet nicht. Zu klären bleibt, weshalb ein Unterschied als Form in Erscheinung tritt, warum diese Form Bestand hat und was ihr Widerstand mit der Frequenz zu tun hat, die wir ihr zuschreiben. Davon hängt ab, was die erste Unterscheidung leisten kann.
 
