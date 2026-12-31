@@ -60,9 +60,11 @@ Wir setzen also keine Geschichte voraus, in der zunächst der Nullraum existiert
 
 Damit ist aber eine Schwierigkeit offen ausgesprochen: Aus der Annahme eines Nullraums, der Unterschiede enthält, folgt noch keine Erklärung dafür, weshalb ein Unterschied als materielle Form in Erscheinung tritt und Bestand hat. Wenn ich einfach einen Impuls, eine Störung oder eine Regel hinzufüge, habe ich eine zusätzliche Annahme eingeführt. Ich muss dann auch erklären, was ich damit meine.
 
-Was wir gewonnen haben, ist ein Ausgangspunkt: Wir unterscheiden zwischen dem Unterschied selbst, seiner Erfassung durch einen Beobachter und unserer Beschreibung davon. Dafür haben wir weder eine räumliche Entfernung noch eine zeitliche Reihenfolge gebraucht. Erklärt, wie Raum oder Zeit entstehen, haben wir damit nicht.
+Was wir gewonnen haben, ist ein Ausgangspunkt. Ein Unterschied kann bestehen, ohne dass ihn jemand erfasst. Erfasst wird er für jemanden. Und der Nullraum enthält Unterschiede, aber erst die Form hat Bestand und Widerstand. Für keinen dieser Sätze haben wir eine Uhr gebraucht.
 
-Nun stellt sich die nächste Frage: Was meinen wir mit Veränderung? Zwei verschiedene Möglichkeiten zu beschreiben, sagt allein noch nicht, dass sich etwas bewegt oder verändert.
+**[O]** Jetzt kann ich auch sagen, wofür das Bild steht. Es hat zwei Zustände gezeigt, und das sind die beiden aus unserer Definition. Das Instrument, auf dem niemand spielt, ist der Zustand vor der Zeit und vor der Materie. Die klingende Saite ist der Zustand, in dem beides anfängt: eine Form, die Bestand hat, und mit ihrer Schwingung der erste Anhalt für das, was wir später Zeit nennen werden. Die erste Unterscheidung ist der Schritt vom einen zum anderen. Nicht in der Zeit, sondern dorthin, wo Zeit beginnt.
+
+Im Bild haben wir dabei längst von Veränderung gesprochen. Die Saite wird angeschlagen, der Ton klingt und verklingt, ein Finger verändert ihn. Wir haben Veränderung benutzt, ohne zu sagen, was sie ist. Zwei verschiedene Möglichkeiten zu beschreiben, sagt noch nicht, dass sich etwas bewegt. Dass eine Saite schwingt, sagt es sehr wohl. Was fehlt, ist der Schritt dazwischen.
 
 **Wie können wir über Veränderung sprechen, ohne die Zeit schon vorauszusetzen?**
 
