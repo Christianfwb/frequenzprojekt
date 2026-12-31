@@ -66,7 +66,7 @@ Diese Frage gehört zur eigentlichen Arbeit des Frequenzprojekts. Wir haben sie 
 
 ## Der Weg zur Wiederkehr
 
-Erinnere dich an die Saite aus Kapitel 2. Der Ton blieb nur, weil dieselbe Saite immer wieder angeschlagen wurde. Dieses Immer-wieder ist in unserer Schreibweise der Weg zurück zum Ausgangspunkt. Statt A nur mit B zu verbinden, geben wir auch eine Beziehung von B zu A an: A → B → A.
+Denk an die klingende Saite aus Kapitel 2. Sie geht durch die Mitte nach rechts. Beim nächsten Durchgang durch die Mitte in derselben Richtung hat sie eine volle Schwingung gemacht. Für unsere Skizze nennen wir diesen Durchgang A und eine andere Stelle auf dem Weg B. Statt A nur mit B zu verbinden, geben wir auch eine Beziehung von B zu A an: A → B → A.
 
 **[D]** Das ist zunächst eine geschlossene Folge von Beziehungen. Sie sagt noch nicht, dass ein System diese Folge tatsächlich durchläuft oder dass sich etwas regelmäßig wiederholt.
 

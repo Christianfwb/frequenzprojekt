@@ -40,13 +40,13 @@ Nun wird eine Saite angeschlagen. Ein Ton klingt. Von allen möglichen Tönen is
 
 Ein einmal angeschlagener Ton verklingt. Wer dieselbe Saite aber immer wieder anschlägt, hält den Ton. In dieser Wiederholung, die immer dieselbe Bestimmung trifft, suche ich einen Beitrag zum Bestand der Form. Deshalb steht in meinem Ansatz die Frequenz an erster Stelle: Sie ist der Name für diese tragende Wiederholung. Was Wiederkehr genau heißt, klärt Kapitel 4. Wie daraus etwas Beständiges werden könnte, Kapitel 5.
 
-Berühre die klingende Saite. Sie drückt zurück, sie verändert ihren Ton, sie wehrt sich gegen den Eingriff. Eine Saite, die nicht klingt, hat nichts, womit sie sich wehren könnte.
+Berühre eine klingende Saite leicht mit dem Finger. Der Ton verändert sich oder verstummt. Du kannst hören, was dein Eingriff an ihrer Schwingung verändert.
 
-**[O]** Das ist für mich der zweite Unterschied zwischen Null und Eins. Im Nullraum nehme ich Unterschiede an, aber keine verwirklichte Form, und darum auch keinen Widerstand. Eine Form, die Bestand hat, wehrt sich gegen Einwirkung. Ich suche den Ursprung dieses Widerstands in derselben Wiederholung, die der Form ihren Bestand gibt. In Kapitel 6 komme ich darauf zurück, wenn ich Resonanz als das Fehlen von Widerstand beschreibe.
+**[O]** Sobald eine Form Bestand hat, können wir fragen, wie sie auf eine Einwirkung reagiert. Ich suche den Ursprung ihres Widerstands in demselben Zusammenhang, der ihr Bestand gibt. Im Nullraum nehme ich Unterschiede an, aber keine verwirklichte Form, und darum auch keinen Widerstand. In Kapitel 6 komme ich darauf zurück, wenn ich Resonanz als das Fehlen von Widerstand beschreibe.
 
-**[B]** Die Physik hat ein Wort für dieses Sich-Wehren: Trägheit. Die träge Masse eines Körpers bestimmt, wie stark eine gegebene Kraft ihn beschleunigt. Und Einstein hat 1905 gezeigt, dass jede Energie, die in einem Körper festgehalten wird, zu seiner Trägheit beiträgt. ([Einstein 1905](https://doi.org/10.1002/andp.19053231314))
+**[B]** Die träge Masse eines Körpers bestimmt, wie stark eine gegebene Kraft ihn beschleunigt. Und Einstein hat 1905 gezeigt, dass jede Energie, die in einem Körper festgehalten wird, zu seiner Trägheit beiträgt. ([Einstein 1905](https://doi.org/10.1002/andp.19053231314))
 
-**[O]** Wie aus der Wiederholung einer Form ihre Trägheit folgt, erkläre ich hier nicht. Diese Frage trägt das zweite Buch.
+**[O]** Wie aus dem Zusammenhang, der einer Form Bestand gibt, ihre Trägheit folgt, erkläre ich hier nicht. Diese Frage trägt das zweite Buch.
 
 **[S]** Wie aus dem Möglichen eine erste Bestimmung wird und warum sich eine Bestimmung wiederholt, statt zu vergehen, ist damit nicht erklärt. Im Bild schlägt jemand die Saite an. Daraus folgt nicht, dass der Nullraum einen Spieler braucht. Wodurch eine erste Bestimmung zustande kommt, erklärt das Bild nicht. Das ist die Frage, zu der dieses Buch hinführt.
 
