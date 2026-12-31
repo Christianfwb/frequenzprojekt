@@ -32,19 +32,21 @@ Was wäre eine Beschreibung ohne bereits verwirklichte materielle Formen? Schon 
 
 Ein Bild hilft mir weiter. Stell dir ein Instrument vor, auf dem noch niemand spielt. Viele Töne sind möglich. Noch keiner klingt.
 
-**[O]** So stelle ich mir den Nullraum vor. Ich nehme darin Unterschiede an, die noch keine materielle Form angenommen haben. Er ist kein leerer Behälter und kein früherer Zeitpunkt, sondern der Ausgangspunkt meiner Betrachtung. Mit Null bezeichne ich diesen Nullraum. Mit Eins bezeichne ich einen Unterschied, der als Form in Erscheinung tritt. Was wir über ihn erfahren, erschließt sich uns an dieser Form und ihren Wirkungen.
+**[O]** So stelle ich mir den Nullraum vor. Ich nehme darin Unterschiede an, die noch keine materielle Form angenommen haben. Er ist kein leerer Behälter und kein früherer Zeitpunkt, sondern der Ausgangspunkt meiner Betrachtung. Mit Null bezeichne ich diesen Nullraum. Mit Eins bezeichne ich einen Unterschied, der als Form in Erscheinung tritt. Was wir über ihn wissen können, wissen wir von dieser Form und von dem, was sie bewirkt.
 
 Nun wird eine Saite angeschlagen. Ein Ton klingt. Von allen möglichen Tönen ist jetzt einer da.
 
-**[O]** Materielle Form verstehe ich als eine solche Bestimmung des Möglichen. In meinen Worten: als eine „Entscheidung“ des Nullraums. Das Wort ist ein Bild: Von vielen Möglichkeiten ist eine verwirklicht, ohne dass jemand entscheidet.
+**[O]** So verstehe ich materielle Form: Eine der Möglichkeiten ist wirklich geworden. In meinen Worten: eine „Entscheidung“ des Nullraums. Das Wort ist ein Bild. Von vielen Möglichkeiten ist eine verwirklicht, ohne dass jemand entscheidet.
 
 Ein einmal angeschlagener Ton verklingt. Wer dieselbe Saite aber immer wieder anschlägt, hält den Ton. In dieser Wiederholung, die immer dieselbe Bestimmung trifft, suche ich einen Beitrag zum Bestand der Form. Deshalb steht in meinem Ansatz die Frequenz an erster Stelle: Sie ist der Name für diese tragende Wiederholung. Was Wiederkehr genau heißt, klärt Kapitel 4. Wie daraus etwas Beständiges werden könnte, Kapitel 5.
 
-**[O]** Sobald eine Form Bestand hat, können wir fragen, wie sie auf eine Einwirkung reagiert. In der Ordnung, die ihr Bestand gibt, suche ich den Ursprung ihres Widerstands. Im Nullraum nehme ich Unterschiede an, aber keine verwirklichte Form und damit auch keinen Widerstand. In Kapitel 6 komme ich darauf zurück, wenn ich Resonanz als das Fehlen von Widerstand beschreibe.
+Berühre die klingende Saite. Sie drückt zurück, sie verändert ihren Ton, sie wehrt sich gegen den Eingriff. Eine Saite, die nicht klingt, hat nichts, womit sie sich wehren könnte.
 
-**[B]** Die träge Masse bestimmt, wie stark eine gegebene Kraft einen Körper beschleunigt. Führen wir einem Kasten von außen Lichtenergie zu und halten sie darin fest, erhöht sich die Masse des gesamten Systems um den Beitrag dieser Energie. ([Einstein 1905](https://doi.org/10.1002/andp.19053231314))
+**[O]** Das ist für mich der zweite Unterschied zwischen Null und Eins. Im Nullraum nehme ich Unterschiede an, aber keine verwirklichte Form, und darum auch keinen Widerstand. Eine Form, die Bestand hat, wehrt sich gegen Einwirkung. Ich suche den Ursprung dieses Widerstands in derselben Wiederholung, die der Form ihren Bestand gibt. In Kapitel 6 komme ich darauf zurück, wenn ich Resonanz als das Fehlen von Widerstand beschreibe.
 
-**[O]** Wie aus der Ordnung einer Form ihre Trägheit folgt und wie Frequenz sich zur Form bindet, erkläre ich hier nicht. Diese Frage trägt das zweite Buch.
+**[B]** Die Physik hat ein Wort für dieses Sich-Wehren: Trägheit. Die träge Masse eines Körpers bestimmt, wie stark eine gegebene Kraft ihn beschleunigt. Und Einstein hat 1905 gezeigt, dass jede Energie, die in einem Körper festgehalten wird, zu seiner Trägheit beiträgt. ([Einstein 1905](https://doi.org/10.1002/andp.19053231314))
+
+**[O]** Wie aus der Wiederholung einer Form ihre Trägheit folgt, erkläre ich hier nicht. Diese Frage trägt das zweite Buch.
 
 **[S]** Wie aus dem Möglichen eine erste Bestimmung wird und warum sich eine Bestimmung wiederholt, statt zu vergehen, ist damit nicht erklärt. Im Bild schlägt jemand die Saite an. Daraus folgt nicht, dass der Nullraum einen Spieler braucht. Wodurch eine erste Bestimmung zustande kommt, erklärt das Bild nicht. Das ist die Frage, zu der dieses Buch hinführt.
 

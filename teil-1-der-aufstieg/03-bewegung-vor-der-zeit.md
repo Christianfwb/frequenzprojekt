@@ -34,7 +34,7 @@ Die Frage klingt selbstverständlich. Wenn sich etwas verändert, dann veränder
 
 Nur was setzen wir mit diesem „Etwas“ voraus? Denken wir dabei schon an einen fertigen Gegenstand, der seine Eigenschaften wechselt? Dann hätten wir Materie bereits angenommen, obwohl wir ihren Zusammenhang mit Veränderung erst verstehen wollen.
 
-**[O]** Im Frequenzprojekt möchte ich deshalb untersuchen, ob der Zusammenhang zwischen Zuständen grundlegender sein könnte als der beständige Gegenstand, den wir darin erkennen. Dass es sich um „dasselbe Etwas“ handelt, wäre dann ein Zusammenhang, den wir erklären müssen.
+**[O]** Im Frequenzprojekt möchte ich deshalb untersuchen, ob zuerst der Zusammenhang zwischen Zuständen da ist, und erst dann der beständige Gegenstand, den wir in ihm erkennen. Dass es sich um „dasselbe Etwas“ handelt, wäre dann ein Zusammenhang, den wir erklären müssen.
 
 Das schließt an den Gedanken der geronnenen Frequenz an: Was uns als beständig begegnet, könnte seine Beständigkeit durch einen dynamischen Zusammenhang erhalten. Welche Beziehungen dafür ausreichen würden, ist damit noch nicht festgelegt.
 
@@ -66,7 +66,7 @@ Diese Frage gehört zur eigentlichen Arbeit des Frequenzprojekts. Wir haben sie 
 
 ## Der Weg zur Wiederkehr
 
-Nun können wir unsere Beschreibung erweitern. Statt A nur mit B zu verbinden, können wir auch eine Beziehung von B zu A angeben: A → B → A.
+Erinnere dich an die Saite aus Kapitel 2. Der Ton blieb nur, weil dieselbe Saite immer wieder angeschlagen wurde. Dieses Immer-wieder ist in unserer Schreibweise der Weg zurück zum Ausgangspunkt. Statt A nur mit B zu verbinden, geben wir auch eine Beziehung von B zu A an: A → B → A.
 
 **[D]** Das ist zunächst eine geschlossene Folge von Beziehungen. Sie sagt noch nicht, dass ein System diese Folge tatsächlich durchläuft oder dass sich etwas regelmäßig wiederholt.
 
