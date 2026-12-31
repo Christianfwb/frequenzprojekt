@@ -64,6 +64,8 @@ Was wir gewonnen haben, ist ein Ausgangspunkt. Ein Unterschied kann bestehen, oh
 
 **[O]** Jetzt kann ich auch sagen, wofür das Bild steht. Es hat zwei Zustände gezeigt, und das sind die beiden aus unserer Definition. Das Instrument, auf dem niemand spielt, ist der Zustand vor der Zeit und vor der Materie. Die klingende Saite ist der Zustand, in dem beides anfängt: eine Form, die Bestand hat, und mit ihrer Schwingung der erste Anhalt für das, was wir später Zeit nennen werden. Die erste Unterscheidung ist der Schritt vom einen zum anderen. Nicht in der Zeit, sondern dorthin, wo Zeit beginnt.
 
+Ich komme aus der Welt der Rechner, und dort habe ich mir mein eigenes Bild dafür gemacht. Ein Rechner hat zwei Arten von Speicher. Der eine ist flüchtig: Alles kann darin stehen, nichts bleibt, wenn man ihn nicht hält. Der andere ist fest eingeschrieben und bleibt. Vor der Zeit ist für mich alles flüchtiger Speicher, alle Möglichkeiten zugleich, keine gehalten. Zeit ist das Festgeschriebene: Was einmal Bestand hat, ist eingetragen und bleibt. Das ist meine Analogie, und sie muss nicht deine sein. Jeder darf sich aus seiner eigenen Welt ein Bild dafür machen. Entscheidend ist nur, dass es zwei Zustände zeigt und den Schritt dazwischen.
+
 Im Bild haben wir dabei längst von Veränderung gesprochen. Die Saite wird angeschlagen, der Ton klingt und verklingt, ein Finger verändert ihn. Wir haben Veränderung benutzt, ohne zu sagen, was sie ist. Zwei verschiedene Möglichkeiten zu beschreiben, sagt noch nicht, dass sich etwas bewegt. Dass eine Saite schwingt, sagt es sehr wohl. Was fehlt, ist der Schritt dazwischen.
 
 **Wie können wir über Veränderung sprechen, ohne die Zeit schon vorauszusetzen?**
