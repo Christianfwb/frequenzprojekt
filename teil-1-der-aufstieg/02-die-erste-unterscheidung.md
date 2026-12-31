@@ -66,6 +66,8 @@ Was wir gewonnen haben, ist ein Ausgangspunkt. Ein Unterschied kann bestehen, oh
 
 **[O]** Aus meiner Arbeit mit Rechnern habe ich noch ein eigenes Bild dafür. Beim RAM denke ich an das, was sich immer wieder anders belegen lässt. Beim ROM denke ich an etwas, dessen Ordnung erhalten bleibt. Vor der Zeit ist für mich alles RAM: alle Möglichkeiten zugleich, keine gehalten. Zeit ist ROM: Was einmal Bestand hat, ist eingetragen und bleibt. Das ist meine Annahme, und sie muss nicht deine sein. Vielleicht fällt dir aus deiner eigenen Welt ein Bild ein, das dir näherliegt.
 
+**[O]** Am einfachsten sagt es vielleicht das kleinste Zeichenpaar, das ein Rechner kennt: Null und Eins. Die Null ist der Zustand vor der Zeit und vor der Materie. Die Eins ist der Zustand, in dem ein Unterschied in Materie übergeht. Dazwischen liegt kein Zählen und kein Nacheinander, sondern der eine Schritt, um den es in diesem Buch geht. Deshalb heißt dieses Kapitel „Die erste Unterscheidung“, und deshalb spreche ich von Null und Eins.
+
 Im Bild haben wir dabei längst von Veränderung gesprochen. Die Saite wird angeschlagen, der Ton klingt und verklingt, ein Finger verändert ihn. Wir haben Veränderung benutzt, ohne zu sagen, was sie ist. Zwei verschiedene Möglichkeiten zu beschreiben, sagt noch nicht, dass sich etwas bewegt. Dass eine Saite schwingt, sagt es sehr wohl. Was fehlt, ist der Schritt dazwischen.
 
 **Wie können wir über Veränderung sprechen, ohne die Zeit schon vorauszusetzen?**
