@@ -6,7 +6,7 @@ In der Teilchenphysik ist die Masse eine der Größen, mit denen wir Teilchen ei
 
 Ich möchte eine andere Möglichkeit erkunden. Können wir von den Beziehungen zwischen Frequenzen und Phasen ausgehen und daraus etwas über mögliche Teilchenzustände erfahren, das uns die Massenliste allein nicht verrät?
 
-Die Linie aus Kapitel 11 zeigt, dass beim Umrechnen der Massen in Hertz dieselbe Reihenfolge erhalten bleibt. Dort beginnt meine Frage also noch nicht. Sie beginnt, wo wir die Beziehungen zwischen den Frequenzen betrachten. Um zu sehen, ob diese Sicht etwas leistet, muss ich sie neben die bekannte Beschreibung stellen: Was sagt die Standardphysik an derselben Stelle, und wo würde unsere Sicht eine andere Antwort geben?
+Die Linie aus Kapitel 11 zeigt, dass beim Umrechnen der Massen in Hertz dieselbe Reihenfolge erhalten bleibt. Dort beginnt meine Frage also noch nicht. Sie beginnt, wo wir die Beziehungen zwischen den Frequenzen betrachten. Sobald aus meinem Ansatz eine Aussage über einen Teilchenzustand folgt, kann ich sie mit der bekannten Beschreibung vergleichen. Welche Beobachtung erwarten beide unter denselben Bedingungen, und wo würden sich ihre Antworten unterscheiden?
 
 ## Wo meine Erklärung ansetzt
 

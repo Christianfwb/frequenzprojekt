@@ -26,7 +26,13 @@ Für mich führt das zur Frage nach dem Zusammenhang. Wie hängt das, was sich v
 
 **[O]** In der Einleitung habe ich Materie als „geronnene Frequenz“ bezeichnet. Dahinter steht meine Vorstellung, dass Beständigkeit aus einem dynamischen Geschehen hervorgehen könnte. Etwas bleibt erkennbar, weil sich eine Struktur aufrechterhält.
 
-**[S]** Ob und wie sich der ontologische Ausgangsgedanke zu einer tragfähigen physikalischen Beschreibung ausarbeiten lässt, müssen wir im weiteren Verlauf untersuchen.
+Wenn wir eine Bewegung messen, fragen wir zum Beispiel, wie viel sich in einer Sekunde verändert. Die Zeit ist in dieser Frage schon enthalten. Mich interessiert der Schritt, der in der Erklärung davor liegt. Wie kommt ein Bezug zustande, an dem wir überhaupt eine Dauer bestimmen können?
+
+**[O]** Im Frequenzprojekt beginne ich deshalb mit der Wiederkehr. Ich frage, ob aus den Beziehungen zwischen wiederkehrenden Vorgängen das hervorgehen könnte, was wir als Zeitmaß verwenden. Von dort aus schaue ich auch noch einmal auf die Materie. Was müsste sich in einer Form immer wieder erhalten, damit sie Bestand hat?
+
+Bring ruhig mit, was du über die Welt gelernt hast. Ich lade dich ein, diese Fragen für einen Moment von einer anderen Stelle aus zu betrachten. Was du von dort aus siehst und ob es deine Sicht verändert, entscheidest du selbst.
+
+**[S]** Wenn aus meiner Sicht eine Aussage darüber folgt, was wir an einer Form beobachten können, lässt sich diese Aussage an der Beobachtung prüfen. Welche Folgen sich aus meinem Ansatz ableiten lassen, ist eine Frage für den weiteren Verlauf.
 
 **[D]** Hier kommt für mich Information ins Spiel. Ich verstehe darunter einen Unterschied zwischen zwei Punkten oder Zuständen, den ein Beobachter bemerkt. Der Unterschied allein und das Erkennen dieses Unterschieds sind dabei zwei verschiedene Dinge. Erst wenn er einem Beobachter auffällt, wird dieser Unterschied für ihn zur Information.
 

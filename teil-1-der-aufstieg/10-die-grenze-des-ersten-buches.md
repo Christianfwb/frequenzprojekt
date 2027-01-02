@@ -82,7 +82,7 @@ Wir müssen angeben, was sich verändert, welche Beziehungen dabei erhalten blei
 
 Der Sollwert der Heizungsregelung ist dabei eine Eigenschaft unseres Beispiels. Er verpflichtet uns nicht dazu, einem Teilchen einen Regler oder ein Ziel zuzuschreiben. Im jeweiligen Modell müssen wir die Rückwirkung selbst beschreiben.
 
-**[S]** Wie hängen die erhaltenen Beziehungen mit messbaren Eigenschaften wie Masse, Ladung und Spin zusammen? Welche davon lassen sich als unveränderte Größen ausdrücken, und unter welchen Bedingungen bleiben sie erhalten? Daran soll sich zeigen, ob unsere Vorstellung eine physikalische Beschreibung von Teilchen ermöglicht.
+**[S]** Wie hängen die erhaltenen Beziehungen mit messbaren Eigenschaften wie Masse, Ladung und Spin zusammen? Welche davon lassen sich als unveränderte Größen ausdrücken, und unter welchen Bedingungen bleiben sie erhalten?
 
 Dabei bleibt die Unterscheidung aus Kapitel 5 wichtig: Ein wiedererkanntes Muster ist noch keine vollständige Antwort darauf, wann wir von demselben fortbestehenden Einzelnen sprechen dürfen.
 

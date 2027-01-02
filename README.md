@@ -1,6 +1,6 @@
 # Frequenzprojekt
 
-Das Frequenzprojekt ist eine ontologische Sicht auf die Wirklichkeit: Frequenz steht an erster Stelle, Materie ist in dieser Sicht geronnene Frequenz. Es ist keine neue Physik und keine Religion. Die Gleichungen bleiben die bekannten, was sich ändert, ist die Leserichtung. Was davon trägt, entscheidet der Test.
+Das Frequenzprojekt ist eine ontologische Sicht auf die Wirklichkeit: Frequenz steht an erster Stelle, Materie ist in dieser Sicht geronnene Frequenz. Es ist keine neue Physik und keine Religion. Die Gleichungen bleiben die bekannten, was sich ändert, ist die Leserichtung.
 
 Dieses Repository ist das Buch dazu, in drei Teilen, mit Archiv und Code. Der Einstieg ist das [Vorwort](vorwort.md).
 
@@ -13,13 +13,13 @@ Dieses Repository ist das Buch dazu, in drei Teilen, mit Archiv und Code. Der Ei
 > „Eine neue wissenschaftliche Wahrheit pflegt sich nicht in der Weise durchzusetzen, daß ihre Gegner überzeugt werden […] sondern vielmehr dadurch, daß ihre Gegner allmählich aussterben und daß die heranwachsende Generation von vornherein mit der Wahrheit vertraut gemacht ist.“
 > — Max Planck, *Wissenschaftliche Selbstbiographie* (1948)
 
-Grundlagenfragen dürfen langsam sein. Dieses Projekt verlangt keinen Glauben und keine Zustimmung. Es stellt eine andere Leserichtung zur Prüfung. Die Gleichungen bleiben gleich. Die Leserichtung ändert sich. Was davon Physik ist, entscheidet am Ende nicht die Überzeugungskraft des Autors, sondern der Test.
+Grundlagenfragen dürfen langsam sein. Dieses Projekt verlangt keinen Glauben und keine Zustimmung. Es stellt eine andere Leserichtung zur Prüfung. Die Gleichungen bleiben gleich. Die Leserichtung ändert sich. Wo aus dieser Sicht eine Aussage über die messbare Welt folgt, muss sie sich im Versuch bewähren.
 
 ## Aufbau
 
 Das Frequenzprojekt ist das gemeinsame Dach. Philosophie, Ontologie, Mathematik, Physik, Vorhersagen, Experimente und Software werden getrennt dargestellt und unabhängig geprüft.
 
-Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II formalisiert die Begriffe und prüft die Verbindung zur messbaren Physik. Teil III enthält Software, Simulationen und Messdaten. Die früheren Texte (Kapitel 00 bis 21, Metaprotokoll) liegen in [`archiv/`](archiv/). Sie gehören zum Lernweg und bleiben erhalten, werden aber nicht mit dem aktuellen Stand vermischt.
+Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II arbeitet die Begriffe aus und untersucht, welche messbaren Folgen sich daraus ableiten lassen. Teil III enthält Software, Simulationen und Messdaten. Die früheren Texte (Kapitel 00 bis 21, Metaprotokoll) liegen in [`archiv/`](archiv/). Sie gehören zum Lernweg und bleiben erhalten, werden aber nicht mit dem aktuellen Stand vermischt.
 
 ## Kapitel
 

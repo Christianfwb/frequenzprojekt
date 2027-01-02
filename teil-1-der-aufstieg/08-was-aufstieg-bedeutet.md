@@ -58,7 +58,7 @@ Aber zwischen „Hier könnte etwas zusammenhängen“ und „So funktioniert es
 
 Vielleicht hilft dabei eine Formel. Vielleicht zeigt ein Versuch, dass unsere Vermutung nicht trägt. Vielleicht stellt jemand eine Frage, auf die wir noch keine Antwort haben.
 
-**[S]** Die gemeinsame Betrachtung von Zeit, Materie und Frequenz gibt uns eine Richtung für die weitere Arbeit. In den folgenden Teilen gehen wir der Frage nach, wie sich daraus eine genaue physikalische Beschreibung entwickeln lässt und wie wir sie prüfen können.
+**[S]** Die gemeinsame Betrachtung von Zeit, Materie und Frequenz gibt uns eine Richtung für die weitere Arbeit. In den folgenden Teilen frage ich, was sich aus dieser Sicht über Zeit und Materie ableiten lässt und welche dieser Aussagen wir an einer Beobachtung prüfen können.
 
 ## Was das für mein Handeln bedeutet
 

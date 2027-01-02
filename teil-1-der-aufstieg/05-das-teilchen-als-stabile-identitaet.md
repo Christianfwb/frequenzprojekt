@@ -76,7 +76,7 @@ Wir müssen deshalb angeben, welche Beobachtung welche Aussage erlaubt. Dazu geh
 
 ## Wann wird daraus eine Beschreibung von Teilchen?
 
-Bis hierhin haben wir beschrieben, wie wir über Beständigkeit und Erkennbarkeit nachdenken wollen. Damit daraus eine physikalische Beschreibung wird, müssen wir konkreter werden.
+Bis hierhin haben wir beschrieben, wie wir über Beständigkeit und Erkennbarkeit nachdenken wollen. Was würde aus dieser Vorstellung für ein einzelnes Teilchen folgen? Dafür müssen wir konkreter werden.
 
 Welche Zustände gehören zum Modell? Welche Beziehungen verbinden sie? Welche davon bleiben erhalten, und weshalb? Wie hängen sie mit messbaren Eigenschaften wie Masse, Ladung und Spin zusammen?
 
