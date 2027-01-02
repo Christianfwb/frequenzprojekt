@@ -34,6 +34,8 @@ Ich kann dieselbe Anzeige sehen und denken: Es ist kälter geworden. Vielleicht 
 
 Hier kommt etwas hinzu: Ich deute das Erfasste. Dabei kann ich mich irren. Die Anzeige allein verrät mir die Ursache der Veränderung nicht.
 
+Und damit zurück zum Anfang: Was erfassen wir also wirklich, wenn wir einen Stein vor uns haben?
+
 ## Information für wen?
 
 In Kapitel 1 hieß es: Ein Unterschied wird für einen Beobachter zur Information, wenn dieser ihn bemerkt. Das Wort „bemerkt“ klingt nach einem Menschen. Kapitel 5 hat bereits klargestellt, dass wir auch das Registrieren durch ein Gerät einbeziehen wollen.
