@@ -26,13 +26,17 @@ Für mich führt das zur Frage nach dem Zusammenhang. Wie hängt das, was sich v
 
 **[O]** In der Einleitung habe ich Materie als „geronnene Frequenz“ bezeichnet. Dahinter steht meine Vorstellung, dass Beständigkeit aus einem dynamischen Geschehen hervorgehen könnte. Etwas bleibt erkennbar, weil sich eine Struktur aufrechterhält.
 
-Wenn wir eine Bewegung messen, fragen wir zum Beispiel, wie viel sich in einer Sekunde verändert. Die Zeit ist in dieser Frage schon enthalten. Mich interessiert der Schritt, der in der Erklärung davor liegt. Wie kommt ein Bezug zustande, an dem wir überhaupt eine Dauer bestimmen können?
+Wenn wir eine Bewegung messen, fragen wir zum Beispiel, wie weit sich etwas in einer Sekunde bewegt. Die Zeit steckt schon in dieser Frage. Mich interessiert der Schritt, der in der Erklärung davor liegt. Wie kommt überhaupt ein Bezug zustande, an dem wir eine Dauer bestimmen können?
 
-**[O]** Im Frequenzprojekt beginne ich deshalb mit der Wiederkehr. Ich frage, ob aus den Beziehungen zwischen wiederkehrenden Vorgängen das hervorgehen könnte, was wir als Zeitmaß verwenden. Von dort aus schaue ich auch noch einmal auf die Materie. Was müsste sich in einer Form immer wieder erhalten, damit sie Bestand hat?
+**[O]** Für mich ist Materie ein Muster, das Bestand hat, weil sich seine Ordnung immer wieder herstellt. Was diesem Muster seine Form gibt, ist in meiner Vorstellung schon angelegt, bevor es Materie ist: in dem, was ich im nächsten Kapitel Nullraum nennen werde. Dort besteht die Form als Möglichkeit. Erst wenn sich das Muster als Materie verwirklicht und seine Ordnung erhält, entsteht in meiner Sicht auch Zeit.
 
-Bring ruhig mit, was du über die Welt gelernt hast. Ich lade dich ein, diese Fragen für einen Moment von einer anderen Stelle aus zu betrachten. Was du von dort aus siehst und ob es deine Sicht verändert, entscheidest du selbst.
+Auf dieser Vorstellung habe ich das Frequenzprojekt aufgebaut. Ich möchte zeigen, wie sich unsere Fragen ändern, wenn wir von einem anderen Punkt ausgehen. Genau da liegt aber auch die Schwierigkeit. Wenn ich mit Sekunden rechne, kann ich eine Bewegung beschreiben. Um zu untersuchen, wie ein Zeitbezug überhaupt entsteht, muss ich früher in der Erklärung ansetzen.
 
-**[S]** Wenn aus meiner Sicht eine Aussage darüber folgt, was wir an einer Form beobachten können, lässt sich diese Aussage an der Beobachtung prüfen. Welche Folgen sich aus meinem Ansatz ableiten lassen, ist eine Frage für den weiteren Verlauf.
+Ich arbeite dabei mit dem, was die Physik bereits über Materie und Zeit herausgefunden hat. Was ich ändere, ist die Richtung, in der ich frage. Ich beginne bei dem Muster, das sich als Materie verwirklicht, und frage, welche Eigenschaften sich aus seiner Ordnung ergeben könnten.
+
+**[S]** Welche dieser Eigenschaften sich wirklich herleiten lassen, bleibt zu zeigen. Wo daraus eine Aussage über die messbare Welt folgt, muss sie sich im Versuch bewähren.
+
+Bring ruhig mit, was du über die Welt gelernt hast. Ich lade dich ein, die Sache für einen Moment von einer anderen Stelle aus zu betrachten. Vielleicht fällt dir dabei etwas auf, nach dem du bisher gar nicht gefragt hast. Was du von dort aus siehst und ob es deine Sicht verändert, entscheidest du selbst.
 
 **[D]** Hier kommt für mich Information ins Spiel. Ich verstehe darunter einen Unterschied zwischen zwei Punkten oder Zuständen, den ein Beobachter bemerkt. Der Unterschied allein und das Erkennen dieses Unterschieds sind dabei zwei verschiedene Dinge. Erst wenn er einem Beobachter auffällt, wird dieser Unterschied für ihn zur Information.
 
