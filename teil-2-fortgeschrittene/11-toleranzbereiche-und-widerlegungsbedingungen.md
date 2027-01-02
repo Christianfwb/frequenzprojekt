@@ -18,7 +18,7 @@ Nehmen wir ein ausgedachtes Beispiel. Ein Modell sagt für eine bestimmte Reakti
 
 Läge die Obergrenze bei dreißig, wäre eine Rate von zehn mit dem Messergebnis vereinbar. In beiden Fällen fehlt ein klarer Überschuss. Erst die Obergrenze sagt uns, welche Signalstärken das Ergebnis ausschließt.
 
-**[B]** Eine solche Obergrenze gilt immer mit einer vorher gewählten Sicherheit, in der Teilchenphysik meist 90 oder 95 Prozent. Sie schließt eine höhere Rate nicht absolut aus. Sie sagt, dass ein so starkes Signal bei diesem Ergebnis sehr unwahrscheinlich gewesen wäre. Auch diese Sicherheit gehört zu dem, was wir vor der Auswertung festlegen.
+**[B]** Zu einer frequentistischen Obergrenze gehört ein vorher festgelegtes Vertrauensniveau. Ein Verfahren mit 95 Prozent Vertrauensniveau soll bei vielen gleichartigen Versuchen in mindestens 95 Prozent der Fälle eine Obergrenze liefern, die den wahren Wert einschließt. Die Prozentzahl beschreibt, wie sich das Verfahren bei Wiederholungen verhält. [Particle Data Group, Statistik](https://ccwww.kek.jp/pdg/2026/reviews/rpp2026-rev-statistics.pdf)
 
 ## Zwei Kandidaten, zwei konkrete Aufgaben
 

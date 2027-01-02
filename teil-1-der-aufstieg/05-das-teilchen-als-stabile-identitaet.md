@@ -60,9 +60,7 @@ An dieser Stelle verwenden wir Veränderung im Sinne der zusätzlichen Annahme a
 
 ## Was davon Information für einen Beobachter wird
 
-In Kapitel 1 haben wir Information als einen Unterschied beschrieben, den ein Beobachter erfasst. Diese Definition behalten wir bei. Die Existenz des Teilchens hängt in meiner Sicht nicht davon ab, dass jemand es erkennt.
-
-**[O]** Nach dem Ausgangspunkt des Projekts können die Unterschiede und Beziehungen, die wir hier untersuchen, unabhängig von ihrer Beobachtung bestehen. Ihre Existenz und unser Wissen über sie sind zwei verschiedene Fragen.
+**[O]** Wie in Kapitel 2 nehme ich an, dass die Unterschiede und Beziehungen, die wir hier untersuchen, unabhängig von ihrer Beobachtung bestehen können.
 
 **[D]** Information für einen Beobachter liegt nach unserer Definition vor, wenn dieser einen Unterschied erfasst. Welche Merkmale eines Zusammenhangs er erkennen kann, hängt davon ab, welche Unterschiede ihm zugänglich sind.
 

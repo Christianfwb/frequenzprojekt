@@ -66,7 +66,7 @@ Diese Frage gehört zur eigentlichen Arbeit des Frequenzprojekts. Wir haben sie 
 
 ## Der Weg zur Wiederkehr
 
-Denk an die klingende Saite aus Kapitel 2. Sie geht durch die Mitte nach rechts. Beim nächsten Durchgang durch die Mitte in derselben Richtung hat sie eine volle Schwingung gemacht. Für unsere Skizze nennen wir diesen Durchgang A und eine andere Stelle auf dem Weg B. Statt A nur mit B zu verbinden, geben wir auch eine Beziehung von B zu A an: A → B → A.
+Denk an die klingende Saite aus Kapitel 2. Schau auf einen Punkt der Saite. Er passiert seine Ruhelage und kehrt nach einer vollen Schwingung in derselben Richtung durch diese Lage zurück. Für unsere Skizze nennen wir einen solchen Durchgang A und eine andere Stelle auf dem Weg B. Statt A nur mit B zu verbinden, geben wir auch eine Beziehung von B zu A an: A → B → A.
 
 **[D]** Das ist zunächst eine geschlossene Folge von Beziehungen. Sie sagt noch nicht, dass ein System diese Folge tatsächlich durchläuft oder dass sich etwas regelmäßig wiederholt.
 

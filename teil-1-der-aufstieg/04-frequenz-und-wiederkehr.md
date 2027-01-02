@@ -22,7 +22,7 @@ Das Wort „erneut“ enthält bereits eine Ordnung. Wir können auf eine Angabe
 
 **[O – Annahme tatsächlicher Wiederkehr]** Als Ausgangspunkt für die weitere Untersuchung nehmen wir an, dass es tatsächliche Veränderungszusammenhänge gibt, in denen bestimmte Merkmale wiederkehren. Diese Wiederkehr wird nicht durch unsere Beschreibung erzeugt und setzt nach diesem Ansatz keinen bewussten Beobachter voraus.
 
-Wir nehmen dieses Geschehen als zusätzliche Grundlage an; aus dem Nullraum oder der ersten Unterscheidung haben wir es bisher nicht abgeleitet. Auch die Wiederkehr selbst ist damit vorausgesetzt. Der Name der Annahme soll diese Lücke sichtbar machen. Mit dieser Annahme können wir untersuchen, was aus tatsächlicher Wiederkehr folgt. Dass Wiederkehr in der Natur eine eigene, messbare Gestalt hat, die nicht immer der einfachen Vorstellung vom Kreis entspricht, zeigt das zweite Buch am Spin des Elektrons.
+Wir nehmen dieses Geschehen als zusätzliche Grundlage an; aus dem Nullraum oder der ersten Unterscheidung haben wir es bisher nicht abgeleitet. Auch die Wiederkehr selbst ist damit vorausgesetzt. Der Name der Annahme soll diese Lücke sichtbar machen. Mit dieser Annahme können wir untersuchen, was aus tatsächlicher Wiederkehr folgt. Im zweiten Buch greifen wir beim Spin die Frage wieder auf, welche Merkmale übereinstimmen müssen, damit wir von einer vollständigen Rückkehr sprechen können.
 
 ## Wiederkehr ist noch kein gleichmäßiger Takt
 
@@ -34,7 +34,7 @@ Das Pendel setzt Bewegung in Raum und Zeit bereits voraus. Es zeigt hier den Unt
 
 **[B]** Für eine Frequenz in Hertz brauchen wir zusätzlich zur Anzahl der Schwingungen eine gemessene Dauer in Sekunden. Erst mit diesem Bezug können wir angeben, wie viele Wiederholungen auf eine Sekunde entfallen.
 
-Genau hier liegt die Schwierigkeit, die mich beschäftigt: Wenn wir Frequenz als „Wiederholungen pro Sekunde“ verwenden, steckt die Zeit bereits darin. Mit dieser Definition allein können wir deshalb nicht erklären, woher Zeit kommt. Auch wenn wir die Beziehung umstellen und aus einer bekannten Frequenz eine Dauer berechnen, bleibt es dabei: Wir benutzen Größen, deren Bedeutung schon feststeht.
+Genau hier liegt die Schwierigkeit, die mich beschäftigt: Wenn wir Frequenz als „Wiederholungen pro Sekunde“ verwenden, steckt die Zeit bereits darin. Mit dieser Definition allein können wir deshalb nicht erklären, woher Zeit kommt. Daran ändert auch das Umstellen der Formel nichts.
 
 ## Was ich mit Frequenz an erster Stelle meine
 

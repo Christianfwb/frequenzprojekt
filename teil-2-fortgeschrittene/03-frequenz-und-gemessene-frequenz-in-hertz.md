@@ -69,7 +69,7 @@ Dass sie sich herauskürzt, heißt nicht, dass wir ihren Ursprung erklärt haben
 
 In Teil I habe ich Frequenz an die erste Stelle meiner Vorstellung gesetzt. Für die weitere Arbeit müssen wir zwei Verwendungen des Wortes auseinanderhalten.
 
-**[O]** Mit Frequenz als Leitbegriff meine ich die Vorstellung, dass wiederkehrende dynamische Beziehungen für materielle Form und Zeit grundlegend sein könnten. Eine innere Wiederkehr könnte einem System als Taktgeber dienen, sofern andere Veränderungen verlässlich auf sie bezogen werden können. Der Beobachter gehört dabei selbst zum materiellen Geschehen, innerhalb dessen er erfasst und vergleicht.
+**[O]** Mit Frequenz als Leitbegriff meine ich die Vorstellung, dass wiederkehrende dynamische Beziehungen für materielle Form und Zeit grundlegend sein könnten. Eine innere Wiederkehr könnte einem System als Taktgeber dienen, sofern andere Veränderungen verlässlich auf sie bezogen werden können.
 
 Mit gemessener Frequenz in Hertz meinen wir dagegen eine bestimmte Größe mit einem Zeitbezug in Sekunden. Wenn wir eine solche Größe in einer Rechnung verwenden, übernehmen wir diesen Bezug ausdrücklich.
 

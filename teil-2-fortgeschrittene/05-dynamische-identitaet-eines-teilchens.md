@@ -13,11 +13,13 @@ Gleiche Stimmung bedeutet dabei nicht, dass die Saiten in allen Eigenschaften gl
 
 ## Drei Bedeutungen von gleich
 
-**[D] Dieselbe Art:** Damit meinen wir Teilchen, die in den Eigenschaften übereinstimmen, durch die ihre Art bestimmt wird. Unser Ansatz müsste benennen, welche Eigenschaften das sind, und erklären, weshalb sie gemeinsam auftreten.
+**[D] Dieselbe Art.** Zwei Teilchen stimmen in den Eigenschaften überein, die ihre Art bestimmen.
 
-**[D] Derselbe Zustand:** Damit meinen wir Übereinstimmung in der jeweils festgelegten Zustandsbeschreibung. Wir müssen angeben, welche Merkmale diese Beschreibung enthält. Unser Ansatz müsste erklären, welche Zustände möglich sind und wie sie miteinander zusammenhängen. Gleiche Messwerte einzelner Merkmale reichen nicht automatisch für denselben vollständigen Zustand.
+**[D] Derselbe Zustand.** Zwei Beschreibungen stimmen in allen Merkmalen überein, die wir für den Zustand berücksichtigen. Einzelne gleiche Messwerte können zu verschiedenen vollständigen Zuständen gehören.
 
-**[D] Dasselbe Einzelne:** Damit meinen wir die Zuordnung verschiedener Beschreibungen zu einem fortbestehenden einzelnen Zusammenhang. Unser Ansatz müsste begründen, wann eine solche Zuordnung sinnvoll ist und wodurch sie getragen wird.
+**[D] Dasselbe Einzelne.** Verschiedene Beschreibungen beziehen sich auf ein und denselben fortbestehenden Zusammenhang.
+
+**[S]** Unser Ansatz müsste erklären, weshalb bestimmte Artmerkmale gemeinsam auftreten, welche Zustände möglich sind und wie sie zusammenhängen. Außerdem müsste er begründen, wann wir verschiedene Beschreibungen demselben einzelnen Teilchen zuordnen können.
 
 Dieses Kapitel behandelt vor allem die zweite Frage: Was verändert sich am Zustand, und welche kennzeichnenden Beziehungen können dabei erhalten bleiben? Die Artmerkmale greifen wir bei Masse, Ladung und Spin wieder auf. Die Fragen nach mehreren Teilchen, ihrer Ununterscheidbarkeit und erlaubten Zuständen führen in die Kapitel 8 und 9. Eine vollständige Antwort auf die Frage nach dem Einzelnen versprechen wir damit nicht.
 
