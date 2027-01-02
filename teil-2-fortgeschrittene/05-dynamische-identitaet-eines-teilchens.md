@@ -13,7 +13,9 @@ Gleiche Stimmung bedeutet dabei nicht, dass die Saiten in allen Eigenschaften gl
 
 ## Drei Bedeutungen von gleich
 
-**[D] Dieselbe Art.** Zwei Teilchen stimmen in den Eigenschaften überein, die ihre Art bestimmen.
+**[D] Dieselbe Art.** Zwei Teilchen stimmen in den Eigenschaften überein, die ihre Art bestimmen. Für die Physik ist ein Teilchen ein Bündel solcher Eigenschaften, die immer gemeinsam auftreten.
+
+**[O]** Ich kann dasselbe Wort sagen, nur mit anderem Inhalt: Ein Teilchen ist für mich ein Bündel von Beziehungen, die sich gemeinsam halten. Die Physik fragt, welche Eigenschaften das Bündel hat. Ich frage, was es zusammenhält.
 
 **[D] Derselbe Zustand.** Zwei Beschreibungen stimmen in allen Merkmalen überein, die wir für den Zustand berücksichtigen. Einzelne gleiche Messwerte können zu verschiedenen vollständigen Zuständen gehören.
 
