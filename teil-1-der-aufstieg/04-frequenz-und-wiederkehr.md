@@ -22,7 +22,7 @@ Das Wort „erneut“ enthält bereits eine Ordnung. Wir können auf eine Angabe
 
 **[O – Annahme tatsächlicher Wiederkehr]** Als Ausgangspunkt für die weitere Untersuchung nehmen wir an, dass es tatsächliche Veränderungszusammenhänge gibt, in denen bestimmte Merkmale wiederkehren. Diese Wiederkehr wird nicht durch unsere Beschreibung erzeugt und setzt nach diesem Ansatz keinen bewussten Beobachter voraus.
 
-Wir nehmen dieses Geschehen als zusätzliche Grundlage an; aus dem Nullraum oder der ersten Unterscheidung haben wir es bisher nicht abgeleitet. Auch die Wiederkehr selbst ist damit vorausgesetzt. Der Name der Annahme soll diese Lücke sichtbar machen. Mit dieser Annahme können wir untersuchen, was aus tatsächlicher Wiederkehr folgt.
+Wir nehmen dieses Geschehen als zusätzliche Grundlage an; aus dem Nullraum oder der ersten Unterscheidung haben wir es bisher nicht abgeleitet. Auch die Wiederkehr selbst ist damit vorausgesetzt. Der Name der Annahme soll diese Lücke sichtbar machen. Mit dieser Annahme können wir untersuchen, was aus tatsächlicher Wiederkehr folgt. Dass Wiederkehr in der Natur eine eigene, messbare Gestalt hat, die nicht immer der einfachen Vorstellung vom Kreis entspricht, zeigt das zweite Buch am Spin des Elektrons.
 
 ## Wiederkehr ist noch kein gleichmäßiger Takt
 
