@@ -42,7 +42,7 @@ Die Saiten unseres Instruments gehören dagegen bereits zur materiellen Welt. Si
 
 In Kapitel 5 haben wir die Rückkopplungsannahme eingeführt. Veränderungen können auf den Zusammenhang zurückwirken, zu dem sie gehören. Ich untersuche die Vorstellung, dass solche Rückwirkungen unter bestimmten Bedingungen zum Erhalt einer Form beitragen könnten.
 
-**[O]** Resonanz könnte in diesem Ansatz eine Rolle dabei spielen, welche wiederkehrenden Vorgänge besonders wirksam miteinander verbunden sind. Die weitere Frage ist, ob ihre gegenseitige Rückwirkung bestimmte Beziehungen erhalten kann. Darin suche ich einen Zusammenhang zwischen Wiederholung, Resonanz und beständiger materieller Form.
+**[O]** Wenn ich Materie als geronnene Frequenz verstehe, gibt es für mich keine Materie ohne Frequenz. Damit meine ich die Wiederkehr, die eine Form trägt. Bei der Resonanz frage ich, wie wiederkehrende Vorgänge einander beeinflussen. In der Resonanz zeigt sich für mich eine Ordnung, die zum Bestand einer Form beiträgt. Im Frequenzprojekt versuche ich zu verstehen, wie diese Ordnung aufgebaut ist und was sich in ihr erhalten muss, damit die Form bestehen bleibt.
 
 Das sind verschiedene Schritte. Eine Kopplung ermöglicht Beeinflussung. Eine resonante Antwort kann diese Beeinflussung besonders deutlich machen. Ob daraus Stabilität entsteht, muss zusätzlich erklärt werden.
 

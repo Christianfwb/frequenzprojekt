@@ -36,7 +36,7 @@ Teil I ist der verständliche, philosophische und menschliche Einstieg. Teil II 
 - [Das Teilchen als stabile Identität](teil-1-der-aufstieg/05-das-teilchen-als-stabile-identitaet.md)
 - [Resonanz und Beziehung](teil-1-der-aufstieg/06-resonanz-und-beziehung.md)
 - [Der Beobachter](teil-1-der-aufstieg/07-der-beobachter.md)
-- [Was Aufstieg bedeutet](teil-1-der-aufstieg/08-was-aufstieg-bedeutet.md)
+- [Sich erinnern und Verantwortung übernehmen](teil-1-der-aufstieg/08-was-aufstieg-bedeutet.md)
 - [Die Rückkehr in die eigene Resonanz](teil-1-der-aufstieg/09-die-rueckkehr-in-die-eigene-resonanz.md)
 - [Die Grenze des ersten Buches](teil-1-der-aufstieg/10-die-grenze-des-ersten-buches.md)
 

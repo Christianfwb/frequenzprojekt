@@ -14,6 +14,14 @@ Beim Thermometer können wir angeben, was es erfassen soll: die Temperatur. Sein
 
 Das Gerät erfasst dabei längst nicht alles, was im Zimmer geschieht. Es sagt uns nicht, welche Farbe die Wand hat oder wer gerade zur Tür hereinkommt. Und selbst Temperaturunterschiede können so klein sein, dass seine Anzeige sie nicht auseinanderhält.
 
+Stell dir vor, das Thermometer auf dem Tisch zeigt 22 Grad. Es könnte im ganzen Zimmer ungefähr gleich warm sein. Es könnte aber auch am Fenster deutlich kälter sein. In beiden Fällen kann auf dem Tisch dieselbe Zahl stehen. Wenn wir wissen wollen, ob es am Fenster kälter ist, müssen wir auch dort messen und die beiden Messungen unter vergleichbaren Bedingungen vornehmen.
+
+Deshalb kommt es darauf an, welche Frage wir mit einer Messung beantworten wollen. Sie bestimmt, wo wir messen, wann wir messen und wie genau die Anzeige sein muss. Erst wenn wir das wissen, können wir sagen, welchen Schluss die Anzeige erlaubt.
+
+Nehmen wir an, am Fenster ist es tatsächlich kälter. Jetzt kennen wir den Unterschied. Seine Ursache kennen wir noch nicht. Vielleicht zieht kalte Luft durch eine Fuge. Um das zu prüfen, könnten wir die Fuge abdichten und nachsehen, ob sich der Temperaturunterschied unter vergleichbaren Bedingungen verändert.
+
+Dieselbe Frage stelle ich in diesem Buch an die Materie. Wir können viel darüber messen, wie sich eine Form verhält. Ich möchte verstehen, welcher Zusammenhang dieses Verhalten hervorbringt und woran wir ihn erkennen können.
+
 Beobachtung hat also mit einer bestimmten Beziehung zu tun. Wir müssen sagen, welcher Unterschied zugänglich ist und woran seine Erfassung erkennbar wird.
 
 **[D]** Als Beobachter im einfachen Sinn bezeichne ich hier etwas, das einen bestimmten Unterschied registrieren kann. Registrieren heißt: Der Unterschied hinterlässt im Beobachter eine Spur, die man ablesen oder weiterverwenden kann. Diese Spur muss nicht dauerhaft erhalten bleiben. In diesem Sinn kann auch ein Messgerät ein Beobachter sein.
@@ -120,4 +128,4 @@ Mit dieser Frage gehen wir in das nächste Kapitel.
 
 ---
 
-[Weiter zu Kapitel 8: Was Aufstieg bedeutet](08-was-aufstieg-bedeutet.md)
+[Weiter zu Kapitel 8: Sich erinnern und Verantwortung übernehmen](08-was-aufstieg-bedeutet.md)

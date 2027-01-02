@@ -6,7 +6,7 @@ Du legst ein Buch zur Seite. Ein Satz daraus beschäftigt dich weiter. Vielleich
 
 An dieser Stelle kommen wir vom allgemeinen Gedanken wieder zu uns selbst.
 
-Im letzten Kapitel haben wir gefragt, wie wir Zusammenhänge verstehen lernen. Jetzt geht es darum, was wir mit diesem Verständnis anfangen. Was davon hilft uns, die eigenen Fragen deutlicher zu sehen? Was bleibt fremd? Und wo merken wir, dass wir etwas nur übernommen haben, ohne es selbst zu begreifen?
+Im letzten Kapitel haben wir gefragt, woran wir uns erinnern und was sich dadurch in unserem Handeln ändern kann. Jetzt geht es darum, wie ein Gedanke für uns persönlich Bedeutung gewinnt. Was davon hilft uns, die eigenen Fragen deutlicher zu sehen? Was bleibt fremd? Und wo merken wir, dass wir etwas nur übernommen haben, ohne es selbst zu begreifen?
 
 ## Was ich mit eigener Resonanz meine
 
