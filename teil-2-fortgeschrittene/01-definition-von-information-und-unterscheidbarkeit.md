@@ -12,7 +12,7 @@ Nehmen wir in Gedanken die Saiten weg. Der Körper des Instruments bleibt. Viell
 
 Nehmen wir schließlich das ganze Instrument aus dem Bild. Worauf beziehen wir uns nun, wenn wir weiterhin von fünf möglichen Tönen sprechen? Haben wir die fünf Plätze nur in unserer Vorstellung behalten?
 
-Hier nehmen wir die Frage vom Ende des ersten Buches auf: Was muss eine genaue Beschreibung von Information und Unterscheidbarkeit leisten? Teil I nimmt an, dass der Nullraum Unterschiede enthält. Was setzt diese Annahme voraus?
+Hier nehmen wir die Frage vom Ende des ersten Buches auf: Was macht einen Unterschied aus, und wann wird er für jemanden zur Information? Teil I nimmt an, dass der Nullraum Unterschiede enthält. Was setzt diese Annahme voraus?
 
 Dahinter steht die Frage, die mich durch dieses Projekt begleitet: Wie hängt das, was möglich ist, mit dem zusammen, was als Materie wirklich da ist? Beim Instrument sind die Saiten schon vorhanden, bevor ein Ton klingt. Doch was setzen wir voraus, wenn wir verstehen wollen, wie überhaupt eine materielle Form zustande kommt und Bestand hat? Deshalb beginnen wir bei den Unterschieden. Von dort aus möchte ich ihren Zusammenhang mit Wiederkehr und Beständigkeit untersuchen.
 
