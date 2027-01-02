@@ -24,7 +24,7 @@ Ich möchte den Leser zu der Frage führen, die mich zu diesem Projekt gebracht 
 
 ## Was eine neue Erklärung mindestens können muss
 
-In den letzten Kapiteln haben wir drei bekannte Ergebnisse betrachtet. Der Spinor kehrt nach $4\pi$ zu seinem ursprünglichen Vektor zurück. Die Dirac-Rechnung liefert bei Impuls null für den Zitterterm den Faktor zwei gegenüber der Compton-Frequenz. Und die doppelte Besetzung desselben vollständigen Einteilchenzustands fällt bei zwei Elektronen aus der antisymmetrischen Beschreibung heraus.
+**[B]** In den letzten Kapiteln haben wir drei bekannte Ergebnisse betrachtet. Der Spinor kehrt nach $4\pi$ zu seinem ursprünglichen Vektor zurück. Die Dirac-Rechnung liefert bei Impuls null für den Zitterterm den Faktor zwei gegenüber der Compton-Frequenz. Und die doppelte Besetzung desselben vollständigen Einteilchenzustands fällt bei zwei Elektronen aus der antisymmetrischen Beschreibung heraus.
 
 Das sind Prüfsteine für unser Modell. Wenn es mit der bekannten Physik vereinbar sein soll, darf es diese Ergebnisse nicht verlieren. Aber sie wiederzufinden ist etwas anderes, als eine Messung vorherzusagen, an der sich unsere Erklärung von einer anderen unterscheiden lässt. Erst dafür brauchen wir eine Folge aus unserer Phasengeometrie, die wir nicht schon aus der Dirac-Rechnung oder aus dem Spin-Statistik-Theorem übernommen haben. ([Pauli-Solution – Die offene Verbindung](https://github.com/Christianfwb/Pauli-Solution-Frequency-Law/blob/main/Zitterbewegung.md))
 
@@ -32,7 +32,7 @@ Das sind Prüfsteine für unser Modell. Wenn es mit der bekannten Physik vereinb
 
 Im Pauli-Projekt stehen zwei Werte, 16,2 MeV/$c^2$ für Berrangium Ω und 530 MeV/$c^2$ für Stöcker Σ. Beide wurden mit Blick auf bereits bekannte Befunde gewählt. Dass eine Zahl in der Nähe eines Befunds liegt, an dem wir uns bei ihrer Auswahl orientiert haben, ist deshalb kein unabhängiger Treffer. Beim Stöcker-Kandidaten müssen wir außerdem sagen können, woran wir ihn von der bereits bekannten Resonanz $f_0(500)$ unterscheiden würden. Eine Zahl in derselben Gegend reicht dafür nicht. ([Pauli-Solution – Kandidaten und ihr Status](https://github.com/Christianfwb/Pauli-Solution-Frequency-Law/blob/main/Mobius.md))
 
-Die Herleitung dieser beiden Zahlen ist nicht veröffentlicht. Das begrenzt, was ein Leser über ihren Ursprung nachprüfen kann. Es heißt aber nicht, dass sich eine künftige Aussage nur dann prüfen lässt, wenn jeder Rechenschritt offengelegt ist. Entscheidend ist, dass vor einer unabhängigen Prüfung feststeht, was wir erwarten und welches Ergebnis gegen unsere Aussage sprechen würde. Für die beiden Kandidaten haben wir das noch nicht vollständig angegeben.
+Die Herleitung dieser beiden Zahlen ist nicht veröffentlicht. Das begrenzt, was ein Leser über ihren Ursprung nachprüfen kann. Entscheidend ist, dass vor einer unabhängigen Prüfung feststeht, was wir erwarten und welches Ergebnis gegen unsere Aussage sprechen würde. Für die beiden Kandidaten haben wir das noch nicht vollständig angegeben.
 
 ## Was wir vor dem Versuch festlegen müssen
 

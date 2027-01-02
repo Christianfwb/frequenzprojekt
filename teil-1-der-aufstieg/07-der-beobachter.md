@@ -46,7 +46,7 @@ Ich verwende das Wort hier nicht so wie die Physik, wo ein Bezugssystem ein Koor
 
 Dieselbe Anzeige kann für zwei Menschen Unterschiedliches bedeuten, weil sie anderes Wissen und andere Erfahrungen mitbringen. Der eine liest eine Zahl. Der andere erkennt darin eine Veränderung, nach der er schon lange gesucht hat.
 
-Damit geben wir an, wie wir das Wort in diesem Buch verwenden. Wir beanspruchen damit keine Definition für sämtliche Verwendungen von Information in Physik, Technik und Alltag.
+Damit geben wir an, wie wir das Wort in diesem Buch verwenden.
 
 **[O]** Unser Ausgangspunkt aus Kapitel 2 bleibt bestehen: Ein Unterschied kann unabhängig davon bestehen, ob ihn ein Beobachter erfasst. Dass niemand auf das Thermometer schaut, macht nach dieser Vorstellung weder die Temperatur noch die Anzeige unwirklich.
 
@@ -106,7 +106,7 @@ So etwas kann der Anfang von Verstehen sein. Es kann uns dazu bringen, genauer h
 
 Aber auch hier bleibt Arbeit. Habe ich den Gedanken verstanden? Oder klingt er nur vertraut? Kann ich sagen, was er bedeutet, wo er gilt und woran er scheitern könnte?
 
-Das Wort Resonanz ist an dieser Stelle ein Bild für menschliches Verstehen und Erleben. Aus diesem Erleben allein folgt weder die Wahrheit des Gedankens noch ein gemeinsamer physikalischer Mechanismus mit den Saiten unseres Instruments.
+Das Wort Resonanz ist an dieser Stelle ein Bild für menschliches Verstehen und Erleben. Aus diesem Erleben allein folgt nicht die Wahrheit des Gedankens.
 
 Für mich ist genau das ein Grund, dieses Projekt aufzuschreiben. Was ich erkenne oder zu erkennen glaube, soll so deutlich werden, dass auch ein anderer damit arbeiten kann. Er darf dabei etwas anderes sehen als ich.
 

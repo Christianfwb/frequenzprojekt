@@ -6,7 +6,7 @@ Bevor wir weitergehen, möchte ich sagen, wo meine Betrachtung anders ansetzt. W
 
 **[O]** Im Frequenzprojekt möchte ich die Frage in die andere Richtung stellen: Könnten wiederkehrende dynamische Beziehungen verständlich machen, wie materielle Beständigkeit zustande kommt? Ich möchte nicht nur einem vorhandenen Ding eine Frequenz zuordnen. Ich möchte untersuchen, ob Wiederkehr und ihre Beziehungen erklären können, wodurch etwas als Ding Bestand hat. Dabei möchte ich verstehen, wie Zeit mit diesen Veränderungen zusammenhängt und wie sie für einen Beobachter durch deren Vergleich bestimmbar wird.
 
-Das ist zunächst eine Erklärungsrichtung. Ich beanspruche nicht, Schwingungen oder Beziehungen erst in die Physik einzuführen. Welche bekannten Beschreibungen mein Ansatz wiedergeben kann und ob daraus prüfbare Unterschiede entstehen, untersuchen wir in Kapitel 12. Hier brauchen wir zuerst eine genauere Frage: Was soll in einer Veränderung eigentlich erhalten bleiben?
+Das ist zunächst eine Erklärungsrichtung. Ob aus dem Ansatz prüfbare Aussagen folgen, untersuchen wir ab Kapitel 10. Hier brauchen wir zuerst eine genauere Frage: Was soll in einer Veränderung eigentlich erhalten bleiben?
 
 ## Was sich ändert und was gleich bleibt
 

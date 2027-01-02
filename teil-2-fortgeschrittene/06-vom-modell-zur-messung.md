@@ -54,7 +54,7 @@ Der Unterschied zwischen diesen drei Wegen wird später wichtig. Bei manchen Gr�
 
 ## Was daraus folgt
 
-**[D]** Für jede Größe, die wir messen wollen, stellen wir ab jetzt dieselben drei Fragen: *Welche Spur hinterlässt der Vorgang? Welche Zuordnung führt von der Spur zur Größe? Wie ist diese Zuordnung begründet?*
+**[D]** Für jede Größe, die wir messen wollen, stellen wir ab jetzt dieselben drei Fragen: *Welche Spur hinterlässt der Vorgang? Welche Zuordnung führt von der Spur zur Größe? Wie ist diese Zuordnung begründet?* Diesen Dreischritt aus Rechnung, Spur und Rückschluss wenden wir ab jetzt bei jeder Messung an.
 
 Das Kapitel beantwortet nicht, wie Größen in der Natur entstehen. Es zeigt nur, wie wir prüfen, ob eine Größe unseres Modells in einer Messung wiederzufinden ist.
 

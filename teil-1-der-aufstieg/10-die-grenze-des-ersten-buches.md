@@ -6,7 +6,7 @@ Der Stein aus dem ersten Kapitel liegt noch vor uns. Wir haben ihn aus verschied
 
 Im letzten Kapitel habe ich meine Vorstellung zusammenhängend ausgesprochen. Jetzt möchte ich zeigen, worauf sie sich stützt und wo die weitere Arbeit beginnt.
 
-Das ist die Grenze dieses ersten Buches: Aus einer verständlichen Vorstellung soll eine Beschreibung werden, mit der sich genauer arbeiten lässt. Dafür müssen wir sagen können, was wir voraussetzen, wie die einzelnen Gedanken zusammenhängen und woran wir sie prüfen wollen.
+Das ist die Grenze dieses ersten Buches: Aus der Sicht sollen Fragen werden, die sich genauer bearbeiten lassen. Wo daraus Aussagen über die messbare Form folgen, prüfen wir sie im Versuch. Dafür müssen wir sagen können, was wir voraussetzen, wie die einzelnen Gedanken zusammenhängen und woran wir sie prüfen wollen.
 
 ## Was wir bis hierhin geklärt haben
 
@@ -26,7 +26,7 @@ Die Ausgangspunkte liegen bisher über mehrere Kapitel verteilt. Hier stehen sie
 
 1. **[O] Unterschiede können unabhängig von ihrer Beobachtung bestehen.** Ein bewusster Beobachter ist in unserem Ansatz keine Voraussetzung dafür, dass etwas verschieden ist. Davon unterscheiden wir die Information für einen Beobachter. Diese Annahme steht in Kapitel 2 und wird in Kapitel 5 und 7 weitergeführt.
 
-2. **[O] Der Nullraum wird als zeitloses Potenzial angenommen.** Materielle Formen verstehen wir als Bestimmungen dieses Potenzials. Das Bild von Null und Eins bezeichnet den Ausgangspunkt der Beschreibung, keinen Zeitpunkt vor einer bereits vorhandenen Zeit. Diese Vorstellung stammt aus Kapitel 2; ihre noch offene begriffliche Schwierigkeit betrachten wir gleich genauer.
+2. **[O] Der Nullraum wird als zeitloses Potenzial angenommen, das Unterschiede enthält.** Materielle Formen verstehen wir als Bestimmungen dieses Potenzials. Das Bild von Null und Eins bezeichnet den Ausgangspunkt der Beschreibung, keinen Zeitpunkt vor einer bereits vorhandenen Zeit. Diese Vorstellung stammt aus Kapitel 2; ihre noch offene begriffliche Schwierigkeit betrachten wir gleich genauer.
 
 3. **[O] Dynamische Beziehungen sollen für das Verständnis von Materie und Zeit grundlegend sein.** Darauf zielt der Vorrang der Frequenz in den Kapiteln 2 bis 4. „Frequenz“ ist hier der Leitbegriff einer Erklärungsrichtung. Wie er mit einer messbaren Frequenz zusammenhängt, ist eine eigene Aufgabe.
 
@@ -40,19 +40,23 @@ Die Ausgangspunkte liegen bisher über mehrere Kapitel verteilt. Hier stehen sie
 
 8. **[O] Der Beobachter gehört selbst zu dem Zusammenhang aus Zeit, Materie und Frequenz, den er untersucht.** In Kapitel 7 und 9 beziehen wir diese Vorstellung auch auf unsere körperliche Existenz. Kapitel 7 fragt darüber hinaus, ob die Erfassung von Unterschieden über Rückkopplung zum Erhalt eines Zusammenhangs beitragen könnte. Bewusstes Erleben wird damit noch nicht vorausgesetzt oder erklärt.
 
+9. **[O] Der Nullraum enthält Unterschiede und Beziehungen als Möglichkeit.** Materiellen Widerstand nehmen wir erst mit der verwirklichten Form an. Kapitel 2 und 6 sprechen davon.
+
+10. **[O] Zeit entsteht in dieser Sicht erst mit der verwirklichten Form, deren Ordnung sich erhält.** Ihre Wiederkehr soll den Bezug geben, an dem wir Dauer messen. Kapitel 1 und 9 formulieren diese Annahme.
+
 Diese Annahmen haben unterschiedliche Aufgaben. Manche benennen den Ausgangspunkt, andere schlagen einen möglichen Zusammenhang vor. Die drei ausdrücklich benannten Annahmen aus Kapitel 4 und 5 bilden dabei eine wichtige Folge: Wir nehmen tatsächliche Wiederkehr an, fragen nach Beständigkeit und schlagen Rückkopplung als möglichen Beitrag zu ihrer Erklärung vor.
 
 ## Was der Nullraum voraussetzt
 
 Das Instrument, auf dem noch kein Ton klingt, bleibt mein Hauptbild für das Potenzial. Es hilft, zwischen möglichen Formen und ihrer Verwirklichung zu unterscheiden.
 
-Dabei zeigte sich eine Frage, die wir genauer fassen mussten. In einer früheren Fassung sprach Kapitel 2 sowohl von „ohne bestimmte Unterschiede“ als auch von Möglichkeiten, die noch nicht materiell verwirklicht sind. Diese beiden Beschreibungen sind nicht gleichbedeutend. Wenn wir mehrere Möglichkeiten beschreiben, unterscheiden wir sie bereits in unserer Beschreibung. Ein mögliches A und ein mögliches B sind begrifflich nicht dasselbe. Dass keines von beiden materiell verwirklicht ist, hebt diese Unterscheidung nicht auf.
+Wenn wir mehrere Möglichkeiten beschreiben, unterscheiden wir sie bereits in unserer Beschreibung. Ein mögliches A und ein mögliches B sind begrifflich nicht dasselbe. Dass keines von beiden materiell verwirklicht ist, hebt diese Unterscheidung nicht auf.
 
-**[O]** Diese Frage beantworten wir inzwischen mit einer Annahme des Projekts, und Kapitel 2 sagt es jetzt so: Der Nullraum enthält Unterschiede. Verwirklicht als materielle Form ist keiner. Die Eins bezeichnet einen Unterschied, der als Form in Erscheinung tritt und Bestand hat, und erst eine solche Form hat Widerstand.
+**[O]** Der Nullraum enthält Unterschiede. Verwirklicht als Form ist keiner. Erst eine Form hat Bestand und Widerstand.
 
 **[S]** Damit verschiebt sich die offene Frage, sie verschwindet nicht. Zu klären bleibt, weshalb ein Unterschied als Form in Erscheinung tritt, warum diese Form Bestand hat und was ihr Widerstand mit der Frequenz zu tun hat, die wir ihr zuschreiben. Davon hängt ab, was die erste Unterscheidung leisten kann.
 
-ROM und RAM sowie das „Fehlen von Widerstand“ sind ergänzende Vergleiche. Sie machen einzelne Seiten meiner Vorstellung zugänglich. Aus ihnen folgen weder eine Speichertechnik der Natur noch ein physikalischer Widerstandswert des Nullraums.
+ROM und RAM sowie das „Fehlen von Widerstand“ sind ergänzende Vergleiche. Sie machen einzelne Seiten meiner Vorstellung zugänglich.
 
 So bekommt die weitere Arbeit eine konkrete Aufgabe: die Potenzialvorstellung so zu beschreiben, dass wir ihre Voraussetzungen erkennen können.
 
@@ -88,13 +92,13 @@ Dabei bleibt die Unterscheidung aus Kapitel 5 wichtig: Ein wiedererkanntes Muste
 
 ## Raum, Energie und Beobachter weiterdenken
 
-Schon in Kapitel 2 haben wir Raum und Energie als Teile der gemeinsamen Frage angekündigt. Das erste Buch hat vor allem Veränderung, Wiederkehr und Beständigkeit betrachtet. Für Raum und Energie müssen wir nun genauer werden.
+Raum und Energie haben wir bisher nur gestreift. Das erste Buch hat vor allem Veränderung, Wiederkehr und Beständigkeit betrachtet. Für Raum und Energie müssen wir nun genauer werden.
 
 **[S]** Wie können aus den angenommenen Beziehungen räumliche Beschreibungen werden? Was bedeutet es darin, dass etwas benachbart oder entfernt ist? Und wie lässt sich Energie so bestimmen, dass wir ihre Rolle bei Veränderungen und ihre Verbindung zu Messungen angeben können?
 
 Die Antworten gehören in dieselbe Beschreibung wie Zeit und Materie.
 
-**[B]** Für ein Teilchen mit Ruhemasse $m$ lässt sich seiner Ruheenergie $E_0 = mc^2$ die Compton-Frequenz $f_C = mc^2/h$ zuordnen. Damit gilt $E_0 = h f_C$. Diese Beziehung verbindet Masse, Energie und Frequenz; sie legt allein keine Ursache fest. (Zahlenwerte: [CODATA, Compton-Wellenlänge des Elektrons](https://physics.nist.gov/cgi-bin/cuu/Value?ecomwl).) Welche Größe eine Gleichung unter welchen Voraussetzungen beschreibt, muss deutlich bleiben.
+**[B]** Der Ruheenergie eines Teilchens lässt sich eine Frequenz zuordnen, die Compton-Frequenz. Die Beziehung verbindet Masse, Energie und Frequenz, ohne eine Ursache festzulegen. Die Formeln dazu stehen in Teil II, Kapitel 7. (Zahlenwerte: [CODATA, Compton-Wellenlänge des Elektrons](https://physics.nist.gov/cgi-bin/cuu/Value?ecomwl).) Welche Größe eine Gleichung unter welchen Voraussetzungen beschreibt, muss deutlich bleiben.
 
 Beim Beobachter führt der Weg von der Registrierung zum Einordnen und zum bewussten Erleben. Unsere Definitionen helfen, diese Fragen getrennt zu bearbeiten. Die eigene Erfahrung gibt ihnen persönliche Bedeutung; ihre Erklärung braucht jeweils passende Begriffe und Untersuchungen.
 
@@ -112,7 +116,7 @@ Ich möchte, dass man am Ende dieses ersten Buches versteht, was ich mit „Mate
 
 Das Bild vom Lied hat mir geholfen, meine Zugehörigkeit zu diesem Zusammenhang auszudrücken. Die weitere Arbeit fragt nach den Beziehungen, die ich darin vermute. Beides gehört zu meinem Weg: die Vorstellung auszusprechen und ihre einzelnen Aussagen nachvollziehbar zu machen.
 
-Der Stein liegt noch vor uns. Jetzt können wir genauer fragen, welche Beziehungen seine Beständigkeit beschreiben könnten und wie wir sie untersuchen wollen.
+Der Stein liegt noch vor uns. Jetzt können wir genauer fragen, welche Ordnung im Nullraum angelegt sein müsste, damit eine Form entsteht, an der wir Masse messen, und welche Wiederkehr uns den Bezug gibt, an dem wir Dauer bestimmen.
 
 Damit endet das erste Buch. Im nächsten Teil beginnen wir mit dem Unterschied selbst: **Was muss eine genaue Beschreibung von Information und Unterscheidbarkeit leisten?**
 

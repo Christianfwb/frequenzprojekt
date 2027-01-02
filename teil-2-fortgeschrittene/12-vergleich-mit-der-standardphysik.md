@@ -12,9 +12,11 @@ Die Linie aus Kapitel 11 zeigt, dass beim Umrechnen der Massen in Hertz dieselbe
 
 **[O]** Was liegt der Bewegung zugrunde? Aristoteles gab darauf seine Antwort mit dem unbewegten Beweger. Ich greife seine Frage auf und setze an einer anderen Stelle an. Für mich steht die Frequenz am Anfang. Mit Nullraum bezeichne ich die Ebene, aus der die Beziehungen zwischen Wiederkehr und Phase hervorgehen. In meiner Ontologie ist Materie eine Folge dieser Ordnung. Was wir an Materie messen, gibt uns einen Zugang zu ihr. ([Aristoteles' Naturphilosophie, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/aristotle-natphil/))
 
-**[O]** Dadurch verschiebt sich für mich auch die Frage nach dem Ursprung der Materie. Ich frage, unter welchen Bedingungen der Übergang vom Nullraum zu Materie möglich wäre. In dieser Sicht braucht die Entstehung von Materie als Erklärung kein einziges Anfangsereignis. Meine Vermutung ist, dass Schwarze Löcher Orte eines solchen Übergangs sein könnten.
+**[O]** Dadurch verschiebt sich für mich auch die Frage nach dem Ursprung der Materie. Ich frage, unter welchen Bedingungen der Übergang vom Nullraum zu Materie möglich wäre. In dieser Sicht braucht die Entstehung von Materie als Erklärung kein einziges Anfangsereignis.
 
-**[S]** Die Mathematik, mit der ich diese Möglichkeit untersuche, ist aus dem Frequenzgesetz entstanden. Sie müsste zeigen, unter welchen Bedingungen der Übergang stattfindet und welche beobachtbare Folge er hätte. Wenn daraus eine Alternative zur Urknallkosmologie werden soll, müsste sie auch erklären, was wir heute beobachten, etwa die kosmische Expansion und die Hintergrundstrahlung. ([NASA zur Entwicklung des Universums](https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/))
+**[S]** Die ontologische Frage lautet, wie ein Unterschied als Form in Erscheinung tritt. Eine zusätzliche Frage ist, ob es bei Schwarzen Löchern Bedingungen gibt, unter denen sich ein solcher Übergang an einer beobachtbaren Wirkung erkennen ließe. Das ist eine Vermutung, keine Folge der Annahme.
+
+**[S]** Die Mathematik, mit der ich diese Möglichkeit untersuche, ist aus dem Frequenzprojekt entstanden. Sie müsste zeigen, unter welchen Bedingungen der Übergang stattfindet und welche beobachtbare Folge er hätte. Wenn daraus eine Alternative zur Urknallkosmologie werden soll, müsste sie auch erklären, was wir heute beobachten, etwa die kosmische Expansion und die Hintergrundstrahlung. ([NASA zur Entwicklung des Universums](https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/))
 
 ## Was sich beim Umrechnen ändert
 
@@ -42,7 +44,9 @@ Wenn wir auf beiden Seiten dieselbe Masse und dieselbe Lebensdauer einsetzen, er
 
 **[S]** Für keines der drei Beispiele liegt bisher eine zusätzliche Messvorhersage aus unserer Phasengeometrie vor. Für die hier betrachteten Ergebnisse erwarten wir dieselben Werte wie in der bekannten Beschreibung. Die Messungen können daher an diesen drei Stellen noch nicht zwischen den Erklärungen entscheiden. Myrvold beschreibt eine ähnliche Lage in der Quantenmechanik: Verschiedene Deutungen können dieselben Messwahrscheinlichkeiten liefern und dennoch unterschiedliche Vorstellungen davon geben, was im Experiment geschieht. ([Myrvold, Stanford Encyclopedia of Philosophy: Vergleich der Zugänge zum Messproblem](https://plato.stanford.edu/entries/qt-issues/#CompApprMeasProb))
 
-**[B]** Eine neue Sicht kann bekannten Gleichungen eine andere Bedeutung geben. Erwarten beide Beschreibungen unter denselben Bedingungen dieselben Messwerte, lässt sich zwischen ihnen anhand dieser Messungen keine Wahl treffen. Eine neue Theorie kann aber auch zeigen, warum bekannte Ergebnisse zusammengehören. Diracs relativistische Gleichung von 1928 ist dafür ein Beispiel. Der bereits bekannte Spin des Elektrons ergab sich aus der Gleichung. Er brauchte in dieser Beschreibung keine eigene Annahme. ([Dirac 1928, The Quantum Theory of the Electron](https://mathweb.ucsd.edu/~nwallach/Dirac1928.pdf))
+Eine neue Sicht kann bekannten Gleichungen eine andere Bedeutung geben. Erwarten beide Beschreibungen unter denselben Bedingungen dieselben Messwerte, lässt sich zwischen ihnen anhand dieser Messungen keine Wahl treffen. Eine neue Theorie kann aber auch zeigen, warum bekannte Ergebnisse zusammengehören.
+
+**[B]** Diracs relativistische Gleichung von 1928 ist dafür ein Beispiel. Der bereits bekannte Spin des Elektrons ergab sich aus der Gleichung. Er brauchte in dieser Beschreibung keine eigene Annahme. ([Dirac 1928, The Quantum Theory of the Electron](https://mathweb.ucsd.edu/~nwallach/Dirac1928.pdf))
 
 Das ist auch der Sinn des Vergleichs aus Kapitel 10: Aus einem Messwert allein lässt sich die Struktur dahinter nicht zurückrechnen, wenn verschiedene Strukturen denselben Wert ergeben. Eine gemeinsame Konstruktion zeigt, welche Struktur gemeint ist, indem sie mehrere Ergebnisse aus denselben Voraussetzungen ableitet.
 
@@ -52,7 +56,7 @@ Das ist auch der Sinn des Vergleichs aus Kapitel 10: Aus einem Messwert allein l
 
 Vielleicht hilft dir die Frage nach der gemeinsamen Phasengeometrie, einen Zusammenhang zwischen den drei Beispielen zu sehen. Vielleicht findest du die bisherigen Erklärungen überzeugender. Für die weitere Arbeit möchte ich in beiden Fällen dieselbe Frage stellen. Welche Beobachtung würden wir aus unserer Sicht erwarten, und an welcher Stelle würde die bekannte Physik etwas anderes erwarten?
 
-Im nächsten Kapitel legen wir die offenen Fragen nebeneinander. Dort kehren wir auch zur Grafik über das Verhältnis von Lebensdauer und Compton-Periode zurück und fragen, welche der sichtbaren Gruppen bestehen bleiben, wenn wir die Auswahl der Teilchen erweitern.
+Im nächsten Kapitel legen wir die offenen Fragen nebeneinander. Dort zeigen wir auch eine Grafik zum Verhältnis von Lebensdauer und Compton-Periode und fragen, welche der sichtbaren Gruppen bestehen bleiben, wenn wir die Auswahl der Teilchen erweitern.
 
 ---
 

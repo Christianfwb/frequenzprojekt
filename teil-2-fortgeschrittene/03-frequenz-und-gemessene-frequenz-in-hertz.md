@@ -75,13 +75,13 @@ Mit gemessener Frequenz in Hertz meinen wir dagegen eine bestimmte Größe mit e
 
 Mein Ansatz gewinnt also nichts dadurch, dass ich eine Zahl in Hertz einfach zum Ursprung der Zeit erkläre. Die Aufgabe liegt davor: Welche wiederkehrenden Beziehungen erlauben einen verlässlichen Vergleich, und wie lässt sich daraus ein verwendbares Zeitmaß aufbauen?
 
-Dabei geht es zunächst darum, wie Zeit für einen Beobachter bestimmbar wird. Die weitergehende Frage nach dem Ursprung von Zeit ist damit noch nicht beantwortet.
+Dabei geht es zunächst darum, wie Zeit für einen Beobachter bestimmbar wird. In Teil I habe ich die Annahme formuliert, dass Zeit mit der verwirklichten Form entsteht. Hergeleitet ist sie nicht. Hier frage ich, wie sich aus dem Vergleich von Wiederkehren ein Maß für die Dauer gewinnen lässt.
 
 ## Was wir weiter untersuchen wollen
 
-**[S]** Offen bleibt, unter welchen Bedingungen eine innere Wiederkehr einen verlässlichen Zeitbezug ermöglicht und wie verschiedene Beobachter ihre Angaben aufeinander beziehen können. Dafür müssen wir die benötigte Ordnung, die Erfassung und die Zuordnung der Vergleichsabschnitte genauer beschreiben. Auch weshalb überhaupt materielle Form verwirklicht ist, bleibt offen. Wiederkehr und Rückkopplung untersuchen wir als mögliche Beiträge zu ihrer Beständigkeit; den Ursprung materieller Form haben wir damit nicht erklärt.
+**[S]** Offen bleibt, unter welchen Bedingungen eine innere Wiederkehr einen verlässlichen Zeitbezug ermöglicht und wie verschiedene Beobachter ihre Angaben aufeinander beziehen können. Dafür müssen wir die benötigte Ordnung, die Erfassung und die Zuordnung der Vergleichsabschnitte genauer beschreiben. Auch weshalb überhaupt materielle Form verwirklicht ist, bleibt offen. Wiederkehr und Rückkopplung (Teil I, Kapitel 5) untersuchen wir als mögliche Beiträge zu ihrer Beständigkeit; den Ursprung materieller Form haben wir damit nicht erklärt.
 
-Ich habe dazu eigene Vorstellungen, aber keinen Beweis. Ich muss nicht jede Frage schon gelöst haben, um ihr nachzugehen. Wo aus einer Vorstellung eine Erklärung werden soll, möchte ich zeigen können, worauf sie sich stützt und wie sie sich prüfen lässt.
+Wo aus einer Vorstellung eine Erklärung werden soll, möchte ich zeigen können, worauf sie sich stützt und wie sie sich prüfen lässt.
 
 Für unser nächstes Stück Arbeit haben wir nun etwas Konkretes: eine gezählte Wiederkehr, ein Verhältnis und eine gemessene Frequenz. Jede Angabe braucht ihren eigenen Bezug. Wenn wir fragen, was in einem veränderlichen Zusammenhang Bestand hat, können wir deshalb genauer benennen, welche Beziehung wir meinen.
 

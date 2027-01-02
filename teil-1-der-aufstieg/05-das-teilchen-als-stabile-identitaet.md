@@ -8,7 +8,7 @@ Mit diesen beiden Fragen kommen wir vom Gedanken der Wiederkehr zur Frage nach d
 
 Wenn ein Merkmal wieder auftaucht, kann es zu demselben Zusammenhang gehören. Es könnte aber auch in einem anderen Zusammenhang vorkommen. Ähnlichkeit allein beantwortet die Frage nach der Identität nicht.
 
-Zwei gleich aussehende Steine sind deshalb ein hilfreiches Alltagsbild. Dass sie gleich aussehen, macht sie nicht zu demselben Stein. Dieses Bild erklärt keine Teilchenphysik. Es zeigt nur, weshalb wir genauer sagen müssen, was wir mit „demselben“ meinen.
+Zwei gleich aussehende Steine sind deshalb ein hilfreiches Alltagsbild. Dass sie gleich aussehen, macht sie nicht zu demselben Stein. Es zeigt nur, weshalb wir genauer sagen müssen, was wir mit „demselben“ meinen.
 
 ## Was mit Identität gemeint ist
 
@@ -44,7 +44,7 @@ Damit ist noch nicht behauptet, dass jeder solche Zusammenhang ein Teilchen ist.
 
 Sie sagt aber nur, *was* erhalten bleiben soll. Sie sagt nicht, *wodurch*. Dazu habe ich eine Vorstellung, die ich hier ebenfalls als Annahme kennzeichne.
 
-**[O – Rückkopplungsannahme]** Ich stelle mir vor, dass ein Zusammenhang seine Beständigkeit dadurch erhalten könnte, dass er auf seine eigene Veränderung zurückwirkt. Veränderungen innerhalb des Zusammenhangs wirken auf ihn zurück und könnten unter bestimmten Bedingungen dazu beitragen, seine bestimmenden Beziehungen zu erhalten. Das Instrument veranschaulicht die gegenseitige Beeinflussung; sein Klang verklingt. Ob und unter welchen Bedingungen Rückkopplung eine beständige Form ermöglichen kann, bleibt die Annahme, die wir untersuchen. Ein nachgewiesener Mechanismus ist es nicht.
+**[O – Rückkopplungsannahme]** Ich stelle mir vor, dass ein Zusammenhang seine Beständigkeit dadurch erhalten könnte, dass er auf seine eigene Veränderung zurückwirkt. Veränderungen innerhalb des Zusammenhangs wirken auf ihn zurück und könnten unter bestimmten Bedingungen dazu beitragen, seine bestimmenden Beziehungen zu erhalten. Das Instrument veranschaulicht die gegenseitige Beeinflussung; sein Klang verklingt. Ob und unter welchen Bedingungen Rückkopplung eine beständige Form ermöglichen kann, bleibt die Annahme, die wir untersuchen.
 
 ## Wie stabil ist stabil?
 
@@ -60,15 +60,13 @@ An dieser Stelle verwenden wir Veränderung im Sinne der zusätzlichen Annahme a
 
 ## Was davon Information für einen Beobachter wird
 
-In Kapitel 1 haben wir Information als einen Unterschied beschrieben, den ein Beobachter erfasst. Diese Definition behalten wir bei.
-
-Deshalb spreche ich hier bewusst nicht von einer „Informationsidentität“. Der Ausdruck würde leicht den Eindruck erwecken, die Existenz des Teilchens hänge davon ab, dass jemand es erkennt.
+In Kapitel 1 haben wir Information als einen Unterschied beschrieben, den ein Beobachter erfasst. Diese Definition behalten wir bei. Die Existenz des Teilchens hängt in meiner Sicht nicht davon ab, dass jemand es erkennt.
 
 **[O]** Nach dem Ausgangspunkt des Projekts können die Unterschiede und Beziehungen, die wir hier untersuchen, unabhängig von ihrer Beobachtung bestehen. Ihre Existenz und unser Wissen über sie sind zwei verschiedene Fragen.
 
 **[D]** Information für einen Beobachter liegt nach unserer Definition vor, wenn dieser einen Unterschied erfasst. Welche Merkmale eines Zusammenhangs er erkennen kann, hängt davon ab, welche Unterschiede ihm zugänglich sind.
 
-„Erfassen“ beschränken wir dabei nicht stillschweigend auf bewusstes menschliches Erkennen. Ein Messgerät registriert Unterschiede, und auch ein Zusammenhang, der auf einen anderen reagiert, nimmt in gewissem Sinn einen Unterschied auf. Wir setzen aber nicht jede Wechselwirkung mit Beobachtung oder gar mit Bewusstsein gleich. Wo die Grenze zwischen bloßer Reaktion, Rückkopplung und Erfassen verläuft, führen Kapitel 6 und 7 weiter aus.
+„Erfassen“ beschränken wir dabei nicht stillschweigend auf bewusstes menschliches Erkennen. Ein Messgerät registriert Unterschiede, und auch ein Zusammenhang, der auf einen anderen reagiert, nimmt in gewissem Sinn einen Unterschied auf. Wir setzen aber nicht jede Wechselwirkung mit Beobachtung oder gar mit Bewusstsein gleich. Wo die Grenze zwischen bloßer Reaktion, Rückkopplung und Erfassen verläuft, führt Kapitel 7 weiter aus.
 
 Wenn zwei Beschreibungen für einen Beobachter gleich ausfallen, ist damit also noch nicht entschieden, ob sie dasselbe Einzelne betreffen. Vielleicht erfasst er nur Merkmale, in denen sie übereinstimmen. Ebenso beweist eine veränderte Beobachtung allein noch nicht, dass die Identität des beschriebenen Zusammenhangs verloren gegangen ist.
 

@@ -24,6 +24,8 @@ Auch die drei Prüfsteine aus Kapitel 12 haben ihren Platz. Die Rückkehr des Sp
 
 **[O]** Am Pion interessiert mich auch, was es heißt, dass eine Form ihren Bestand verliert. In meinem Bild löst sich beim Zerfall die Ordnung auf, die das Teilchen als diese Form zusammengehalten hat. Was erhalten bleibt, muss am Gesamtsystem einschließlich der Zerfallsprodukte bilanziert werden. Die Zahl in der Grafik gibt uns ein Verhältnis zweier Skalen. Wie sich die angenommene Ordnung auflöst, müsste eine eigene Rechnung zeigen.
 
+**[S]** Zwei Fragen habe ich am Anfang des ersten Buches am Stein gestellt, und beide sind noch offen. Welche Wiederkehr kann ein verlässliches Maß für die Dauer liefern? Und wie ließe sich aus dem Bestand einer Form ihre Trägheit herleiten?
+
 **[S]** Wenn du die Idee weiterverfolgen möchtest, kannst du bei einer Frage aus Kapitel 7 anfangen. Welche Bedingung müsste eine Phasenstruktur erfüllen, damit aus ihr ein bestimmter Teilchenzustand folgt? Für einen unabhängigen Versuch muss ich anschließend vorab angeben, welche Spur ich erwarte, in welchem Bereich sie liegen soll und welcher Befund gegen meine Aussage sprechen würde.
 
 Beim Pion musste ich noch einmal hinsehen, um einen Unterschied zu bemerken, der schon in der Tabelle stand. Für den nächsten Schritt möchte ich vorher wissen, worauf ich schauen soll.

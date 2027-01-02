@@ -30,13 +30,13 @@ Die Schaukel und das Instrument gehören zur bekannten Welt von Bewegung, Raum u
 
 ## „Resonanz ist das Fehlen von Widerstand“
 
-**[O – Leitbild]** Mit diesem Satz meine ich den Nullraum in meiner Vorstellung. Die Unterschiede, die ich im Nullraum annehme, sind dort noch nicht als materielle Formen voneinander abgegrenzt. Im Bild aus Kapitel 2 ist er das Festgelegte, in dem noch nichts ausgeprägt ist. Mit der ersten Unterscheidung beschreibe ich etwas Bestimmtes. Mit Frequenz verbinde ich die Vorstellung seiner tragenden Wiederkehr, im Sinn meiner Vorstellung aus Kapitel 4. Darin suche ich den Zusammenhang mit materieller Form. Diese Formen bleiben mit ihrem gemeinsamen Ursprung verbunden.
+**[O – Leitbild]** Mit diesem Satz meine ich den Nullraum in meiner Vorstellung. Die Unterschiede, die ich im Nullraum annehme, sind dort noch nicht als materielle Formen voneinander abgegrenzt. Im Bild aus Kapitel 2 ist er das stille Instrument: viele Töne möglich, keiner klingt. Mit der ersten Unterscheidung beschreibe ich etwas Bestimmtes. Mit Frequenz verbinde ich die Vorstellung seiner tragenden Wiederkehr, im Sinn meiner Vorstellung aus Kapitel 4. Darin suche ich den Zusammenhang mit materieller Form. Diese Formen bleiben mit ihrem gemeinsamen Ursprung verbunden.
 
-Wenn ich hier sage, dass nichts im Weg steht, meine ich dieses Ungetrenntsein. Ich beschreibe damit keinen gemessenen elektrischen oder mechanischen Widerstand.
+Wenn ich hier sage, dass nichts im Weg steht, meine ich: Im Nullraum ist keine Form verwirklicht, und darum gibt es dort nichts, das Widerstand leisten könnte. Materieller Widerstand gehört in meinem Bild zur verwirklichten Form. Bei den Saiten können wir hören, wie eine Form auf eine andere antwortet. Das führt zur Resonanz.
 
 Im Nullraum gibt es nach dieser Vorstellung kein Vorher und Nachher. „Alles zugleich“ ist mein Bild für diese Zeitlosigkeit, keine Gleichzeitigkeit, die wir mit einer Uhr messen könnten.
 
-Die Saiten unseres Instruments gehören dagegen bereits zur materiellen Welt. Sie können sich gegenseitig anregen und verlieren dennoch Energie. Das Instrument veranschaulicht ihre Beziehung; es zeigt nicht die angenommene Zeitlosigkeit und Einheit des Nullraums. Bei den Saiten bedeutet Zusammenpassen, dass eine passende Anregung besonders deutlich beantwortet werden kann. Energie geht dabei trotzdem verloren.
+Die Saiten unseres Instruments gehören dagegen bereits zur materiellen Welt. Sie können sich gegenseitig anregen und verlieren dennoch Energie. Das Instrument veranschaulicht ihre Beziehung; es zeigt nicht die angenommene Zeitlosigkeit des Nullraums und seine noch nicht als Formen abgegrenzten Unterschiede. Bei den Saiten bedeutet Zusammenpassen, dass eine passende Anregung besonders deutlich beantwortet werden kann. Energie geht dabei trotzdem verloren.
 
 ## Was das mit der Form zu tun hat
 

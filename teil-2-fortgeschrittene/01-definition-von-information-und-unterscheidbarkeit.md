@@ -12,7 +12,7 @@ Nehmen wir in Gedanken die Saiten weg. Der Körper des Instruments bleibt. Viell
 
 Nehmen wir schließlich das ganze Instrument aus dem Bild. Worauf beziehen wir uns nun, wenn wir weiterhin von fünf möglichen Tönen sprechen? Haben wir die fünf Plätze nur in unserer Vorstellung behalten?
 
-Hier nehmen wir die Frage vom Ende des ersten Buches auf: Wenn wir dem Nullraum Möglichkeiten zuschreiben, woher kommt deren Unterscheidbarkeit?
+Hier nehmen wir die Frage vom Ende des ersten Buches auf: Was muss eine genaue Beschreibung von Information und Unterscheidbarkeit leisten? Teil I nimmt an, dass der Nullraum Unterschiede enthält. Was setzt diese Annahme voraus?
 
 Dahinter steht die Frage, die mich durch dieses Projekt begleitet: Wie hängt das, was möglich ist, mit dem zusammen, was als Materie wirklich da ist? Beim Instrument sind die Saiten schon vorhanden, bevor ein Ton klingt. Doch was setzen wir voraus, wenn wir verstehen wollen, wie überhaupt eine materielle Form zustande kommt und Bestand hat? Deshalb beginnen wir bei den Unterschieden. Von dort aus möchte ich ihren Zusammenhang mit Wiederkehr und Beständigkeit untersuchen.
 
@@ -86,7 +86,9 @@ Bei den fünf Saiten haben wir die unterscheidbaren Möglichkeiten schon vor uns
 
 Nun können wir genauer fragen, was diese Vorstellung voraussetzt. Wenn ich von mehreren Möglichkeiten spreche, muss ich sagen können, worin sie sich unterscheiden. Wenn ich ihnen Regeln zuschreibe, muss ich angeben, welche Möglichkeiten diese Regeln zulassen und welche sie ausschließen.
 
-**[O]** Für die Unterschiede hat Teil I, Kapitel 2 inzwischen eine Annahme getroffen: Sie gehören zum Nullraum selbst, verwirklicht als materielle Form ist keiner. **[S]** Offen bleibt, ob dasselbe für Regeln gilt, und genauer: Welche Regeln setzen wir für die Verwirklichung einer Form an, und was folgt daraus? Davon hängt ab, ob die „erste Unterscheidung“ den Ursprung von Unterscheidbarkeit meint oder die materielle Verwirklichung einer bereits unterscheidbaren Möglichkeit. Diese Frage bleibt zu klären.
+**[O]** Für die Unterschiede hat Teil I, Kapitel 2 eine Annahme getroffen: Sie gehören zum Nullraum selbst, verwirklicht als materielle Form ist keiner.
+
+**[S]** Offen bleibt, ob dasselbe für Regeln gilt, und genauer: Welche Regeln setzen wir für die Verwirklichung einer Form an, und was folgt daraus? Welche Bedingungen lassen sich angeben, unter denen ein Unterschied als materielle Form in Erscheinung tritt?
 
 Das Instrument hilft uns, die Frage zu stellen. Es beantwortet sie nicht. Auch wenn wir es aus unserem Bild entfernen, haben wir damit keinen Nullraum gezeigt.
 
@@ -94,7 +96,7 @@ Für die weitere Arbeit können wir jetzt benennen, welchen Unterschied wir mein
 
 Ein Leser darf uns verstehen und trotzdem widersprechen.
 
-Im nächsten Kapitel gehen wir von den einzelnen Unterschieden zu ihrer Beziehung innerhalb einer Wiederkehr. Dabei begegnet uns die Phase, die wir am Pendel bereits angesprochen haben.
+Im nächsten Kapitel gehen wir von den einzelnen Unterschieden zu ihrer Beziehung innerhalb einer Wiederkehr. Dabei begegnet uns die Phase, die Stelle innerhalb einer Schwingung.
 
 **Wie lässt sich eine Phase beschreiben, ohne die Zeit schon als Maß vorauszusetzen?**
 

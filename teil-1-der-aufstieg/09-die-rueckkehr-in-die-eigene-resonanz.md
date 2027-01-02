@@ -1,6 +1,6 @@
 # 9. Die Rückkehr in die eigene Resonanz
 
-*Erkenntnisstatus in diesem Kapitel: D – Definition · O – ontologische Annahme · S – offene Fragen. „Eigene Resonanz“ ist hier ein Bild für menschliches Erleben und Verstehen, keine physikalische Messgröße.*
+*Erkenntnisstatus in diesem Kapitel: D – Definition · O – ontologische Annahme · S – offene Fragen. „Eigene Resonanz“ ist hier ein Bild für menschliches Erleben und Verstehen.*
 
 Du legst ein Buch zur Seite. Ein Satz daraus beschäftigt dich weiter. Vielleicht kannst du ihn schon erklären. Vielleicht merkst du erst später, warum er dich getroffen hat: Er verbindet sich mit etwas, das du selbst erlebt hast.
 
@@ -20,11 +20,13 @@ Das Wort Resonanz wird damit so verwendet wie am Ende der Kapitel 6 und 7. Es is
 
 Den Ausgangspunkt bildet für mich der Nullraum. Ich stelle ihn mir als Potenzial vor: Möglichkeiten, von denen noch keine als materielle Form verwirklicht ist. Mit dem Bild von Null und Eins beschreibe ich die erste Unterscheidung, durch die etwas Bestimmtes fassbar wird.
 
-Die Wiederholung dieser Bestimmung steht im Mittelpunkt meines Gedankens. Darauf ziele ich, wenn ich sage, dass Frequenz an erster Stelle steht. In der Wiederkehr suche ich den Zusammenhang zwischen Veränderung und Bestand. Beim Pendel können wir unterscheiden, an welcher Stelle seiner Schwingung es sich befindet und in welche Richtung es sich bewegt. Diese Stelle im Schwingungsablauf beschreiben wir mit der Phase. Die Phase gehört für mich zur Beschreibung davon, wie Schwingungszustände zueinander stehen; die Zeit zur Ordnung und zum Vergleich des Geschehens.
+Die Wiederholung dieser Bestimmung steht im Mittelpunkt meines Gedankens. Darauf ziele ich, wenn ich sage, dass Frequenz an erster Stelle steht. In der Wiederkehr suche ich den Zusammenhang zwischen Veränderung und Bestand. Die Phase, also die Stelle innerhalb einer Schwingung, gehört für mich zur Beschreibung davon, wie Schwingungszustände zueinander stehen; die Zeit zur Ordnung und zum Vergleich des Geschehens.
 
 Materie ist eine Form, die innerhalb dieses Geschehens ihren Bestand erhält. Dafür verwende ich das Bild der geronnenen Frequenz. Mit der Rückkopplung verbinde ich die Vorstellung, dass Veränderungen auf ihren eigenen Zusammenhang zurückwirken und zu seinem Bestand beitragen.
 
-So gehören Zeit, Materie und Energie für mich zu demselben dynamischen Zusammenhang, den ich von der Frequenz her verstehen möchte. Die bekannten Gleichungen lese ich mit dieser Frage: Wie lässt sich das, was wir messen, aus dieser gemeinsamen Vorstellung heraus begreifen?
+**[O]** In meiner Sicht entsteht Zeit erst mit der verwirklichten Form. Ihre Wiederkehr gibt den Bezug, an dem wir Dauer messen.
+
+So gehören Zeit, Materie und Frequenz für mich zu demselben dynamischen Zusammenhang, den ich von der Frequenz her verstehen möchte. Die bekannten Gleichungen lese ich mit dieser Frage: Wie lässt sich das, was wir messen, aus dieser gemeinsamen Vorstellung heraus begreifen?
 
 Und ich selbst gehöre dazu. Auch mein Körper ist eine beständige Form innerhalb des Geschehens. Wenn ich einen Stein betrachte, begegnen sich zwei Formen desselben Zusammenhangs. Ich stehe der Welt nicht als jemand gegenüber, der außerhalb von ihr ist.
 
@@ -72,7 +74,7 @@ Vielleicht schaut er danach anders auf einen vertrauten Gegenstand. Vielleicht h
 
 Auch das wäre etwas, das aus diesem Buch bleiben kann.
 
-**[S]** Welche Bedeutung diese Betrachtung für das eigene Leben gewinnt, bleibt jedem Leser offen. Daraus lässt sich weder eine allgemeine Lebensregel noch eine physikalische Bestätigung des Frequenzprojekts ableiten.
+**[S]** Welche Bedeutung diese Betrachtung für das eigene Leben gewinnt, bleibt jedem Leser offen. Daraus lässt sich keine allgemeine Lebensregel ableiten.
 
 Im nächsten Kapitel tragen wir zusammen, auf welchen Annahmen diese Vorstellung beruht, was wir bis hierhin geklärt haben und wie wir die offenen Fragen weiter untersuchen wollen.
 

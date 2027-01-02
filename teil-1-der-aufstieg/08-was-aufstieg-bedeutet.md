@@ -20,7 +20,7 @@ Jede dieser Fragen zeigt uns etwas anderes am selben Instrument. Zusammen helfen
 
 Für mich gehört dazu auch die Frage, wie ich mit diesem Verständnis lebe und welche Verantwortung ich für mein Handeln übernehme.
 
-Das Wort bezeichnet keine Rangordnung zwischen Menschen. Wer eine bestimmte Beziehung versteht, steht deshalb nicht über jemandem, der sie noch nicht kennt. Und es bezeichnet keine messbare Erhöhung einer persönlichen Frequenz. Es ist ein Bild für einen Lernweg.
+Das Wort bezeichnet keine Rangordnung zwischen Menschen. Wer eine bestimmte Beziehung versteht, steht deshalb nicht über jemandem, der sie noch nicht kennt. Es ist ein Bild für einen Lernweg.
 
 Dass verschiedene Zugänge zum selben Gedanken führen können, haben wir in Kapitel 7 gesehen. Entscheidend ist, ob wir am Ende sagen können, was wir verstanden haben.
 

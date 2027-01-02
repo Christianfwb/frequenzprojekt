@@ -1,6 +1,6 @@
 # 4. Frequenz und Wiederkehr
 
-*Erkenntnisstatus in diesem Kapitel: O – vorgeschlagene ontologische Annahme · D – Definition · S – offene Fragen · B – bekannte Physik*
+*Erkenntnisstatus in diesem Kapitel: O – ontologische Annahme · D – Definition · S – offene Fragen · B – bekannte Physik*
 
 Was macht aus A → B → A eine echte Wiederkehr?
 
@@ -48,7 +48,7 @@ Unter unserer Annahme können wir versuchen, zwei wiederkehrende Vorgänge mitei
 
 Aber auch hier müssen wir aufpassen. Das Wort „während“ setzt einen gemeinsamen Vergleichszusammenhang voraus. Wir müssten angeben, wie die Zählungen einander zugeordnet werden. Außerdem müssen wir prüfen, ob das Verhältnis beständig bleibt und unter welchen Bedingungen es sich verändert.
 
-Hinter all dem steht die Frage, die mich im Frequenzprojekt beschäftigt: Warum bewegt sich ein Teilchen überhaupt? Was bedeutet seine Bewegung? Ich bin überzeugt, dass uns diese Fragen helfen können, den Zusammenhang zwischen Frequenz, Materie und Zeit zu verstehen. Dieses erste Buch führt zu diesen Fragen hin. Ich lasse ihre Beantwortung hier bewusst offen.
+Die Frage aus Kapitel 3, warum sich ein Teilchen überhaupt bewegt, bleibt dabei offen. Dieses erste Buch führt zu ihr hin. Ich lasse ihre Beantwortung hier bewusst offen.
 
 ## Was damit für die Materie offenbleibt
 

@@ -12,9 +12,9 @@ Hier wollen wir genauer hinsehen. Was meinen wir mit Veränderung, wenn wir noch
 
 Dahinter stehen die Fragen, die mich von Anfang an beschäftigen: Warum bewegt sich ein Teilchen überhaupt? Woher kommt es? Was bedeutet es, dass es sich bewegt?
 
-**[O]** Wenn wir annehmen, dass Zeit erst mit Materie und ihrer Veränderung entsteht, stellt sich sofort die nächste Frage: Was war davor? Aber kann es ein „Davor“ geben, wenn wir die Zeit selbst erst erklären wollen?
+**[O]** Wenn wir annehmen, dass Zeit erst mit der verwirklichten Form entsteht, deren Ordnung sich erhält, stellt sich sofort die nächste Frage: Was war davor? Aber kann es ein „Davor“ geben, wenn wir die Zeit selbst erst erklären wollen?
 
-Das sind die grundlegenden Fragen, denen ich mit dem Frequenzprojekt nachgehe. Ich möchte verstehen, wie Teilchen, Bewegung und Zeit zusammenhängen und welche Rolle die Frequenz dabei spielt. Genau diesen Zusammenhang versucht das Frequenzgesetz zu erklären. Dieses Kapitel löst ihn noch nicht ein. Es fängt klein an: bei zwei Beschreibungen und dem, was zwischen ihnen fehlt.
+Das sind die grundlegenden Fragen, denen ich mit dem Frequenzprojekt nachgehe. Ich möchte verstehen, wie Teilchen, Bewegung und Zeit zusammenhängen und welche Rolle die Frequenz dabei spielt. Genau diesen Zusammenhang versucht das Frequenzprojekt zu erklären. Dieses Kapitel löst ihn noch nicht ein. Es fängt klein an: bei zwei Beschreibungen und dem, was zwischen ihnen fehlt.
 
 ## Was zwischen zwei Beschreibungen fehlt
 
