@@ -12,7 +12,7 @@ Wir müssen sagen können, worin sie sich unterscheiden.
 
 Das Wort „Zustand“ soll dabei noch keinen Gegenstand an einem Ort und zu einer bestimmten Zeit voraussetzen. Es steht hier für eine mögliche Beschaffenheit. Auch müssen die beiden Möglichkeiten nicht nacheinander auftreten. Wir beschreiben an dieser Stelle keinen Ablauf.
 
-Damit lässt sich die Frage zunächst so beantworten: Wir brauchen mindestens zwei unterscheidbare Möglichkeiten und einen bestimmbaren Unterschied zwischen ihnen. Ob die Natur solche Möglichkeiten tatsächlich verwirklicht, ist damit noch nicht entschieden.
+Damit lässt sich die Frage zunächst so beantworten: Wir brauchen mindestens zwei unterscheidbare Möglichkeiten und einen bestimmbaren Unterschied zwischen ihnen. Als Nächstes frage ich, was geschieht, wenn jemand diesen Unterschied bemerkt.
 
 ## Braucht ein Unterschied einen Beobachter?
 
